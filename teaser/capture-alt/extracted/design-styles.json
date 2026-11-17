@@ -1,0 +1,169 @@
+{
+  "typography": [
+    {
+      "role": "heading",
+      "fontFamily": "Lato",
+      "fontSize": "52.48px",
+      "fontWeight": "700",
+      "lineHeight": "62.976px",
+      "letterSpacing": "2.624px",
+      "color": "#FFFFFF",
+      "sampleText": "Veranstaltungen"
+    },
+    {
+      "role": "link",
+      "fontFamily": "Lato",
+      "fontSize": "32px",
+      "fontWeight": "700",
+      "lineHeight": "32px",
+      "letterSpacing": "normal",
+      "color": "#00CCCC",
+      "sampleText": ""
+    },
+    {
+      "role": "heading-3",
+      "fontFamily": "Lato",
+      "fontSize": "23.8px",
+      "fontWeight": "700",
+      "lineHeight": "38.08px",
+      "letterSpacing": "normal",
+      "color": "#00CCCC",
+      "sampleText": "Stärke die Kirche Verändere das Land"
+    },
+    {
+      "role": "body",
+      "fontFamily": "Lato",
+      "fontSize": "19.04px",
+      "fontWeight": "400",
+      "lineHeight": "30.464px",
+      "letterSpacing": "normal",
+      "color": "#FFBD11",
+      "sampleText": "Mitglieder"
+    },
+    {
+      "role": "label",
+      "fontFamily": "fl-icons",
+      "fontSize": "15.5138px",
+      "fontWeight": "400",
+      "lineHeight": "18.6166px",
+      "letterSpacing": "0.387845px",
+      "color": "#FFFFFF",
+      "sampleText": ""
+    }
+  ],
+  "spacing": {
+    "observed": [
+      2,
+      5,
+      6,
+      10,
+      12,
+      13,
+      15,
+      19,
+      23,
+      25,
+      30,
+      100
+    ],
+    "baseUnit": 4
+  },
+  "radius": [
+    "99px",
+    "999px"
+  ],
+  "shadows": [],
+  "buttons": [
+    {
+      "label": "Mehr Efahren",
+      "background": "transparent",
+      "backgroundImage": "",
+      "backdropFilter": "",
+      "color": "#FFBD11",
+      "padding": "0px 14.6227px",
+      "borderRadius": "0px",
+      "border": "2px solid rgb(255, 189, 17)",
+      "boxShadow": "none",
+      "fontSize": "12.1856px",
+      "fontWeight": "700",
+      "height": "30.6875px"
+    },
+    {
+      "label": "button",
+      "background": "#3A589D",
+      "backgroundImage": "",
+      "backdropFilter": "",
+      "color": "#3A589D",
+      "padding": "0px",
+      "borderRadius": "999px",
+      "border": "1px solid rgb(58, 88, 157)",
+      "boxShadow": "none",
+      "fontSize": "12.9282px",
+      "fontWeight": "700",
+      "height": "33.0312px"
+    },
+    {
+      "label": "button",
+      "background": "#3B6994",
+      "backgroundImage": "",
+      "backdropFilter": "",
+      "color": "#3B6994",
+      "padding": "0px",
+      "borderRadius": "999px",
+      "border": "1px solid rgb(59, 105, 148)",
+      "boxShadow": "none",
+      "fontSize": "12.9282px",
+      "fontWeight": "700",
+      "height": "33.0312px"
+    },
+    {
+      "label": "button",
+      "background": "#C33223",
+      "backgroundImage": "",
+      "backdropFilter": "",
+      "color": "#C33223",
+      "padding": "0px",
+      "borderRadius": "999px",
+      "border": "1px solid rgb(195, 50, 35)",
+      "boxShadow": "none",
+      "fontSize": "12.9282px",
+      "fontWeight": "700",
+      "height": "33.0312px"
+    }
+  ],
+  "cards": [
+    {
+      "label": "card",
+      "background": "transparent",
+      "backgroundImage": "",
+      "backdropFilter": "",
+      "color": "#000000",
+      "padding": "0px",
+      "borderRadius": "0px",
+      "border": "0px none rgb(0, 0, 0)",
+      "boxShadow": "none",
+      "fontSize": "19.04px",
+      "fontWeight": "400",
+      "height": "2856.47px"
+    }
+  ],
+  "nav": {
+    "label": "navigation",
+    "background": "transparent",
+    "backgroundImage": "",
+    "backdropFilter": "",
+    "color": "#000000",
+    "padding": "0px",
+    "borderRadius": "0px",
+    "border": "0px none rgb(0, 0, 0)",
+    "boxShadow": "none",
+    "fontSize": "19.04px",
+    "fontWeight": "400",
+    "height": "106px"
+  },
+  "chips": [],
+  "statCells": [],
+  "tabs": [],
+  "backgrounds": [],
+  "glass": []
+}

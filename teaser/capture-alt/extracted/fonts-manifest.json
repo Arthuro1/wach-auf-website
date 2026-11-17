@@ -1,0 +1,446 @@
+{
+  "files": [
+    {
+      "file": "ecticons.ttf",
+      "family": "ecticons",
+      "rawFamily": "ecticons",
+      "subfamily": "Regular",
+      "postscript": "ecticons",
+      "weight": 400,
+      "style": "normal",
+      "variationAxes": [],
+      "identified": true,
+      "isIcon": true
+    },
+    {
+      "file": "ecticons.woff",
+      "family": "ecticons",
+      "rawFamily": "ecticons",
+      "subfamily": "Regular",
+      "postscript": "ecticons",
+      "weight": 400,
+      "style": "normal",
+      "variationAxes": [],
+      "identified": true,
+      "isIcon": true
+    },
+    {
+      "file": "ecticons.woff2",
+      "family": "ecticons",
+      "rawFamily": "ecticons",
+      "subfamily": "Regular",
+      "postscript": "ecticons",
+      "weight": 400,
+      "style": "normal",
+      "variationAxes": [],
+      "identified": true,
+      "isIcon": true
+    },
+    {
+      "file": "eptaicons.ttf",
+      "family": "ecticons",
+      "rawFamily": "ecticons",
+      "subfamily": "Regular",
+      "postscript": "ecticons",
+      "weight": 400,
+      "style": "normal",
+      "variationAxes": [],
+      "identified": true,
+      "isIcon": true
+    },
+    {
+      "file": "eptaicons.woff",
+      "family": "ecticons",
+      "rawFamily": "ecticons",
+      "subfamily": "Regular",
+      "postscript": "ecticons",
+      "weight": 400,
+      "style": "normal",
+      "variationAxes": [],
+      "identified": true,
+      "isIcon": true
+    },
+    {
+      "file": "eptaicons.woff2",
+      "family": "ecticons",
+      "rawFamily": "ecticons",
+      "subfamily": "Regular",
+      "postscript": "ecticons",
+      "weight": 400,
+      "style": "normal",
+      "variationAxes": [],
+      "identified": true,
+      "isIcon": true
+    },
+    {
+      "file": "fl-icons.ttf",
+      "family": "fl-icons",
+      "rawFamily": "fl-icons",
+      "subfamily": "Regular",
+      "postscript": "fl-icons",
+      "weight": 400,
+      "style": "normal",
+      "variationAxes": [],
+      "identified": true,
+      "isIcon": true
+    },
+    {
+      "file": "fl-icons.woff",
+      "family": "fl-icons",
+      "rawFamily": "fl-icons",
+      "subfamily": "Regular",
+      "postscript": "fl-icons",
+      "weight": 400,
+      "style": "normal",
+      "variationAxes": [],
+      "identified": true,
+      "isIcon": true
+    },
+    {
+      "file": "fl-icons.woff2",
+      "family": "fl-icons",
+      "rawFamily": "fl-icons",
+      "subfamily": "Regular",
+      "postscript": "fl-icons",
+      "weight": 400,
+      "style": "normal",
+      "variationAxes": [],
+      "identified": true,
+      "isIcon": true
+    },
+    {
+      "file": "glyphicons-halflings-regular.ttf",
+      "family": "GLYPHICONS Halflings",
+      "rawFamily": "GLYPHICONS Halflings",
+      "subfamily": "Regular",
+      "postscript": "GLYPHICONSHalflings-Regular",
+      "weight": 400,
+      "style": "normal",
+      "variationAxes": [],
+      "identified": true,
+      "isIcon": true
+    },
+    {
+      "file": "glyphicons-halflings-regular.woff",
+      "family": "GLYPHICONS Halflings",
+      "rawFamily": "GLYPHICONS Halflings",
+      "subfamily": "Regular",
+      "postscript": "GLYPHICONSHalflings-Regular",
+      "weight": 400,
+      "style": "normal",
+      "variationAxes": [],
+      "identified": true,
+      "isIcon": true
+    },
+    {
+      "file": "glyphicons-halflings-regular.woff2",
+      "family": "GLYPHICONS Halflings",
+      "rawFamily": "GLYPHICONS Halflings",
+      "subfamily": "Regular",
+      "postscript": "GLYPHICONSHalflings-Regular",
+      "weight": 400,
+      "style": "normal",
+      "variationAxes": [],
+      "identified": true,
+      "isIcon": true
+    },
+    {
+      "file": "If2cXTr6YS-zF4S-kcSWSVi_sxjsohD9F50Ruu7BMSo3Rep8ltA.woff2",
+      "family": "Dancing Script",
+      "rawFamily": "Dancing Script",
+      "subfamily": "Regular",
+      "postscript": "DancingScript-Regular",
+      "weight": 400,
+      "style": "normal",
+      "variationAxes": [],
+      "identified": true,
+      "isIcon": false
+    },
+    {
+      "file": "If2cXTr6YS-zF4S-kcSWSVi_sxjsohD9F50Ruu7BMSo3ROp8ltA.woff2",
+      "family": "Dancing Script",
+      "rawFamily": "Dancing Script",
+      "subfamily": "Regular",
+      "postscript": "DancingScript-Regular",
+      "weight": 400,
+      "style": "normal",
+      "variationAxes": [],
+      "identified": true,
+      "isIcon": false
+    },
+    {
+      "file": "If2cXTr6YS-zF4S-kcSWSVi_sxjsohD9F50Ruu7BMSo3Sup8.woff2",
+      "family": "Dancing Script",
+      "rawFamily": "Dancing Script",
+      "subfamily": "Regular",
+      "postscript": "DancingScript-Regular",
+      "weight": 400,
+      "style": "normal",
+      "variationAxes": [],
+      "identified": true,
+      "isIcon": false
+    },
+    {
+      "file": "memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4gaVIUwaEQbjA.woff2",
+      "family": "Open Sans",
+      "rawFamily": "Open Sans",
+      "subfamily": "Regular",
+      "postscript": "OpenSans-Regular",
+      "weight": 400,
+      "style": "normal",
+      "variationAxes": [],
+      "identified": true,
+      "isIcon": false
+    },
+    {
+      "file": "memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4iaVIUwaEQbjB_mQ.woff2",
+      "family": "Open Sans",
+      "rawFamily": "Open Sans",
+      "subfamily": "Regular",
+      "postscript": "OpenSans-Regular",
+      "weight": 400,
+      "style": "normal",
+      "variationAxes": [],
+      "identified": true,
+      "isIcon": false
+    },
+    {
+      "file": "memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4jaVIUwaEQbjB_mQ.woff2",
+      "family": "Open Sans",
+      "rawFamily": "Open Sans",
+      "subfamily": "Regular",
+      "postscript": "OpenSans-Regular",
+      "weight": 400,
+      "style": "normal",
+      "variationAxes": [],
+      "identified": true,
+      "isIcon": false
+    },
+    {
+      "file": "memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4kaVIUwaEQbjB_mQ.woff2",
+      "family": "Open Sans",
+      "rawFamily": "Open Sans",
+      "subfamily": "Regular",
+      "postscript": "OpenSans-Regular",
+      "weight": 400,
+      "style": "normal",
+      "variationAxes": [],
+      "identified": true,
+      "isIcon": false
+    },
+    {
+      "file": "memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4saVIUwaEQbjB_mQ.woff2",
+      "family": "Open Sans",
+      "rawFamily": "Open Sans",
+      "subfamily": "Regular",
+      "postscript": "OpenSans-Regular",
+      "weight": 400,
+      "style": "normal",
+      "variationAxes": [],
+      "identified": true,
+      "isIcon": false
+    },
+    {
+      "file": "memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4taVIUwaEQbjB_mQ.woff2",
+      "family": "Open Sans",
+      "rawFamily": "Open Sans",
+      "subfamily": "Regular",
+      "postscript": "OpenSans-Regular",
+      "weight": 400,
+      "style": "normal",
+      "variationAxes": [],
+      "identified": true,
+      "isIcon": false
+    },
+    {
+      "file": "S6u9w4BMUTPHh6UVSwaPGR_p.woff2",
+      "family": "Lato",
+      "rawFamily": "Lato",
+      "subfamily": "Bold",
+      "postscript": "Lato-Bold",
+      "weight": 700,
+      "style": "normal",
+      "variationAxes": [],
+      "identified": true,
+      "isIcon": false
+    },
+    {
+      "file": "S6u9w4BMUTPHh6UVSwiPGQ.woff2",
+      "family": "Lato",
+      "rawFamily": "Lato",
+      "subfamily": "Bold",
+      "postscript": "Lato-Bold",
+      "weight": 700,
+      "style": "normal",
+      "variationAxes": [],
+      "identified": true,
+      "isIcon": false
+    },
+    {
+      "file": "S6uyw4BMUTPHjx4wXg.woff2",
+      "family": "Lato",
+      "rawFamily": "Lato",
+      "subfamily": "Regular",
+      "postscript": "Lato-Regular",
+      "weight": 400,
+      "style": "normal",
+      "variationAxes": [],
+      "identified": true,
+      "isIcon": false
+    },
+    {
+      "file": "S6uyw4BMUTPHjxAwXjeu.woff2",
+      "family": "Lato",
+      "rawFamily": "Lato",
+      "subfamily": "Regular",
+      "postscript": "Lato-Regular",
+      "weight": 400,
+      "style": "normal",
+      "variationAxes": [],
+      "identified": true,
+      "isIcon": false
+    },
+    {
+      "file": "TK3-WkYFABsmjuBtFuvTIFRAPpWsH3o8pmFHSgqYjjCG.woff2",
+      "family": "Monda",
+      "rawFamily": "Monda",
+      "subfamily": "Regular",
+      "postscript": "Monda-Regular",
+      "weight": 400,
+      "style": "normal",
+      "variationAxes": [],
+      "identified": true,
+      "isIcon": false
+    },
+    {
+      "file": "TK3-WkYFABsmjuBtFuvTIFRAPpWsH3o8qGFHSgqYjjCGOS0.woff2",
+      "family": "Monda",
+      "rawFamily": "Monda",
+      "subfamily": "Regular",
+      "postscript": "Monda-Regular",
+      "weight": 400,
+      "style": "normal",
+      "variationAxes": [],
+      "identified": true,
+      "isIcon": false
+    },
+    {
+      "file": "TK3-WkYFABsmjuBtFuvTIFRAPpWsH3o8qWFHSgqYjjCGOS0.woff2",
+      "family": "Monda",
+      "rawFamily": "Monda",
+      "subfamily": "Regular",
+      "postscript": "Monda-Regular",
+      "weight": 400,
+      "style": "normal",
+      "variationAxes": [],
+      "identified": true,
+      "isIcon": false
+    }
+  ],
+  "families": [
+    {
+      "family": "Dancing Script",
+      "weights": [
+        400
+      ],
+      "variable": false,
+      "fileCount": 3,
+      "files": [
+        "If2cXTr6YS-zF4S-kcSWSVi_sxjsohD9F50Ruu7BMSo3ROp8ltA.woff2",
+        "If2cXTr6YS-zF4S-kcSWSVi_sxjsohD9F50Ruu7BMSo3Rep8ltA.woff2",
+        "If2cXTr6YS-zF4S-kcSWSVi_sxjsohD9F50Ruu7BMSo3Sup8.woff2"
+      ]
+    },
+    {
+      "family": "ecticons",
+      "weights": [
+        400
+      ],
+      "variable": false,
+      "fileCount": 6,
+      "files": [
+        "ecticons.ttf",
+        "ecticons.woff",
+        "ecticons.woff2",
+        "eptaicons.ttf",
+        "eptaicons.woff",
+        "eptaicons.woff2"
+      ]
+    },
+    {
+      "family": "fl-icons",
+      "weights": [
+        400
+      ],
+      "variable": false,
+      "fileCount": 3,
+      "files": [
+        "fl-icons.ttf",
+        "fl-icons.woff",
+        "fl-icons.woff2"
+      ]
+    },
+    {
+      "family": "GLYPHICONS Halflings",
+      "weights": [
+        400
+      ],
+      "variable": false,
+      "fileCount": 3,
+      "files": [
+        "glyphicons-halflings-regular.ttf",
+        "glyphicons-halflings-regular.woff",
+        "glyphicons-halflings-regular.woff2"
+      ]
+    },
+    {
+      "family": "Lato",
+      "weights": [
+        400,
+        700
+      ],
+      "variable": false,
+      "fileCount": 4,
+      "files": [
+        "S6u9w4BMUTPHh6UVSwaPGR_p.woff2",
+        "S6u9w4BMUTPHh6UVSwiPGQ.woff2",
+        "S6uyw4BMUTPHjx4wXg.woff2",
+        "S6uyw4BMUTPHjxAwXjeu.woff2"
+      ]
+    },
+    {
+      "family": "Monda",
+      "weights": [
+        400
+      ],
+      "variable": false,
+      "fileCount": 3,
+      "files": [
+        "TK3-WkYFABsmjuBtFuvTIFRAPpWsH3o8pmFHSgqYjjCG.woff2",
+        "TK3-WkYFABsmjuBtFuvTIFRAPpWsH3o8qGFHSgqYjjCGOS0.woff2",
+        "TK3-WkYFABsmjuBtFuvTIFRAPpWsH3o8qWFHSgqYjjCGOS0.woff2"
+      ]
+    },
+    {
+      "family": "Open Sans",
+      "weights": [
+        400
+      ],
+      "variable": false,
+      "fileCount": 6,
+      "files": [
+        "memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4gaVIUwaEQbjA.woff2",
+        "memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4iaVIUwaEQbjB_mQ.woff2",
+        "memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4jaVIUwaEQbjB_mQ.woff2",
+        "memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4kaVIUwaEQbjB_mQ.woff2",
+        "memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4saVIUwaEQbjB_mQ.woff2",
+        "memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4taVIUwaEQbjB_mQ.woff2"
+      ]
+    }
+  ],
+  "unidentified": [],
+  "meta": {
+    "generatedAt": "2026-11-17T21:27:54.670Z",
+    "tool": "fontkit"
+  }
+}

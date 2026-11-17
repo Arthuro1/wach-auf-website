@@ -1,0 +1,361 @@
+{
+  "typography": [
+    {
+      "role": "body",
+      "fontFamily": "Archivo",
+      "fontSize": "136px",
+      "fontWeight": "900",
+      "lineHeight": "122.4px",
+      "letterSpacing": "-5.44px",
+      "color": "#15183A",
+      "sampleText": "27. Januar 2001"
+    },
+    {
+      "role": "display",
+      "fontFamily": "Archivo",
+      "fontSize": "83.2px",
+      "fontWeight": "850",
+      "lineHeight": "79.04px",
+      "letterSpacing": "-2.496px",
+      "color": "#FFFFFF",
+      "sampleText": "Stärke die Kirche. Verändere das Land."
+    },
+    {
+      "role": "heading",
+      "fontFamily": "Archivo",
+      "fontSize": "52px",
+      "fontWeight": "800",
+      "lineHeight": "54.6px",
+      "letterSpacing": "-0.78px",
+      "color": "#15183A",
+      "sampleText": "Keine Gemeinde, sondern ein Netzwerk, das Gemeinden stärkt"
+    },
+    {
+      "role": "heading-2",
+      "fontFamily": "Archivo",
+      "fontSize": "38.4px",
+      "fontWeight": "800",
+      "lineHeight": "40.32px",
+      "letterSpacing": "-0.576px",
+      "color": "#565B84",
+      "sampleText": "Wo alles begann"
+    },
+    {
+      "role": "heading-3",
+      "fontFamily": "Archivo",
+      "fontSize": "30.4px",
+      "fontWeight": "700",
+      "lineHeight": "31.92px",
+      "letterSpacing": "-0.152px",
+      "color": "#FFFFFF",
+      "sampleText": "In Dankbarkeit"
+    },
+    {
+      "role": "heading-3",
+      "fontFamily": "Archivo",
+      "fontSize": "24px",
+      "fontWeight": "700",
+      "lineHeight": "25.2px",
+      "letterSpacing": "-0.12px",
+      "color": "#FFFFFF",
+      "sampleText": "Fürbitte"
+    },
+    {
+      "role": "heading-3",
+      "fontFamily": "Archivo",
+      "fontSize": "22.4px",
+      "fontWeight": "700",
+      "lineHeight": "23.52px",
+      "letterSpacing": "-0.112px",
+      "color": "#15183A",
+      "sampleText": "Die Gründer erzählen"
+    },
+    {
+      "role": "link",
+      "fontFamily": "Archivo",
+      "fontSize": "19.2px",
+      "fontWeight": "800",
+      "lineHeight": "31.68px",
+      "letterSpacing": "-0.192px",
+      "color": "#FFFFFF",
+      "sampleText": "Wach Auf"
+    },
+    {
+      "role": "heading-4",
+      "fontFamily": "Archivo",
+      "fontSize": "17.6px",
+      "fontWeight": "700",
+      "lineHeight": "22px",
+      "letterSpacing": "normal",
+      "color": "#FFFFFF",
+      "sampleText": "Gebetskonferenz, Gelsenkirchen"
+    },
+    {
+      "role": "label",
+      "fontFamily": "Archivo",
+      "fontSize": "15.2px",
+      "fontWeight": "600",
+      "lineHeight": "25.08px",
+      "letterSpacing": "normal",
+      "color": "#15183A",
+      "sampleText": "Name"
+    },
+    {
+      "role": "body-small",
+      "fontFamily": "Archivo",
+      "fontSize": "13.12px",
+      "fontWeight": "400",
+      "lineHeight": "17.712px",
+      "letterSpacing": "normal",
+      "color": "#FFD27A",
+      "sampleText": "April 2026"
+    }
+  ],
+  "spacing": {
+    "observed": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26
+    ],
+    "baseUnit": 8
+  },
+  "radius": [
+    "6px",
+    "14px",
+    "24px",
+    "50%",
+    "999px"
+  ],
+  "shadows": [
+    {
+      "value": "rgba(13, 16, 48, 0.35) 0px 8px 24px 0px",
+      "count": 7
+    },
+    {
+      "value": "rgb(214, 219, 234) 0px 0px 0px 1px",
+      "count": 6
+    },
+    {
+      "value": "rgba(255, 255, 255, 0.08) 0px 1px 0px 0px",
+      "count": 1
+    },
+    {
+      "value": "rgba(21, 24, 58, 0.2) 0px 24px 60px 0px",
+      "count": 1
+    }
+  ],
+  "buttons": [
+    {
+      "label": "Mitglied werden",
+      "background": "#F6A805",
+      "backgroundImage": "",
+      "backdropFilter": "",
+      "color": "#15183A",
+      "padding": "0px 18px",
+      "borderRadius": "999px",
+      "border": "2px solid rgba(0, 0, 0, 0)",
+      "boxShadow": "none",
+      "fontSize": "15.2px",
+      "fontWeight": "700",
+      "height": "42px"
+    },
+    {
+      "label": "Mehr über uns",
+      "background": "#FFFFFF",
+      "backgroundImage": "",
+      "backdropFilter": "blur(6px)",
+      "color": "#FFFFFF",
+      "padding": "0px 26px",
+      "borderRadius": "999px",
+      "border": "2px solid rgba(255, 255, 255, 0.45)",
+      "boxShadow": "none",
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "height": "52px"
+    },
+    {
+      "label": "button",
+      "background": "#0D1030",
+      "backgroundImage": "",
+      "backdropFilter": "",
+      "color": "#FFFFFF",
+      "padding": "1px 6px",
+      "borderRadius": "50%",
+      "border": "1px solid rgba(255, 255, 255, 0.35)",
+      "boxShadow": "none",
+      "fontSize": "13.3333px",
+      "fontWeight": "400",
+      "height": "44px"
+    },
+    {
+      "label": "2:48\n            \n            Wer sind w",
+      "background": "#FFFFFF",
+      "backgroundImage": "",
+      "backdropFilter": "",
+      "color": "#15183A",
+      "padding": "10px 10px 16px",
+      "borderRadius": "20px",
+      "border": "0px none rgb(21, 24, 58)",
+      "boxShadow": "rgba(21, 24, 58, 0.2) 0px 24px 60px 0px",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "height": "279.344px"
+    },
+    {
+      "label": "Einladung zum Jubiläum ansehen",
+      "background": "transparent",
+      "backgroundImage": "",
+      "backdropFilter": "",
+      "color": "#15183A",
+      "padding": "0px 0px 2px",
+      "borderRadius": "0px",
+      "border": "",
+      "boxShadow": "none",
+      "fontSize": "15.2px",
+      "fontWeight": "700",
+      "height": "20px"
+    },
+    {
+      "label": "9:50\n                \n                Wi",
+      "background": "transparent",
+      "backgroundImage": "",
+      "backdropFilter": "",
+      "color": "#15183A",
+      "padding": "0px",
+      "borderRadius": "0px",
+      "border": "0px none rgb(21, 24, 58)",
+      "boxShadow": "none",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "height": "291.766px"
+    }
+  ],
+  "cards": [
+    {
+      "label": "card",
+      "background": "#FFFFFF",
+      "backgroundImage": "",
+      "backdropFilter": "",
+      "color": "#15183A",
+      "padding": "10px 10px 16px",
+      "borderRadius": "20px",
+      "border": "0px none rgb(21, 24, 58)",
+      "boxShadow": "rgba(21, 24, 58, 0.2) 0px 24px 60px 0px",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "height": "279.344px"
+    },
+    {
+      "label": "card",
+      "background": "#0D1030",
+      "backgroundImage": "",
+      "backdropFilter": "",
+      "color": "#15183A",
+      "padding": "0px",
+      "borderRadius": "14px",
+      "border": "0px none rgb(21, 24, 58)",
+      "boxShadow": "none",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "height": "191.406px"
+    },
+    {
+      "label": "card",
+      "background": "transparent",
+      "backgroundImage": "",
+      "backdropFilter": "",
+      "color": "#15183A",
+      "padding": "0px",
+      "borderRadius": "0px",
+      "border": "0px none rgb(21, 24, 58)",
+      "boxShadow": "none",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "height": "291.766px"
+    },
+    {
+      "label": "card",
+      "background": "#FFFFFF",
+      "backgroundImage": "",
+      "backdropFilter": "",
+      "color": "#E9EBF7",
+      "padding": "28px",
+      "borderRadius": "24px",
+      "border": "1px solid rgba(255, 255, 255, 0.1)",
+      "boxShadow": "none",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "height": "292.953px"
+    }
+  ],
+  "nav": {
+    "label": "navigation",
+    "background": "#0D1030",
+    "backgroundImage": "",
+    "backdropFilter": "blur(14px) saturate(1.4)",
+    "color": "#FFFFFF",
+    "padding": "0px",
+    "borderRadius": "0px",
+    "border": "0px none rgb(255, 255, 255)",
+    "boxShadow": "rgba(255, 255, 255, 0.08) 0px 1px 0px 0px",
+    "fontSize": "18px",
+    "fontWeight": "400",
+    "height": "76px"
+  },
+  "chips": [
+    {
+      "label": "Hannover",
+      "background": "#FFFFFF",
+      "color": "#15183A",
+      "padding": "0px 16px",
+      "borderRadius": "999px",
+      "border": "1px solid rgb(214, 219, 234)",
+      "boxShadow": "none",
+      "fontSize": "15.2px",
+      "fontWeight": "600",
+      "height": "40px"
+    },
+    {
+      "label": "Lobpreis",
+      "background": "#15183A",
+      "color": "#FFFFFF",
+      "padding": "0px 16px",
+      "borderRadius": "999px",
+      "border": "1px solid rgb(21, 24, 58)",
+      "boxShadow": "none",
+      "fontSize": "15.2px",
+      "fontWeight": "600",
+      "height": "40px"
+    }
+  ],
+  "statCells": [],
+  "tabs": [],
+  "backgrounds": [
+    {
+      "value": "linear-gradient(rgba(13, 16, 48, 0.7) 0%, rgba(13, 16, 48, 0) 24%), linear-gradient(0deg, rgba(13, 16, 48, 0.94) 0%, rgba(13, 16, 48, 0.6) 34%, rgba(13, 16, 48, 0) 68%), linear-gradient(90deg, rgba(13, 16, 48, 0.55) 0%, rgba(13, 16, 48, 0) 62%)",
+      "area": 2073600
+    }
+  ],
+  "glass": [
+    {
+      "backdropFilter": "blur(14px) saturate(1.4)",
+      "background": "rgba(13, 16, 48, 0.9)",
+      "border": "0px none rgb(255, 255, 255)",
+      "borderRadius": "0px",
+      "boxShadow": "rgba(255, 255, 255, 0.08) 0px 1px 0px 0px",
+      "area": 145920
+    }
+  ]
+}

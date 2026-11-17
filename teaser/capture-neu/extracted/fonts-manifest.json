@@ -1,0 +1,127 @@
+{
+  "files": [
+    {
+      "file": "archivo-normal-latin-ext.woff2",
+      "family": "Archivo",
+      "rawFamily": "Archivo SemiBold",
+      "subfamily": "Regular",
+      "postscript": "Archivo-SemiBold",
+      "weight": 600,
+      "style": "normal",
+      "variationAxes": [
+        "wght",
+        "wdth"
+      ],
+      "identified": true,
+      "isIcon": false
+    },
+    {
+      "file": "archivo-normal-latin.woff2",
+      "family": "Archivo",
+      "rawFamily": "Archivo SemiBold",
+      "subfamily": "Regular",
+      "postscript": "Archivo-SemiBold",
+      "weight": 600,
+      "style": "normal",
+      "variationAxes": [
+        "wght",
+        "wdth"
+      ],
+      "identified": true,
+      "isIcon": false
+    },
+    {
+      "file": "source-serif-4-italic-latin-ext.woff2",
+      "family": "Source Serif 4",
+      "rawFamily": "Source Serif 4",
+      "subfamily": "Italic",
+      "postscript": "SourceSerif4Italic-Italic",
+      "weight": 400,
+      "style": "italic",
+      "variationAxes": [
+        "wght",
+        "opsz"
+      ],
+      "identified": true,
+      "isIcon": false
+    },
+    {
+      "file": "source-serif-4-italic-latin.woff2",
+      "family": "Source Serif 4",
+      "rawFamily": "Source Serif 4",
+      "subfamily": "Italic",
+      "postscript": "SourceSerif4Italic-Italic",
+      "weight": 400,
+      "style": "italic",
+      "variationAxes": [
+        "wght",
+        "opsz"
+      ],
+      "identified": true,
+      "isIcon": false
+    },
+    {
+      "file": "source-serif-4-normal-latin-ext.woff2",
+      "family": "Source Serif 4",
+      "rawFamily": "Source Serif 4",
+      "subfamily": "Regular",
+      "postscript": "SourceSerif4Roman-Regular",
+      "weight": 400,
+      "style": "normal",
+      "variationAxes": [
+        "wght",
+        "opsz"
+      ],
+      "identified": true,
+      "isIcon": false
+    },
+    {
+      "file": "source-serif-4-normal-latin.woff2",
+      "family": "Source Serif 4",
+      "rawFamily": "Source Serif 4",
+      "subfamily": "Regular",
+      "postscript": "SourceSerif4Roman-Regular",
+      "weight": 400,
+      "style": "normal",
+      "variationAxes": [
+        "wght",
+        "opsz"
+      ],
+      "identified": true,
+      "isIcon": false
+    }
+  ],
+  "families": [
+    {
+      "family": "Archivo",
+      "weights": [
+        600
+      ],
+      "variable": true,
+      "fileCount": 2,
+      "files": [
+        "archivo-normal-latin-ext.woff2",
+        "archivo-normal-latin.woff2"
+      ]
+    },
+    {
+      "family": "Source Serif 4",
+      "weights": [
+        400
+      ],
+      "variable": true,
+      "fileCount": 4,
+      "files": [
+        "source-serif-4-italic-latin-ext.woff2",
+        "source-serif-4-italic-latin.woff2",
+        "source-serif-4-normal-latin-ext.woff2",
+        "source-serif-4-normal-latin.woff2"
+      ]
+    }
+  ],
+  "unidentified": [],
+  "meta": {
+    "generatedAt": "2026-11-17T21:28:32.530Z",
+    "tool": "fontkit"
+  }
+}

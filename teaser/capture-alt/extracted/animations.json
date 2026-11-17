@@ -1,0 +1,247 @@
+{
+  "summary": {
+    "webAnimations": 6,
+    "cssDeclarations": 41,
+    "scrollTargets": 12,
+    "cdpAnimations": 27,
+    "canvases": 0
+  },
+  "namedAnimations": [],
+  "scrollTriggeredElements": 12,
+  "representativeAnimations": [
+    {
+      "type": "CSSTransition",
+      "playState": "running",
+      "animationName": null,
+      "targetSelector": "a.nav-top-link",
+      "targetRect": {
+        "x": 1610.046875,
+        "y": 30,
+        "width": 53.390625,
+        "height": 46,
+        "top": 30,
+        "right": 1663.4375,
+        "bottom": 76,
+        "left": 1610.046875
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "lineHeight": "26px",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "lineHeight": "49px",
+          "computedOffset": 1
+        }
+      ],
+      "timing": {
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease",
+        "direction": "normal"
+      }
+    },
+    {
+      "type": "CSSTransition",
+      "playState": "running",
+      "animationName": null,
+      "targetSelector": "a.nav-top-link",
+      "targetRect": {
+        "x": 1673.4375,
+        "y": 30,
+        "width": 40.1875,
+        "height": 46,
+        "top": 30,
+        "right": 1713.625,
+        "bottom": 76,
+        "left": 1673.4375
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "lineHeight": "26px",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "lineHeight": "49px",
+          "computedOffset": 1
+        }
+      ],
+      "timing": {
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease",
+        "direction": "normal"
+      }
+    },
+    {
+      "type": "CSSTransition",
+      "playState": "running",
+      "animationName": null,
+      "targetSelector": "a.nav-top-link",
+      "targetRect": {
+        "x": 1723.625,
+        "y": 30,
+        "width": 32.578125,
+        "height": 46,
+        "top": 30,
+        "right": 1756.203125,
+        "bottom": 76,
+        "left": 1723.625
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "lineHeight": "26px",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "lineHeight": "49px",
+          "computedOffset": 1
+        }
+      ],
+      "timing": {
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease",
+        "direction": "normal"
+      }
+    },
+    {
+      "type": "CSSTransition",
+      "playState": "running",
+      "animationName": null,
+      "targetSelector": "a.nav-top-link",
+      "targetRect": {
+        "x": 1766.203125,
+        "y": 30,
+        "width": 48.796875,
+        "height": 46,
+        "top": 30,
+        "right": 1815,
+        "bottom": 76,
+        "left": 1766.203125
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "lineHeight": "26px",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "lineHeight": "49px",
+          "computedOffset": 1
+        }
+      ],
+      "timing": {
+        "duration": 200,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease",
+        "direction": "normal"
+      }
+    },
+    {
+      "type": "CSSTransition",
+      "playState": "running",
+      "animationName": null,
+      "targetSelector": "#top-link.back-to-top.button.icon",
+      "targetRect": {
+        "x": 1851.625,
+        "y": 1013.828125,
+        "width": 46.171875,
+        "height": 46.171875,
+        "top": 1013.828125,
+        "right": 1897.796875,
+        "bottom": 1060,
+        "left": 1851.625
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "opacity": "1",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "opacity": "0",
+          "computedOffset": 1
+        }
+      ],
+      "timing": {
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease",
+        "direction": "normal"
+      }
+    },
+    {
+      "type": "CSSTransition",
+      "playState": "running",
+      "animationName": null,
+      "targetSelector": "#top-link.back-to-top.button.icon",
+      "targetRect": {
+        "x": 1851.625,
+        "y": 1013.828125,
+        "width": 46.171875,
+        "height": 46.171875,
+        "top": 1013.828125,
+        "right": 1897.796875,
+        "bottom": 1060,
+        "left": 1851.625
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "translateY(0px)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "translateY(30%)",
+          "computedOffset": 1
+        }
+      ],
+      "timing": {
+        "duration": 300,
+        "delay": 0,
+        "iterations": 1,
+        "easing": "ease",
+        "direction": "normal"
+      }
+    }
+  ]
+}

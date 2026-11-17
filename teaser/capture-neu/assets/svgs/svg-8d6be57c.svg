@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 368 491" role="img" aria-labelledby="map-title">
+            <title id="map-title">Karte von Deutschland mit den acht Städten, in denen sich Erweckungszellen treffen</title>
+            <path class="map__land" d="M62.0 117.6 L58.2 105.6 L67.6 93.6 L84.6 92.4 L94.0 93.6 L96.6 104.4 L103.4 98.4 L112.8 102.6 L118.4 83.4 L129.7 84.6 L135.3 81.6 L125.2 73.8 L124.4 67.8 L115.8 57.0 L131.6 46.8 L118.0 31.8 L116.5 21.0 L129.7 23.4 L145.8 25.8 L162.8 29.4 L168.4 35.4 L161.3 47.4 L172.9 51.6 L192.8 56.4 L208.6 45.6 L204.9 53.4 L198.1 69.6 L200.0 78.0 L212.4 78.6 L221.8 81.6 L227.4 70.8 L246.2 64.8 L261.3 49.2 L278.2 48.6 L283.8 57.6 L289.5 39.6 L296.2 34.8 L305.3 41.4 L306.4 57.6 L295.1 69.6 L310.1 66.6 L325.9 79.8 L327.8 91.8 L332.7 115.8 L332.7 129.6 L323.3 143.4 L342.1 160.8 L338.3 174.6 L344.7 198.6 L344.7 222.6 L356.4 240.6 L348.5 263.4 L340.2 259.8 L336.5 252.6 L328.9 257.4 L326.3 262.2 L308.3 271.8 L298.9 276.6 L278.9 290.4 L260.1 294.0 L254.5 300.6 L246.2 296.4 L246.2 312.6 L259.4 330.6 L263.1 342.6 L276.3 354.6 L295.1 372.6 L311.6 389.4 L307.1 404.4 L297.0 402.0 L296.2 408.0 L281.2 420.0 L273.7 426.0 L277.4 439.2 L279.3 445.2 L283.1 456.6 L279.3 467.4 L270.7 456.6 L260.1 454.8 L248.9 459.6 L236.8 460.8 L214.6 469.2 L204.1 471.6 L193.6 461.4 L184.2 462.6 L174.0 479.4 L165.4 463.8 L156.0 462.6 L136.4 456.0 L125.9 456.6 L118.4 452.4 L110.9 457.8 L100.0 458.4 L76.7 460.2 L75.2 450.6 L76.3 433.8 L84.9 401.4 L94.0 387.6 L100.7 377.4 L89.8 373.2 L77.0 370.8 L67.6 365.4 L54.5 366.6 L45.1 365.4 L37.6 354.6 L30.4 347.4 L35.7 332.4 L30.0 324.6 L21.8 307.8 L27.0 300.6 L31.9 294.6 L25.9 282.6 L17.6 270.6 L19.5 260.4 L12.0 252.6 L23.3 243.6 L19.5 230.4 L25.2 224.4 L15.0 207.6 L26.3 203.4 L47.0 197.4 L55.2 183.0 L57.1 172.8 L43.2 165.6 L56.4 156.6 L62.0 135.6 Z"></path>
+
+            <g class="map__origin" transform="translate(228.6 187.8)">
+              <circle r="5"></circle>
+              <text x="0" y="18" text-anchor="middle">Magdeburg, seit 2001</text>
+            </g>
+
+            <g class="map__city" data-city="hannover" transform="translate(157.1 173.4)"><circle class="halo" r="16"></circle><circle class="dot" r="5.5"></circle><text x="10" y="4">Hannover</text></g>
+            <g class="map__city" data-city="berlin" transform="translate(295.1 164.4)"><circle class="halo" r="16"></circle><circle class="dot" r="5.5"></circle><text x="0" y="-12" text-anchor="middle">Berlin</text></g>
+            <g class="map__city" data-city="essen" transform="translate(54.9 228)"><circle class="halo" r="16"></circle><circle class="dot" r="5.5"></circle><text x="-9" y="16" text-anchor="end">Essen</text></g>
+            <g class="map__city" data-city="dortmund" transform="translate(72.2 225)"><circle class="halo" r="16"></circle><circle class="dot" r="5.5"></circle><text x="9" y="-8">Dortmund</text></g>
+            <g class="map__city" data-city="bonn" transform="translate(58.2 271.8)"><circle class="halo" r="16"></circle><circle class="dot" r="5.5"></circle><text x="10" y="4">Bonn</text></g>
+            <g class="map__city" data-city="fulda" transform="translate(155.2 282.6)"><circle class="halo" r="16"></circle><circle class="dot" r="5.5"></circle><text x="10" y="4">Fulda</text></g>
+            <g class="map__city" data-city="ludwigshafen" transform="translate(108.6 346.8)"><circle class="halo" r="16"></circle><circle class="dot" r="5.5"></circle><text x="10" y="4">Ludwigshafen</text></g>
+            <g class="map__city" data-city="muenchen" transform="translate(226.7 427.2)"><circle class="halo" r="16"></circle><circle class="dot" r="5.5"></circle><text x="10" y="4">München</text></g>
+          </svg>

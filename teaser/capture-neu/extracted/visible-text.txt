@@ -1,0 +1,306 @@
+[a] Zum Inhalt springen
+[span] Wach Auf
+[a] Über uns
+[a] Unsere Geschichte
+[a] Erweckungszellen
+[a] Veranstaltungen
+[a] Mitglied werden
+[span] Menü
+[span] Stärke die Kirche.
+[span] Verändere das Land.
+[p] Wach Auf ist eine Missionsbewegung von Christen aus vielen Nationen, Kirchen und Städten. Seit 2001 beten wir für Deutschland und bringen das Evangelium in unsere Städte.
+[a] Erweckungszelle finden
+[a] Mehr über uns
+[p] Erweckungskonferenz Fulda 2024
+[h2] Keine Gemeinde, sondern ein Netzwerk, das Gemeinden stärkt
+[p] Wach Auf wurde 2001 in Magdeburg gegründet. Heute verbindet die Bewegung Christen aus unterschiedlichen Nationen, Kirchen und deutschen Städten. Wir bekennen, dass Jesus Christus der Weg, die Wahrheit und das Leben ist – der einzige Weg zu Gott.
+[p] Wir unterstützen Ortsgemeinden vor allem in Fürbitte und Evangelisation. Denn wir glauben: Eine nachhaltige Erweckung in Deutschland braucht eine erweckte Kirche, die bibeltreu lebt und den Missionsbefehl ausführt.
+[dt] Gegründet
+[dd] 2001 in Magdeburg
+[dt] Eingetragener Verein
+[dd] seit 2013
+[dt] Mitglieder
+[dd] rund 90
+[dt] Regionen
+[dd] 4, für alle 16 Bundesländer
+[span] 2:48
+[span] Wer sind wir?
+[span] Wach Auf in knapp drei Minuten
+[time] 27. Januar 2001
+[h2] Wo alles begann
+[p] Drei junge Christen aus Kamerun, zum Studium nach Deutschland gekommen, verbringen eine Nacht im Gebet und stellen sich Gott für dieses Land zur Verfügung. Daraus ist Wach Auf geworden.
+[time] Ende 2000
+[p] Im Gespräch und im Gebet merken die drei Studenten, dass sie dieselbe Last tragen: Gott liebt die Menschen in diesem Land, und die Gemeinde braucht eine Erweckung. Von deutscher Kultur wissen sie noch wenig – aber sie spüren, dass Gott einen Plan für Deutschland hat.
+[time] 27. Januar 2001, Magdeburg
+[p] Nach Wochen, in denen jeder für sich gebetet hat, kommen sie zu einer Gebetsnacht zusammen. Jeder wägt ab, was es kostet – und spricht es dann aus:
+[p] „Vater, ich bin bereit.“
+[cite] Der Vers, der die drei in dieser Nacht prägte, ist bis heute unser Leitvers: Jesaja 6,8.
+[time] Februar 2001
+[p] Einen Monat später sind sie zu viert. Sie besuchen eine Stadt nach der anderen und laden Geschwister ein, mit ins Boot zu steigen.
+[time] Juli 2001, Stuttgart
+[p] Beim Treffen in Stuttgart sind es schon 25.
+[time] 2002
+[p] Ein Jahr später kommen fast 100 Menschen zusammen. Auf die ersten Gebetsnächte folgen Bibelarbeiten und Gebetsfreizeiten – und viele Gemeinden öffnen ihre Türen.
+[time] 2013
+[p] Wach Auf wird ein eingetragener Verein.
+[time] 25. Juni 2022, Bonn
+[p] 20 Jahre Wach Auf: Wir feiern gemeinsam, was Gott aus einer Gebetsnacht gemacht hat.
+[button] Einladung zum Jubiläum ansehen
+[time] Heute
+[p] Acht Erweckungszellen in vier Regionen, rund 90 Mitglieder aus vielen Nationen – und bei jeder Konferenz neue Gesichter.
+[h3] Die Gründer erzählen
+[span] 9:50
+[span] Wie Wach Auf entstanden ist
+[span] Ein Mitgründer erzählt
+[p] „Ich sehe einfach die Hand Gottes, die uns lenkt.“
+[span] 5:23
+[span] Was Wach Auf will
+[span] Ein früherer Vorsitzender über die Vision
+[p] „Unser Ziel ist es, selbst erweckt zu sein – und dann andere zu erwecken.“
+[h3] In Dankbarkeit
+[p] Wir danken den Gründern und allen, die seit 2001 gebetet, Türen geöffnet und diesen Weg mitgegangen sind. Viele der ersten Geschwister leben heute in anderen Städten und Ländern – ihr Gebet trägt diese Bewegung bis heute. Die Vision ist dieselbe geblieben. Jetzt ist unsere Generation dran, sie weiterzutragen.
+[a] Die Vision mittragen
+[a] Erweckungszelle finden
+[h2] Worauf unsere Vision steht
+[p] Wir vertrauen Gott für einen Wind der Erweckung, der über ganz Deutschland weht. Drei Säulen tragen unsere Arbeit.
+[h3] Fürbitte
+[p] Wir beten regelmäßig und gezielt für unsere Städte, unsere Gemeinden und für Deutschland.
+[h3] Evangelisation
+[p] Gemeinsam mit Ortsgemeinden gehen wir auf Menschen zu und laden sie ein, Jesus kennenzulernen.
+[h3] Unterweisung im Wort
+[p] Wir lernen zusammen aus der Bibel und wachsen im Glauben – in echter Gemeinschaft nach dem Vorbild der Urgemeinde.
+[h3] Jahresthema 2026: Ausgerüstet zur Alltagsmission
+[p] Nach einem Jahr über ausgewogenen Dienst geht es jetzt um den Alltag: Jede und jeder von uns soll die nötige Ausrüstung bekommen, um dort, wo wir leben und arbeiten, Zeuge Christi zu sein.
+[p] vgl. 2. Korinther 2,14
+[p] „Wen soll ich senden, und wer wird für uns gehen? Da sprach ich: Hier bin ich, sende mich!“
+[cite] Jesaja 6,8
+[h2] Was Menschen bei uns erleben
+[p] Nach jeder Konferenz erzählen Geschwister, was Gott in ihrem Leben bewegt hat. Hier sind ein paar Stimmen.
+[a] Mehr Stimmen auf Instagram
+[strong] Joel
+[span] erzählt von seiner Erfahrung
+[small] April 2026
+[strong] Vulon
+[span] , eine Woche nach der Erweckungskonferenz
+[small] April 2026
+[strong] Mitglieder
+[span] über das, was Gott sie gelehrt hat
+[small] März 2025
+[title] Karte von Deutschland mit den acht Städten, in denen sich Erweckungszellen treffen
+[text] Magdeburg, seit 2001
+[text] Hannover
+[text] Berlin
+[text] Essen
+[text] Dortmund
+[text] Bonn
+[text] Fulda
+[text] Ludwigshafen
+[text] München
+[h2] Erweckungszellen in acht Städten
+[p] In einer Erweckungszelle treffen sich Christen aus verschiedenen Gemeinden. Sie beten für ihre Stadt, stärken ihre Ortsgemeinden und erreichen Menschen mit dem Evangelium. Je nach Stadt trifft sich eine Zelle ein- bis viermal im Monat.
+[strong] Nord
+[span] Alle übrigen Bundesländer
+[button] Hannover
+[button] Berlin
+[strong] NRW
+[span] Nordrhein-Westfalen
+[button] Essen
+[button] Dortmund
+[button] Bonn
+[strong] HRS
+[span] Hessen, Rheinland-Pfalz, Saarland
+[button] Fulda
+[button] Ludwigshafen
+[strong] Süd
+[span] Bayern, Baden-Württemberg
+[button] München
+[p] Wähle eine Stadt, um eine Zelle kennenzulernen. Deine Stadt ist nicht dabei? Schreib uns trotzdem – vielleicht entsteht bei dir die nächste Zelle.
+[p] Komm einfach mal vorbei. Schreib uns kurz, dann bringen wir dich mit den Leuten vor Ort in Kontakt und sagen dir, wann das nächste Treffen ist.
+[h2] Veranstaltungen
+[p] Konferenzen, Retraiten und Gebetsabende – hier findest du, was als Nächstes ansteht und was zuletzt war.
+[p] Der nächste Termin steht noch nicht fest.
+[p] Trag dich in den Newsletter ein, dann erfährst du als Erstes davon.
+[label] E-Mail-Adresse
+[button] Newsletter abonnieren
+[span] 1:02:35
+[p] Zuletzt: 1.–4. Oktober 2026, Gelsenkirchen
+[h3] Gebetskonferenz „Gebet als Vorbereitung für die Mission“
+[p] Verpasst? Das erste Plenum mit Marco kannst du hier in voller Länge ansehen.
+[h3] Rückblick auf unsere Konferenzen
+[p] Oktober 2026
+[h4] Gebetskonferenz, Gelsenkirchen
+[p] „Gebet als Vorbereitung für die Mission“
+[button] Plenum 1 ansehen
+[p] 2026
+[h4] Regionale Retraite NRW, Bonn
+[p] „Que ta lumière brille et soit vue de tous“
+[a] Beitrag auf Instagram
+[p] April 2026
+[h4] Erweckungskonferenz, Gelsenkirchen
+[p] 16.–19. April in der Kirche 62
+[a] Stimmen danach
+[p] Juni 2025
+[h4] Regionale Retraite NRW, Gelsenkirchen
+[p] „L’équilibre dans le service“
+[button] Highlights ansehen
+[p] 2025
+[h4] Erweckungskonferenz, Fulda
+[p] „Feurig für sein Werk“
+[button] Einladungsvideo ansehen
+[p] Oktober 2024
+[h4] Erweckungskonferenz, Fulda
+[p] „Sein Volk wird zusammengeführt“
+[button] Tag 3 ansehen
+[p] November 2023
+[h4] Erweckungskonferenz, Gelsenkirchen
+[p] „On Fire“
+[button] Trailer ansehen
+[p] 2023
+[h4] Erweckungskonferenz, Fulda
+[p] „Wonach Gott sucht“, Teil 2
+[button] Rückblick ansehen
+[p] 2019
+[h4] Erweckungskonferenz, Fulda
+[p] „Was hast du da in deiner Hand?“
+[button] Rückblick ansehen
+[h2] Videos zum Anschauen
+[p] Lobpreis, Einsätze in den Städten, Gespräche und Predigten von unserem YouTube-Kanal „Licht in der Stadt“.
+[a] Alle Videos auf YouTube
+[button] Lobpreis
+[button] Tanz & Pantomime
+[button] Licht in der Stadt
+[button] Interviews
+[button] Lehre
+[span] 7:12
+[span] Hörer des Gebets
+[span] Wach-Auf Worship (Cover)
+[span] 4:17
+[span] Sein Reich
+[span] Wach-Auf Worship
+[span] 7:43
+[span] Was hast du da in deiner Hand?
+[span] feat. Cynthia Nya, Fulda 2019
+[span] 4:55
+[span] My Light
+[span] Tanz
+[span] 4:56
+[span] Yahweh
+[span] Tanz von Wach Auf P.S.D
+[span] 4:46
+[span] Knocking Skit
+[span] Pantomime auf der Straße
+[span] 3:32
+[span] Missionseinsatz Essen 2019
+[span] Rückblick
+[span] 4:48
+[span] Essen, Oktober 2018
+[span] Rückblick
+[span] 1:26
+[span] Magdeburg
+[span] Einsatz in der Gründungsstadt
+[span] 5:22
+[span] Arno Backhaus
+[span] Licht in der Stadt, Essen 2019
+[span] 6:04
+[span] Bastian Decker
+[span] Licht in der Stadt, Essen 2019
+[span] 2:47
+[span] Michael Sternkopf
+[span] Licht in der Stadt, Essen 2019
+[span] 16:32
+[span] Muss jeder evangelisieren?
+[span] Philippe K. und Pastor Daddi im Gespräch
+[span] 24:17
+[span] Muss jeder evangelisieren? Teil 2
+[span] Philippe K. und Pastor Daddi im Gespräch
+[span] 39:52
+[span] Wonach Gott sucht
+[span] Philippe Kamdem, Fulda 2022
+[h2] Das Leitungsteam
+[p] Ehrenamtlich, aus verschiedenen Gemeinden und Städten – und für deine Fragen erreichbar.
+[h3] Cedric Poutong
+[p] 1. Vorsitzender
+[summary] Mehr über Cedric
+[p] Ich bin mit Muriel verheiratet, wir wohnen mit unseren drei Kindern in Lehrte bei Hannover. Im Christlichen Zentrum Hannover leite ich das Evangelisationsteam und organisiere Outreaches mit anderen Gemeinden der Stadt. Beruflich arbeite ich im Bereich Künstliche Intelligenz.
+[a] E-Mail an Cedric
+[h3] Leonel Ketcha
+[p] 2. Vorsitzender
+[summary] Mehr über Leonel
+[p] Ich bin mit Ariane verheiratet, wir wohnen mit unseren zwei Kindern in Königswinter. Unsere Gemeinde ist die Kirche für Bonn (KFB), und wir sind Teil der Erweckungszelle Bonn. Von Beruf bin ich Altenpfleger.
+[a] E-Mail an Leonel
+[h3] Thierry Wouanang Yota
+[p] Schriftführer
+[summary] Mehr über Thierry
+[p] Ich wohne mit meiner Frau Elisabeth in Berlin und arbeite als Lehrkraft für DaF/DaZ, Grundbildung und Sprachdiagnostik. Unser geistliches Zuhause ist die Every Nation Kirche Berlin, und wir sind Teil der Erweckungszelle Berlin.
+[a] E-Mail an Thierry
+[h3] Ulrich Quentin Tchoudji
+[p] Schatzmeister
+[summary] Mehr über Ulrich
+[p] Ich arbeite als Softwareentwickler und bin mit Emerencienne verheiratet; wir haben einen Sohn. Wir wohnen in Sankt Augustin, unsere Gemeinde ist das Centrum Lebendiges Wort (CLW), und wir sind Teil der Erweckungszelle Bonn.
+[a] E-Mail an Ulrich
+[h3] Stéphane Tchangang
+[p] Berater für interkulturelle Fragen
+[summary] Mehr über Stéphane
+[p] Stéphane ist Pastor der EFG Pforzheim und Gründer der Initiative Across Borders. Er beschäftigt sich mit interkulturellen Studien, Mission aus der Mehrheitswelt und der Transformation der Kirche. Als ehemaliger Vorsitzender von Wach Auf begleitet er das Leitungsteam in der aktuellen Phase der Neuausrichtung.
+[a] E-Mail an Stéphane
+[h2] Mitglied werden
+[p] Als Mitglied trägst du die Bewegung mit. Der Antrag dauert nur ein paar Minuten.
+[strong] Beten
+[li] in einer Erweckungszelle oder dort, wo du lebst.
+[strong] Mitmachen
+[li] mit deinen Gaben bei Einsätzen und Veranstaltungen.
+[strong] Mittragen
+[li] , damit die Arbeit in allen vier Regionen weitergeht.
+[a] Mitgliedsantrag ausfüllen
+[h2] Spenden
+[p] Deine Spende macht Gebetsabende, Einsätze und Konferenzen möglich.
+[dt] Empfänger
+[dd] Wach Auf e.V.
+[dt] IBAN
+[dd] DE36 5009 2100 0001 9959 01
+[dt] BIC
+[dd] GENODE51BH2
+[dt] Bank
+[dd] Freikirchen.Bank eG
+[dt] Verwendungszweck
+[dd] Spende, gern mit deinem Namen oder Projekt
+[button] IBAN kopieren
+[a] Mit PayPal spenden
+[h2] Schreib uns
+[p] Du möchtest eine Erweckungszelle besuchen, uns in deine Gemeinde einladen oder hast eine Frage? Schreib uns, wir melden uns bei dir.
+[label] Name
+[label] E-Mail-Adresse
+[label] Betreff
+[label] Nachricht
+[span] Ich habe die
+[a] Datenschutzerklärung
+[span] gelesen und bin einverstanden, dass Wach Auf e.V. mich per E-Mail kontaktiert.
+[button] Nachricht senden
+[h2] Neues auf Instagram
+[a] @wach_auf_e.v
+[a] Auf Instagram folgen
+[strong] Wach Auf e.V.
+[p] Stärke die Kirche, verändere das Land.
+[a] Über uns
+[a] Unsere Geschichte
+[a] Erweckungszellen
+[a] Veranstaltungen
+[a] Mitglied werden
+[h2] Rechtliches
+[a] Impressum
+[a] Datenschutz
+[h2] Folge uns
+[a] Instagram
+[a] Facebook
+[p] Wach Auf e.V.
+[p] Dieses Video liegt bei
+[strong] YouTube
+[p] . Wenn du es abspielst, werden Daten wie deine IP-Adresse an den Anbieter übertragen. Mehr dazu in der
+[a] Datenschutzerklärung
+[span] Videos von
+[span] YouTube
+[span] künftig direkt abspielen
+[button] Video abspielen
+[span] Auf
+[span] YouTube
+[span] öffnen

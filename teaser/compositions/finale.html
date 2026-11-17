@@ -1,0 +1,201 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "Archivo";
+      font-style: normal;
+      font-weight: 400 900;
+      font-stretch: 62% 125%;
+      src: url("assets/fonts/archivo-normal-latin-ext.woff2") format("woff2");
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+    @font-face {
+      font-family: "Archivo";
+      font-style: normal;
+      font-weight: 400 900;
+      font-stretch: 62% 125%;
+      src: url("assets/fonts/archivo-normal-latin.woff2") format("woff2");
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #161a44;
+      font-family: "Archivo", sans-serif;
+    }
+    .f-abs {
+      position: absolute;
+      display: block;
+    }
+    #f-phone {
+      position: absolute;
+      left: 487px;
+      top: 100px;
+      width: 426px;
+      height: 880px;
+      border-radius: 62px;
+      background: #0d1030;
+      box-shadow: 0 0 0 3px #3a3f7a, 0 40px 90px rgba(5, 7, 25, 0.55);
+    }
+    #f-screen {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+    #f-desk {
+      position: absolute;
+      inset: 0;
+      background: #f2f4fa;
+    }
+    .f-mob {
+      position: absolute;
+      left: 505px;
+      top: 118px;
+      width: 390px;
+      height: 844px;
+      display: block;
+    }
+    #f-tap {
+      position: absolute;
+      left: -26px;
+      top: -26px;
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.55);
+      box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.8);
+      opacity: 0;
+    }
+    #f-lang-box {
+      position: absolute;
+      left: 1010px;
+      top: 452px;
+      width: 760px;
+      height: 176px;
+      overflow: hidden;
+    }
+    .f-lang {
+      position: absolute;
+      left: 0;
+      top: 0;
+      margin: 0;
+      font-size: 128px;
+      font-weight: 850;
+      font-stretch: 112%;
+      line-height: 1.3;
+      letter-spacing: -0.025em;
+      color: #ffffff;
+      white-space: nowrap;
+    }
+    #f-sky {
+      position: absolute;
+      inset: 0;
+      background: #f2f4fa;
+    }
+    #f-logo {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 280px;
+      height: 280px;
+      display: block;
+    }
+    .f-motto {
+      position: absolute;
+      margin: 0;
+      font-size: 80px;
+      font-weight: 850;
+      font-stretch: 112%;
+      line-height: 1;
+      letter-spacing: -0.025em;
+      color: #15183a;
+      white-space: nowrap;
+    }
+  </style>
+
+  <div id="root" data-composition-id="finale" data-width="1920" data-height="1080">
+    <div id="f-phone"></div>
+
+    <div id="f-screen">
+      <!-- the last desktop frame, rebuilt from the same plates: it shrinks into the phone -->
+      <div id="f-desk">
+        <img class="f-abs" style="left: 0; top: 60.2px; width: 1920px" src="assets/shots/neu-videos-stadt.jpg" alt="" />
+        <img class="f-abs" style="left: 0; top: 834.08px; width: 1920px" src="assets/shots/neu-team.jpg" alt="" />
+        <img class="f-abs" style="left: 0; top: 0; width: 1920px; height: 76px" src="assets/shots/neu-header-scrolled.png" alt="" />
+      </div>
+      <img id="f-mob-de" class="f-mob" style="opacity: 0" src="assets/shots/mobil-mitmachen-de.png" alt="" />
+      <img id="f-mob-fr" class="f-mob" style="opacity: 0" src="assets/shots/mobil-mitmachen-fr.png" alt="" />
+      <img id="f-mob-en" class="f-mob" style="opacity: 0" src="assets/shots/mobil-mitmachen-en.png" alt="" />
+    </div>
+    <div id="f-tap"></div>
+
+    <div id="f-lang-box" data-layout-allow-overflow>
+      <p class="f-lang" id="f-lang-de">Deutsch</p>
+      <p class="f-lang" id="f-lang-fr">Français</p>
+      <p class="f-lang" id="f-lang-en">English</p>
+      <p class="f-lang" id="f-lang-de2">Deutsch</p>
+    </div>
+
+    <div id="f-sky"></div>
+    <img id="f-logo" src="assets/media/logo-wach-auf.png" alt="Wach Auf e.V." />
+    <p class="f-motto" id="f-motto1">Stärke die Kirche.</p>
+    <p class="f-motto" id="f-motto2">Verändere das Land.</p>
+  </div>
+
+  <script>
+    (() => {
+      const tl = gsap.timeline({ paused: true });
+
+      // phone screen, lang buttons and logo, measured on the real mobile page (390 x 844)
+      const SX = 505, SY = 118;
+      const tapAt = { de: [SX + 252.5, SY + 38], fr: [SX + 282.6, SY + 38], en: [SX + 312.8, SY + 38] };
+      const LOGO = { x: 340, y: 400, size: 280 };   // end-card lockup, logo left of the motto
+      const MOTTO_X = LOGO.x + LOGO.size + 64;
+
+      // ---------- start states (applied at build so frame 0 shows them) ----------
+      gsap.set("#f-screen", { clipPath: "inset(0px 0px 0px 0px round 0px)" });
+      gsap.set("#f-desk", { transformOrigin: "700px 540px", scale: 1, opacity: 1 });
+      gsap.set("#f-phone", { opacity: 0, scale: 1.06, y: 0, transformOrigin: "50% 50%" });
+      gsap.set(".f-lang", { yPercent: 100 });
+      gsap.set("#f-tap", { opacity: 0, scale: 0.6, x: 0, y: 0 });
+      gsap.set("#f-sky", { clipPath: `circle(0px at ${SX + 38}px ${SY + 38}px)` });
+      gsap.set("#f-logo", { transformOrigin: "0 0", x: SX + 16, y: SY + 16, scale: 44 / 280, opacity: 0 });
+      gsap.set("#f-motto1", { x: MOTTO_X, y: 448, clipPath: "inset(0% 100% 0% 0%)" });
+      gsap.set("#f-motto2", { x: MOTTO_X, y: 548, clipPath: "inset(0% 100% 0% 0%)" });
+
+      // ---------- the page shrinks into a phone ----------
+      tl.to("#f-screen", { clipPath: "inset(118px 1025px 118px 505px round 44px)", duration: 0.75, ease: "power2.inOut" }, 0);
+      tl.to("#f-desk", { scale: 0.32, duration: 0.75, ease: "power2.inOut" }, 0);
+      tl.to("#f-mob-de", { opacity: 1, duration: 0.35, ease: "none" }, 0.3);
+      tl.to("#f-phone", { opacity: 1, scale: 1, duration: 0.45, ease: "power3.out" }, 0.3);
+      tl.to("#f-lang-de", { yPercent: 0, duration: 0.4, ease: "power3.out" }, 0.6);
+
+      // ---------- three taps: FR, EN, back to DE ----------
+      const tap = (t, key, from, to, word, prevWord) => {
+        const [x, y] = tapAt[key];
+        tl.set("#f-tap", { x, y, scale: 0.6, opacity: 1 }, t);
+        tl.to("#f-tap", { scale: 1.25, opacity: 0, duration: 0.35, ease: "power2.out" }, t);
+        tl.set(from, { opacity: 0 }, t);
+        tl.set(to, { opacity: 1 }, t);
+        tl.to(prevWord, { yPercent: -100, duration: 0.28, ease: "power2.in" }, t);
+        tl.fromTo(word, { yPercent: 100 }, { yPercent: 0, duration: 0.32, ease: "power3.out", immediateRender: false }, t + 0.05);
+      };
+      tap(1.15, "fr", "#f-mob-de", "#f-mob-fr", "#f-lang-fr", "#f-lang-de");
+      tap(1.85, "en", "#f-mob-fr", "#f-mob-en", "#f-lang-en", "#f-lang-fr");
+      tap(2.55, "de", "#f-mob-en", "#f-mob-de", "#f-lang-de2", "#f-lang-en");
+
+      // ---------- the logo lifts out of the phone header onto the end card ----------
+      tl.set("#f-logo", { opacity: 1 }, 2.95);
+      tl.to("#f-sky", { clipPath: `circle(2300px at ${SX + 38}px ${SY + 38}px)`, duration: 0.8, ease: "power2.inOut" }, 3.0);
+      tl.to("#f-logo", { x: LOGO.x, y: LOGO.y, scale: 1, duration: 0.8, ease: "power3.inOut" }, 3.0);
+      // once the light ground has covered the phone, the phone world is gone
+      tl.set("#f-lang-box, #f-phone, #f-screen, #f-tap", { opacity: 0 }, 3.8);
+      tl.to("#f-motto1", { clipPath: "inset(0% 0% 0% 0%)", duration: 0.55, ease: "power3.out" }, 3.7);
+      tl.to("#f-motto2", { clipPath: "inset(0% 0% 0% 0%)", duration: 0.55, ease: "power3.out" }, 3.95);
+      tl.set({}, {}, 6.4);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["finale"] = tl;
+    })();
+  </script>
+</template>

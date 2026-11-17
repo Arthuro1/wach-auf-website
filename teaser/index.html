@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="de" data-resolution="landscape">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      /* Wach Auf design tokens (from the redesign's styles.css) */
+      :root {
+        --night: #161a44;
+        --night-deep: #0d1030;
+        --dawn: #f6a805;
+        --sky: #f2f4fa;
+        --ink: #15183a;
+        --mist: #565b84;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: var(--sky);
+      }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="29.4"
+      data-width="1920"
+      data-height="1080"
+    >
+      <!-- Vergleich + Tour durch das neue Design (eine durchgehende Kamerafahrt) -->
+      <div
+        id="desktop"
+        class="clip"
+        data-composition-id="desktop"
+        data-composition-src="compositions/desktop.html"
+        data-start="0"
+        data-duration="23"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+
+      <!-- Handy (DE | FR | EN) und Schlusskarte mit Logo und Motto -->
+      <div
+        id="finale"
+        class="clip"
+        data-composition-id="finale"
+        data-composition-src="compositions/finale.html"
+        data-start="23"
+        data-duration="6.4"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+
+      <!-- Geräusche: nur auf sichtbare Aktionen -->
+      <audio id="sfx-push" class="clip" data-start="4.1" data-duration="0.57" data-track-index="5" data-volume="0.35" src="assets/sfx/whoosh-short.mp3"></audio>
+      <audio id="sfx-click-logo" class="clip" data-start="5.84" data-duration="0.37" data-track-index="6" data-volume="0.5" src="assets/sfx/click-soft.mp3"></audio>
+      <audio id="sfx-click-nav" class="clip" data-start="10.09" data-duration="0.37" data-track-index="6" data-volume="0.5" src="assets/sfx/click-soft.mp3"></audio>
+      <audio id="sfx-scroll-long" class="clip" data-start="13.3" data-duration="0.57" data-track-index="5" data-volume="0.3" src="assets/sfx/whoosh.mp3"></audio>
+      <audio id="sfx-click-fulda" class="clip" data-start="16.59" data-duration="0.37" data-track-index="6" data-volume="0.5" src="assets/sfx/click.mp3"></audio>
+      <audio id="sfx-pop-panel" class="clip" data-start="16.62" data-duration="0.72" data-track-index="7" data-volume="0.25" src="assets/sfx/pop.mp3"></audio>
+      <audio id="sfx-click-tl1" class="clip" data-start="19.59" data-duration="0.37" data-track-index="6" data-volume="0.45" src="assets/sfx/click-soft.mp3"></audio>
+      <audio id="sfx-click-tl2" class="clip" data-start="20.04" data-duration="0.37" data-track-index="7" data-volume="0.45" src="assets/sfx/click.mp3"></audio>
+      <audio id="sfx-click-filter" class="clip" data-start="21.54" data-duration="0.37" data-track-index="6" data-volume="0.5" src="assets/sfx/click-soft.mp3"></audio>
+      <audio id="sfx-morph" class="clip" data-start="23.0" data-duration="0.57" data-track-index="5" data-volume="0.3" src="assets/sfx/whoosh-short.mp3"></audio>
+      <audio id="sfx-tap-fr" class="clip" data-start="24.14" data-duration="0.37" data-track-index="6" data-volume="0.4" src="assets/sfx/click-soft.mp3"></audio>
+      <audio id="sfx-tap-en" class="clip" data-start="24.84" data-duration="0.37" data-track-index="7" data-volume="0.4" src="assets/sfx/click.mp3"></audio>
+      <audio id="sfx-tap-de" class="clip" data-start="25.54" data-duration="0.37" data-track-index="6" data-volume="0.4" src="assets/sfx/click-soft.mp3"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>
