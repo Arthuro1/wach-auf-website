@@ -548,7 +548,7 @@ T.update({
     "Wie Wach Auf e.V. mit deinen Daten umgeht.": ("Comment Wach Auf e.V. traite vos données.", "How Wach Auf e.V. handles your data."),
 })
 
-SAME |= {"Cedric Poutong,", "Prieskamp 1", "31275 Lehrte", "Prieskamp 1, 31275 Lehrte", "info@wach-auf.com"}
+SAME |= {"Cedric Poutong,", "Cedric Poutong, Prieskamp 1, 31275 Lehrte", "Prieskamp 1", "31275 Lehrte", "Prieskamp 1, 31275 Lehrte", "info@wach-auf.com"}
 
 POLICY_NOTICE = {
     "fr": '<p class="notice">Traduction non officielle, fournie à titre informatif. Seule la <a href="../datenschutz.html">version allemande</a> fait foi.</p>',

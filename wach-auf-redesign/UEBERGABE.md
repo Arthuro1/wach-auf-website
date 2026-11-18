@@ -1,22 +1,85 @@
 # Neues Design für wach-auf.com – Übergabe an die Website-Betreuung
 
+**Stand:** 18. 11. 2026 · **Rückfragen und Rückmeldungen** bitte an Arthur, der den Entwurf erstellt hat. Er bleibt bis
+zum Livegang Ansprechpartner und pflegt den Entwurf. Bei ihm liegen außerdem sein Arbeitsordner `tools/` mit
+Hilfsskripten und Originalfotos (nicht in diesem Paket; wo unten `tools/…` steht, ist dieser Ordner gemeint) und die
+passwortgeschützte **Vorschau**: eine Kopie dieses Entwurfs im Netz mit der **Prüfliste** `pruefen.html` zum Abhaken
+(Zugang bei Arthur).
+
 Dieser Ordner enthält einen **Entwurf** für eine modernere, lebendigere Startseite von Wach Auf e.V.
 sowie neue Seiten für Mitgliedsantrag, Impressum und Datenschutzerklärung – alles auf Deutsch, Französisch und Englisch.
 Er ist ein statischer Prototyp (HTML, CSS, JavaScript) und noch **nicht** in WordPress eingebaut.
 Die Live-Seite wurde nicht verändert.
 
-> ⚠️ <mark>Gelb markiert</mark> = muss noch geprüft oder geklärt werden, bevor die neue Seite online geht.
+> ⚠️ <mark>Gelb markiert</mark> = muss noch geprüft oder geklärt werden, bevor die neue Seite online geht. In einem
+> einfachen Texteditor ist das Gelb nicht zu sehen – gemeint sind dann die Stellen mit ⚠️.
+>
 > ✓ **Bestätigt** = in einer Rückmeldung zur Vorschau mit „passt“ beantwortet (Name und Datum stehen dabei).
+
+## Reihenfolge
+
+1. **Sofort möglich**, unabhängig vom neuen Design: die Punkte unter „Dringend, unabhängig vom Design“ und die
+   „Tippfehler auf der aktuellen Seite“ (beide Abschnitte weiter unten). Das Impressum aber erst, wenn Sitz,
+   Registergericht und Registernummer ergänzt, Anschrift und Vertretung bestätigt sind und Cedric einverstanden ist,
+   darin genannt zu werden – am besten vorher auch rechtlich prüfen lassen.
+2. **Das neue Design** erst einbauen, wenn der Vorstand es freigegeben hat, und erst online stellen, wenn die gelben
+   Punkte geklärt sind. Am besten zuerst in einer nicht öffentlichen Testkopie von WordPress (z. B. mit Passwortschutz),
+   nicht direkt auf der Live-Seite.
+
+## Bitte noch nicht
+
+- Die **NEW-FIRE-Fotos** (`media/newfire-2024-…`) nicht in die WordPress-Mediathek hochladen: Dateien dort sind sofort
+  über ihre Adresse öffentlich abrufbar, und die Erlaubnis der Fotografen fehlt noch. Aus demselben Grund diesen Ordner,
+  die ZIP-Datei und die Bilder in `vorschau/` nur intern weitergeben.
+- **Impressum und Datenschutzerklärung** nicht mit gelben Markierungen oder Entwurfshinweisen veröffentlichen.
+- Die **HTML-Kommentare** (`<!-- … -->`) nicht nach WordPress übernehmen: Sie enthalten interne Notizen (Quellen,
+  offene Fragen) und wären im Seitenquelltext für alle lesbar.
+- Die **Formulare** des Entwurfs nicht 1:1 übernehmen: Sie schicken nichts ab, sie sind nur zum Ansehen. In WordPress
+  Contact Form 7 bzw. den Newsletter-Dienst anbinden (siehe „Umsetzung in WordPress“).
+- Die zwei Links auf **czh.de** erst übernehmen, wenn die Website des Christlichen Zentrums Hannover wieder sauber ist
+  (siehe „Website des Christlichen Zentrums Hannover gehackt“).
+
+## Offene Punkte auf einen Blick
+
+Wer ist dran? Die Einzelheiten stehen weiter unten bei den Stellen mit ⚠️.
+
+- **Vorstand**
+  - das neue Design freigeben
+  - fürs Impressum: Vereinssitz, Registergericht und Registernummer; Anschrift (davon hängt auch die zuständige
+    Datenschutz-Aufsichtsbehörde ab) und Vertretung laut Satzung
+  - für die Datenschutzerklärung: bei All-Inkl die Speicherdauer der Server-Protokolle und den Vertrag zur
+    Auftragsverarbeitung; wo die Mitgliederdaten gespeichert werden; Newsletter (Bestätigungs-E-Mail, Versand in Bcc);
+    Anmeldung zu Veranstaltungen und Löschfrist; ob Google und Meta noch unter dem EU-US Data Privacy Framework
+    zertifiziert sind (oder den Juristen fragen)
+  - Angaben auf der Startseite: 7 Gebetshäuser oder 8 Erweckungszellen; Konferenz in Heilbronn (Juli 2026); Gebet in
+    Essen-Kettwig (Oktober 2018); Instagram-Konto @licht_in_der_stadt; bei den genannten Gemeinden nachfragen, ob sie so
+    genannt werden möchten; echter PayPal-Spendenlink
+  - schriftlich festhalten, wer die Einverständnisse eingeholt hat
+- **Cedric:** zustimmen, dass er im Impressum als Verantwortlicher für den Inhalt genannt wird. Außerdem, aber keine
+  Voraussetzung für den Livegang: das Christliche Zentrum Hannover auf seine gehackte Website hinweisen.
+- **Leonel:** Gemeinde im Steckbrief – VitaKirche statt „Kirche für Bonn (KFB)“.
+- **Jemand von Wach Auf mit Kontakt zu NEW FIRE:** die Fotografen Julia Althoff und @holgerkayser sowie NEW FIRE /
+  Gemeinsam für Essen e.V. um Erlaubnis für die zehn Fotos bitten.
+- **Muttersprachler FR und EN:** Übersetzungen gegenlesen.
+- **Jurist:** Impressum und Datenschutzerklärung prüfen, auch ob die Angabe nach § 18 Abs. 2 MStV nötig ist.
+- **Prüfer aus dem Team:** Darstellung und Bedienung auf den eigenen Geräten testen (Prüfliste der Vorschau). Noch
+  ungetestet sind das Hintergrundvideo (auch auf dem iPhone) und die Links zu anderen Websites.
+- **Website-Betreuung:** sofort die Punkte unter „Dringend, unabhängig vom Design“ und die Tippfehler; später der Einbau
+  in WordPress (siehe „Umsetzung in WordPress“) mit Plugins ohne Google Fonts und Tracking; vor dem Livegang prüfen, ob
+  czh.de wieder sauber ist.
+
+Für den Livegang nicht nötig: wer künftig alle drei Sprachen pflegt (Vorstand) und die Originaldatei von Stéphanes Foto.
 
 ## Rückmeldungen aus der Vorschau
 
-- **Paul, 18. 11. 2026** (Prüfliste der Version c52b2fb + lokale Änderungen): 20 von 43 Punkten mit „passt“
+- **Paul, 18. 11. 2026** (Prüfliste der Vorschau, Version c52b2fb mit den Änderungen vom selben Tag): 20 von 43 Punkten mit „passt“
   beantwortet, kein Problem gemeldet, keine Anmerkungen.
   - **Damit geklärt:** „Wo alles begann“ (Angaben und Zitate), Zeitleiste der Konferenzen, Kasten „Gemeinden unserer
     Mitglieder“ (bleibt bei den Beispielen), der NEW-FIRE-Satz „Im Endspurt stand unser Lobpreisteam auf der Bühne“,
     der französische Kontakttext, die Anrede „du“; außerdem: Die NEW-FIRE-Fotos zeigen euer Lobpreisteam und die
     Abgebildeten sind einverstanden, die Personen in den Zeugnis-Videos und in den fünf NRW-Videos sind einverstanden,
-    Stéphanes neues Porträtfoto ist freigegeben.
+    Stéphanes neues Porträtfoto ist freigegeben. Wer diese Einverständnisse wann eingeholt hat, ist noch schriftlich
+    festzuhalten (siehe „Vom Vorstand zu bestätigen“).
   - **Zugestimmt, aber noch offen:** Wer künftig jede Änderung in allen drei Sprachen nachträgt (es ist noch kein Name
     genannt). Das Impressum soll bald online – dafür fehlen noch Sitz, Registergericht und -nummer; Anschrift und
     Vertretung sind noch zu bestätigen.
@@ -33,7 +96,15 @@ Die Live-Seite wurde nicht verändert.
 1. ZIP-Datei entpacken.
 2. `index.html` doppelklicken – die Seite öffnet sich im Browser.
    Internet wird gebraucht: einige Fotos kommen von wach-auf.com. Die Schriften liegen jetzt im Ordner `media/fonts/`.
-3. Im Ordner `vorschau/` liegen Bilder der ganzen Seite (Computer und Handy) zum schnellen Weiterleiten.
+   **Videos:** So geöffnet, zeigt YouTube beim Abspielen „Fehler 153“, weil YouTube nur auf Seiten mit einer Webadresse
+   abspielt (getestet am 18. 11. 2026). Das ist kein Fehler des Entwurfs: Über einen Webserver geöffnet, laufen dieselben
+   Videos, und auf der Website sollte das genauso sein. Instagram-Videos laufen auch per Doppelklick. Um die
+   YouTube-Videos zu sehen, die Vorschau nutzen oder den entpackten Ordner über einen kleinen Webserver öffnen, z. B. mit
+   Python: im Ordner `python -m http.server 8000 --bind 127.0.0.1` ausführen, dann im Browser http://127.0.0.1:8000
+   aufrufen.
+3. Im Ordner `vorschau/` liegen Bilder der ganzen Seite, Stand 18. 11. 2026: Startseite am Computer und am Handy, auf
+   Französisch und Englisch, dazu Mitgliedsantrag und Datenschutzerklärung. Zum schnellen Ansehen – bitte nur intern
+   weitergeben (siehe „Bitte noch nicht“).
 
 ## Was sich ändert
 
@@ -228,6 +299,7 @@ Die Live-Seite wurde nicht verändert.
 - **Vorschaubilder liegen lokal** im Ordner `media/` – beim bloßen Ansehen der Seite geht nichts an Google oder Meta.
 - In WordPress lässt sich das Gleiche z. B. mit dem Plugin **Embed Privacy** umsetzen.
 - [x] **Schriften lokal eingebunden** (Archivo und Source Serif 4, OFL-Lizenz, in `media/fonts/`) – kein Abruf bei Google mehr.
+      Die Lizenztexte `OFL-Archivo.txt` und `OFL-Source-Serif-4.txt` liegen daneben und gehören zu den Schriftdateien.
 - [x] ✓ **Einverständnis der Personen** in den Zeugnis-Videos, dass ihr Video auch auf der Website erscheint –
       bestätigt (Paul, 18. 11. 2026).
 
@@ -240,6 +312,8 @@ Die Live-Seite wurde nicht verändert.
   Anschrift Prieskamp 1, 31275 Lehrte, E-Mail info@wach-auf.com; Vorstand von der Über-uns-Seite.
   - [ ] ⚠️ <mark>Gelb markiert und vom Vorstand zu ergänzen bzw. bestätigen: **Registergericht, Registernummer,
         Anschrift des Vereins, Vertretungsberechtigung laut Satzung.**</mark>
+  - [ ] ⚠️ <mark>Der Entwurf nennt Cedric Poutong als „Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV“. Bitte mit
+        ihm abstimmen, ob er so genannt werden möchte, und bei der rechtlichen Prüfung klären, ob diese Angabe nötig ist.</mark>
 - **`datenschutz.html`** – **neue Datenschutzerklärung** (Stand November 2026, Entwurf), in einfacher Sprache und
   passend zu dem, was die Website und der Verein tatsächlich tun. Ersetzt den alten Generator-Text von 2021.
 
@@ -265,6 +339,10 @@ Die Live-Seite wurde nicht verändert.
 - [ ] ⚠️ <mark>Veranstaltungen: Website-Anmeldung, Google Forms oder beides? Löschfrist für Anmeldedaten.</mark>
 - [ ] ⚠️ <mark>Prüfen, ob Google und Meta weiterhin unter dem **EU-US Data Privacy Framework** zertifiziert sind.</mark>
 - [x] ✓ Einverständnis der Personen in Zeugnis-Videos (so steht es jetzt in der Erklärung) – bestätigt (Paul, 18. 11. 2026).
+- [ ] ⚠️ <mark>Einverständnisse **schriftlich festhalten**: Paul hat die Punkte zu den Zeugnis-Videos, den NRW-Videos, den
+      Abgebildeten auf den NEW-FIRE-Fotos und zu Stéphanes Porträt mit „passt“ beantwortet. Bitte notieren, wer die
+      Einverständnisse wann eingeholt hat (bei Stéphanes Foto am besten eine kurze Nachricht von ihm selbst). Dann lässt
+      sich belegen, dass sie vorliegen, falls jemand nachfragt.</mark>
 - [ ] ⚠️ <mark>Vor dem Veröffentlichen **rechtlich prüfen lassen** – die Erklärung ist ein sorgfältiger Entwurf, keine Rechtsberatung.</mark>
 
 ## Umsetzung in WordPress
@@ -285,10 +363,14 @@ Beim Einbau anbinden bzw. ersetzen:
 - [ ] Veranstaltungen → nächste Termine aus The Events Calendar; der Hinweis „Der nächste Termin
       steht noch nicht fest“ nur, wenn die Liste leer ist.
 - [ ] ⚠️ <mark>„Mit PayPal spenden“ → echten PayPal-Spendenlink eintragen (zeigt im Entwurf noch auf /mitglied-werden/).</mark>
-- [ ] Dateien aus `media/` in die Mediathek hochladen. Wenn das Medienteam die **Originaldatei**
+- [ ] Dateien aus `media/` in die Mediathek hochladen (die NEW-FIRE-Fotos erst, wenn die Fotografen zugestimmt haben).
+      Wenn das Medienteam die **Originaldatei**
       des Fulda-Videos hat: daraus neu exportieren (1280 px breit, stumm, MP4) – noch schärfer.
 
 ## So bleibt die Seite lebendig
+
+Die Schritte beziehen sich auf die Dateien dieses Entwurfs. Nach dem Einbau gelten sie sinngemäß in WordPress: dieselben
+Änderungen im Seiteneditor, Bilder in die Mediathek.
 
 - **Neues Video oder Reel:** in `index.html` eine bestehende Karte kopieren, Video-ID und Titel
   ändern, Vorschaubild nach `media/` legen. YouTube-Vorschaubilder gibt es unter
@@ -297,13 +379,15 @@ Beim Einbau anbinden bzw. ersetzen:
 - **Instagram-Leiste:** alle paar Wochen die sechs Bilder durch die neuesten Beiträge ersetzen.
 - **Neue Fotostrecke** (wie NEW FIRE): Originale in einen Ordner unter `tools/quellen/` legen, in `tools/build_photos.py`
   die NEW-FIRE-Schleife für diesen Ordner kopieren, dann in `index.html` den Block `<article class="newfire">` kopieren und
-  Dateinamen, Alternativtexte und Text anpassen. Vorher die Erlaubnis der Fotografen einholen.
+  Dateinamen, Alternativtexte und Text anpassen. Vorher die Erlaubnis der Fotografen einholen. Das Skript liegt in
+  Arthurs Arbeitsordner; wer es nicht hat, bringt die Fotos von Hand auf 1440 × 960 Pixel (groß) und 360 × 240 Pixel
+  (klein).
 
 ## Dringend, unabhängig vom Design
 
 - [ ] **Impressum fehlt** auf der Live-Seite (§ 5 DDG, `/impressum/` liefert 404). Entwurf liegt als `impressum.html` bei.
       Paul (18. 11. 2026): „passt“ – möglichst bald online stellen. Vorher müssen Sitz, Registergericht und -nummer
-      ergänzt und Anschrift und Vertretung bestätigt sein.
+      ergänzt, Anschrift und Vertretung bestätigt und Cedric mit seiner Nennung einverstanden sein.
 - [ ] **Mitgliedsformular:** Im Einwilligungstext der Live-Seite steht „GK“ statt „Wach Auf e.V.“ (im Entwurf korrigiert).
 - [ ] **„Blogs“** zeigt nur „Demnächst verfügbar“ – aus dem Menü nehmen, bis es Beiträge gibt.
 - [ ] **Veranstaltungsseite** sagt „keine Veranstaltungen“, obwohl auf Instagram Konferenzen angekündigt wurden –
@@ -341,5 +425,9 @@ Beim Einbau anbinden bzw. ersetzen:
 | `fr/`, `en/` | Französische und englische Fassung aller vier Seiten |
 | `styles.css` | Farben, Schriften, Layout (mit Kommentaren) |
 | `script.js` | Menü, Karte, Video-Player mit Zustimmung, Mediathek-Filter, Zeitleiste, IBAN kopieren, Betreff für die Gemeinde-Einladung |
-| `media/` | Hintergrundvideo (quer + hoch), Standbilder, Vorschaubilder von YouTube/Instagram/Facebook, Schriften (`media/fonts/`) |
-| `vorschau/` | Bilder der Startseite (Deutsch am Computer und Handy, Französisch, Englisch) und des Mitgliedsantrags |
+| `media/` | Hintergrundvideo (quer + hoch), Standbilder, Vorschaubilder von YouTube/Instagram/Facebook, Schriften mit Lizenztexten (`media/fonts/`) |
+| `vorschau/` | Bilder der ganzen Startseite (Deutsch am Computer und Handy, Französisch, Englisch), des Mitgliedsantrags und der Datenschutzerklärung |
+
+Nicht in diesem Paket: Arthurs Arbeitsordner `tools/` (Skripte für die französische und englische Fassung, die Fotos und
+die Vorschau; Originalfotos in `tools/quellen/`) und die Vorschau selbst. Beides bleibt bei Arthur, bis die Seite in
+WordPress läuft.

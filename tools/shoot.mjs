@@ -1,5 +1,5 @@
 // Headless Chrome screenshots via CDP: node shoot.mjs <url> <outDir> <width> <height> [mobile]
-import { spawn } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -53,12 +53,52 @@ try {
     // Ganze Seite in einem Bild: Hero-Höhe festhalten, dann Viewport auf volle Höhe setzen
     await js(`const s = document.createElement('style'); s.textContent = '.hero{min-height:${H}px!important}.cells__map{position:static!important}'; document.head.append(s); 1`);
     const full = await js('document.documentElement.scrollHeight');
-    await send('Emulation.setDeviceMetricsOverride', { width: W, height: full, deviceScaleFactor: 1, mobile });
-    await sleep(1200);
-    const r = await send('Page.captureScreenshot', { format: 'jpeg', quality: 80 });
-    fs.writeFileSync(path.join(outDir, process.env.FULL), Buffer.from(r.result.data, 'base64'));
-    console.log(JSON.stringify({ full }));
+    const target = path.join(outDir, process.env.FULL);
+    // Chrome zeichnet höchstens 16 384 px am Stück; darüber wiederholt sich im Bild der Seitenanfang.
+    // Längere Seiten darum in Streifen aufnehmen und mit ffmpeg zusammensetzen.
+    if (full <= 16000) {
+      await send('Emulation.setDeviceMetricsOverride', { width: W, height: full, deviceScaleFactor: 1, mobile });
+      await sleep(1200);
+      const r = await send('Page.captureScreenshot', { format: 'jpeg', quality: 80 });
+      fs.writeFileSync(target, Buffer.from(r.result.data, 'base64'));
+      console.log(JSON.stringify({ full }));
+    } else {
+      // Wie bei der Aufnahme am Stück: Kopfzeile oben auf der Seite, nichts klebt beim Scrollen fest
+      await js(`const t = document.createElement('style'); t.textContent = '.site-header{position:absolute!important}.voices{position:static!important}'; document.head.append(t); 1`);
+      const SEG = 4000;
+      await send('Emulation.setDeviceMetricsOverride', { width: W, height: SEG, deviceScaleFactor: 1, mobile });
+      await sleep(1200);
+      const total = await js('document.documentElement.scrollHeight');
+      const tmp = fs.mkdtempSync(path.join(outDir, 'streifen-'));
+      try {
+        const parts = [];
+        for (let y = 0; y < total; y += SEG) {
+          const want = Math.min(y, total - SEG);
+          const top = await js(`window.scrollTo({ top: ${want}, behavior: 'instant' }); window.scrollY`);
+          // ffmpeg verschiebt einen zu großen Ausschnitt still – darum hier abbrechen, statt Streifen doppelt zu zeigen
+          if (top !== want) throw new Error(`Scrollposition ${top} statt ${want}`);
+          await sleep(900);
+          const r = await send('Page.captureScreenshot', { format: 'png' });
+          const file = path.join(tmp, `${parts.length}.png`);
+          fs.writeFileSync(file, Buffer.from(r.result.data, 'base64'));
+          parts.push({ file, cropTop: y - top, h: Math.min(SEG, total - y) });
+        }
+        const after = await js('document.documentElement.scrollHeight');
+        if (after !== total) throw new Error(`Seitenhöhe hat sich beim Aufnehmen geändert (${total} → ${after})`);
+        const inputs = parts.flatMap((p) => ['-i', p.file]);
+        const crops = parts.map((p, i) => `[${i}:v]crop=${W}:${p.h}:0:${p.cropTop}[s${i}]`).join(';');
+        const stack = `${parts.map((_, i) => `[s${i}]`).join('')}vstack=inputs=${parts.length}[out]`;
+        const ff = spawnSync('ffmpeg', ['-v', 'error', '-y', ...inputs, '-filter_complex', `${crops};${stack}`, '-map', '[out]',
+          '-frames:v', '1', '-pix_fmt', 'yuvj420p', '-q:v', '4', target], { encoding: 'utf8' });
+        if (ff.error) throw new Error(`ffmpeg nicht gefunden (muss im PATH liegen): ${ff.error.message}`);
+        if (ff.status !== 0) throw new Error('ffmpeg: ' + ff.stderr);
+        console.log(JSON.stringify({ full: total, stripes: parts.length }));
+      } finally {
+        fs.rmSync(tmp, { recursive: true, force: true });
+      }
+    }
     ws.close();
+    proc.kill();
     process.exit(0);
   }
   const total = await js('document.documentElement.scrollHeight');

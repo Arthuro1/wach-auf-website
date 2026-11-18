@@ -95,11 +95,30 @@ Windows PowerShell's default script policy.
    npx.cmd wrangler deploy --config staging/wrangler.jsonc
    ```
    Wrangler prints the address `https://wach-auf-vorschau.<account>.workers.dev`.
-2. In the Cloudflare dashboard:
-   - Zero Trust: choose a team name and the **Free** plan.
-   - Integrations > Identity providers: add **One-time PIN**.
-   - Workers & Pages > `wach-auf-vorschau` > **Access** tab > "Protect this Worker behind Access" >
-     **All traffic** > policy *Allow* with the reviewers' e-mail addresses (not a whole e-mail domain) > Apply.
+2. In the Cloudflare dashboard (labels as of November 2026; some pages still say "Access" where the
+   menu now says "Access controls"):
+   1. Zero Trust: choose a team name and the **Free** plan.
+   2. Integrations > Identity providers > "Add new identity provider" > **One-time PIN** (Save if shown).
+      Since May 2026 new Zero Trust accounts only get the "Cloudflare" login, restricted to members of
+      the Cloudflare account. Without this step the login page shows only "Sign in with: Cloudflare"
+      and reviewers cannot get in.
+   3. Access controls > Policies > "Add a policy": name `Reviewers wach-auf-vorschau`, Action *Allow*,
+      Include > **Emails** > each reviewer's address **and your own**. Never use *Everyone*,
+      *Emails ending in* or *Login Methods: One-time PIN* here: each of them lets strangers in. Save.
+      Do not use the "Email domain" choice in the Worker's Access tab for single people either: it
+      expects a domain and lets in everyone at it. A full address typed there (shown as
+      `@name@example.com`) matches nobody, so Cloudflare silently sends no login code.
+   4. Workers & Pages > `wach-auf-vorschau` > **Access** tab > "Protect this Worker behind Access" >
+      **All traffic** > authentication policy: the existing `Reviewers wach-auf-vorschau` > Apply.
+   5. Access controls > Applications > the application for this Worker > Edit:
+      - **Policies:** `Reviewers wach-auf-vorschau` must be there. Remove every other *Allow* policy
+        (e.g. "Cloudflare account"). Do not edit a shared "Cloudflare Workers Preview URLs" policy.
+      - **Login methods:** "Accept all available identity providers" on, or **One-time PIN** ticked.
+        Leave "Apply instant authentication" off. Save.
+   6. Wait about a minute, then open `https://wach-auf-vorschau.<account>.workers.dev/` in a private
+      window. The login page must ask for an e-mail address ("Send login code"). Always start from the
+      Worker address: the `….cloudflareaccess.com/cdn-cgi/access/login/…` link it redirects to goes stale
+      after about 5 minutes, and an old one can show "Unable to find your Access application!".
 3. Check that it is locked. Every line `1.` should report a redirect to `….cloudflareaccess.com`:
    ```bash
    python -I tools/check_staging.py https://wach-auf-vorschau.<account>.workers.dev
@@ -130,7 +149,15 @@ Send each reviewer the address and (All-Inkl) their own login, for example:
 > Bitte zuerst die Prüfliste lesen und die Punkte für deinen Bereich abhaken. Unten auf der Seite
 > „Rückmeldung kopieren“ und mir schicken. Bitte den Link nicht weitergeben – einige Fotos sind noch nicht freigegeben.
 
-Send passwords on a different channel from the link.
+Send passwords on a different channel from the link. Never send a `….cloudflareaccess.com` login link;
+it stops working after a few minutes.
+
+**Cloudflare reviewers later:** to add someone, put their address into the `Reviewers wach-auf-vorschau`
+policy (Access controls > Policies) and save. It works after about a minute, with no rebuild or deploy.
+To remove someone, delete their address there, then revoke them under Team & Resources > Users. A login
+lasts 24 hours, so without the revoke they keep access until it runs out. The code e-mail comes from
+`noreply@notify.cloudflare.com` and is valid for 10 minutes. A reviewer whose address is not on the list
+gets no e-mail, although the page says one was sent.
 
 ## 4. After changes
 
