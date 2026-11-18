@@ -61,7 +61,8 @@ for page in PAGES:
             # Französische Typografie: schmales geschütztes Leerzeichen vor : ; ? ! und in « »
             body_start = h.index("<body")
             head_part, body_part = h[:body_start], h[body_start:]
-            body_part = re.sub(r"(?<=\S) ([:;?!»])(?=[\s<])", " \\1", body_part)
+            # auch wenn danach ein Satzzeichen oder Anführungszeichen folgt, z. B. « … ».
+            body_part = re.sub(r"""(?<=\S) ([:;?!»])(?=[\s<.,;)"'])""", " \\1", body_part)
             body_part = body_part.replace("« ", "« ")
             h = head_part + body_part
 

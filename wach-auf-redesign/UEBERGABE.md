@@ -25,13 +25,135 @@ Die Live-Seite wurde nicht verändert.
   „Unsere Geschichte“ steht im Menü und im Footer; mit sechs Menüpunkten und Sprachwahl klappt das Menü unter 1240 px ein.
   ⚠️ <mark>**Bitte prüfen:** Zitate und Angaben (Februar 2001 zu viert, Juli 2001 Stuttgart mit 25, 2002 fast 100) stammen aus
   automatischen YouTube-Untertiteln und sollten mit den Videos bzw. den Gründern abgeglichen werden.</mark>
+- **Inhalte der bisherigen Über-uns-Seite übernommen** (Reiter Über, Vision, Strategie, Aufbau):
+  - Vision: „mächtiger Wind der Erweckung“, neue Karten **Unser Motto** („Stärke die Kirche, verändere das Land!“ mit
+    Begründung: Kirche bibeltreu, ihren Platz wieder einnehmen, Missionsbefehl) und **Unser Ziel** („Dass Gott seine
+    Herrschaft in Deutschland aufrichtet“), darunter „Wir geben unser Ja zum Ruf Gottes“ mit dem ganzen Vers Jesaja 6,8
+    nach der Elberfelder Bibel wie auf der alten Seite (mit Quellenangabe; FR Louis Segond, EN King James).
+  - Erweckungszellen: Sie befassen sich gründlich mit der geistlichen Lage ihrer Stadt und suchen Wege, ihre Ortsgemeinden
+    neu zu beleben; dazu der Kasten **„Ein Wächter für deinen Ort“** (Verantwortung für den eigenen Wohnort).
+  - Regionen, acht Städte und Treffen ein- bis viermal im Monat standen schon im Entwurf.
+  - Wer **Essen** oder **Dortmund** anklickt, sieht im Kasten der Stadt zusätzlich ein Video der Zelle vom
+    Regionaltreffen NRW am 20. 1. 2018 in Dortmund (Lobpreis der Zelle Essen, Tanz der Zelle Dortmund; Kanal der Region
+    NRW, siehe unten). Weitere Städte bekommen ein Video, indem man am Stadt-Knopf `data-cell-video="youtube:VIDEO-ID"`
+    und einen Titel in `data-title` einträgt.
+  - ⚠️ <mark>**Vereinssitz klären:** Die alte Seite sagt „eingetragener Verein mit Sitz in **Boxenheim**“. Einen Ort dieses
+    Namens gibt es nicht (ähnlich: Bockenheim an der Weinstraße, Bobenheim-Roxheim …), und im Netz ist kein
+    Vereinsregistereintrag zu finden. Deshalb steht der Sitz noch nicht auf der neuen Seite. Bitte den richtigen Sitz,
+    das Registergericht und die Registernummer nennen – sie werden auch fürs Impressum gebraucht.</mark>
+- **Neuer Abschnitt „Gemeinsam mit Gemeinden vor Ort“** (`#gemeinden`, zwischen Erweckungszellen und Veranstaltungen,
+  verlinkt aus „Über uns“ und im Footer als „Mit Gemeinden“): Lobpreis-Foto, fünf Karten mit belegten Beispielen (die
+  neueste Gastgeberin, Kirche 62, über zwei Spalten), der Kasten **„Gemeinden unserer Mitglieder“** (als Beispiele die fünf Gemeinden des heutigen Leitungsteams – dieselben,
+  die in den Steckbriefen stehen) und der Aufruf
+  **„Lade uns in deine Gemeinde ein“** (füllt im Kontaktformular den Betreff „Einladung in unsere Gemeinde“ aus).
+  Jede genannte Gemeinde ist mit ihrer Website verlinkt (alle Adressen am 18. 11. 2026 aufgerufen und geprüft). Der
+  Instagram-Rückblick der Kirche 62 öffnet sich wie die anderen Reels im Video-Fenster mit Zustimmung:
+  https://www.instagram.com/reel/DeIBSZNuamj/ (gepostet am 5. 10. 2026).
+  Gesucht wurde auf Instagram, Facebook, YouTube und im Netz; jede Angabe wurde ein zweites Mal an der Quelle geprüft:
+
+  | Karte | Beleg |
+  |---|---|
+  | Kirche 62, Gelsenkirchen (ev. Freikirche, Mülheimer Verband): Gastgeberin im April und Oktober 2026 | Instagram @wach_auf_e.v („Kirche 62 in Gelsenkirchen öffnet uns ihre Tür vom 16. bis zum 19. April 2026“); wach-auf.com/events/wach-auf-gebetskonferenz/ (1.–4. 10. 2026, Kirche 62); Reel von @kirche62_gelsenkirchen („Abschluss einer wunderbaren Gebetskonferenz mit @wach_auf_e.v“, instagram.com/reel/DeIBSZNuamj/); kirche62.de |
+  | Jesus Haus Gemeinde, Fulda (ev.-charismatisch, BFP): Gastgeberin 27. 2.–2. 3. 2025 | Beschreibung des Einladungsvideos „Feurig für sein Werk“ (YouTube ErOewM3Jh-0); jhg-fulda.de/wersindwir |
+  | Revival Church Germany, Heilbronn: Konferenz 24.–26. 7. 2026 „in Zusammenarbeit mit Wach auf! e.V.“ (Regionen HRS und Süd) | Veranstaltungsportal cvents.ch („Diese Konferenz ist eine Zusammenarbeit mit Wach auf! e.V.“); revival-church.de (Wimpfener Weg 16, Heilbronn) |
+  | Licht in der Stadt, Essen: Oktober 2018 Gebet mit EFG und FeG Kettwig; Mai 2019 „gemeinsame Aktion von Wach Auf e.V., Gemeinsam für Essen und die evangelische Allianz“ | Lokalkompass-Artikel vom 17. 10. 2018 (heute offline, nur noch als Suchergebnis); Beschreibung des Trailers (YouTube DhSHQTPwOiM); Interviews „Essen – LidS2019“ mit Arno Backhaus und Bastian Decker |
+  | Christliches Zentrum Hannover: Workshop „Glauben im Alltag weitergeben“ mit Geschwistern von Wach Auf, danach Straßeneinsatz (April 2021) | czh.de (Beitrag vom 24. 4. 2021: „… von einigen Geschwistern von „Wach auf!“ unterstützt“) |
+  | Gemeinden unserer Mitglieder (Beispiele: die Gemeinden des heutigen Leitungsteams): Christliches Zentrum Hannover (czh.de), VitaKirche Bonn (früher Kirche für Bonn, FeG; vitakirche-bonn.de), Every Nation Kirche Berlin (everynationberlin.org), Centrum Lebendiges Wort (CLW) in **Bonn**-Bad Godesberg (BFP; clwbonn.de), EFG Pforzheim (efg-pforzheim.de) | bisherige Über-uns-Seite; efg-pforzheim.de/ueber-uns (Stéphane Tchangang: Pastor und Ältester); vitakirche-bonn.de („Was als Kirche für Bonn begann, lebt als VitaKirche weiter“); clwbonn.de/impressum (CLW – Freie Christengemeinde Bonn e.V., Quellenstr. 17, 53177 Bonn) |
+
+  **Wo die Zusammenarbeit am meisten zu sehen ist:** auf YouTube (Essen 2019 und Fulda 2025 nennen die Partner ausdrücklich)
+  und auf Instagram (Kirche 62). Facebook war ohne Anmeldung nicht auswertbar. Die Websites der Gastgemeinden erwähnen
+  Wach Auf bisher nicht. **Tipp:** Gastgebergemeinden in Beiträgen immer markieren und sie bitten, Termine auch bei sich zu
+  verlinken – das macht die Zusammenarbeit von außen sichtbar.
+
+  ⚠️ <mark>**Bitte bestätigen:** (1) dass die Heilbronner Konferenz im Juli 2026 wie angekündigt stattgefunden hat;
+  (2) dass das Gebet in Essen-Kettwig im Oktober 2018 euer Einsatz war (der Zeitungsbericht nennt „Christen aus Kamerun“
+  und das Motto „Licht in der Stadt“, aber nicht Wach Auf); (3) bei den genannten Gemeinden kurz nachfragen, ob sie so
+  genannt werden möchten; (4) Leonels Gemeinde heißt inzwischen **VitaKirche** – in seinem Steckbrief steht noch
+  „Kirche für Bonn (KFB)“. Das CLW liegt in Bonn-Bad Godesberg (laut Impressum), nicht in Sankt Augustin.</mark>
+
+  ⚠️ <mark>**Gemeinden unserer Mitglieder:** Der Kasten nennt bewusst nur Beispiele – die Gemeinden des heutigen
+  Leitungsteams, wie sie in den Steckbriefen stehen. Wer weitere Gemeinden nennen möchte (Name, Ort, Website), kann sie
+  einfach in die Liste setzen. Die Gemeinden **früherer Leitungsteams** (2016–2021, aus alten Seiten von wach-auf.com im
+  Internet Archive: Rheinkirche Düsseldorf/früher EFG Christophstraße, FeG Hanau, FeG Offenburg, FeG Paderborn,
+  Christliches Zentrum VS) sind wieder von der Seite genommen: Ob sie noch stimmen, ist unsicher.</mark>
+
+  ⚠️ <mark>**Website des Christlichen Zentrums Hannover gehackt:** Auf der Startseite von czh.de stehen unter „CZH News“
+  Beiträge mit dem Titel „Hacked by CoupDeGrace“ (21. 8. und 21. 9. 2026, gesehen am 18. 11. 2026). Bitte Cedric bitten,
+  der Gemeinde Bescheid zu geben, und vor dem Livegang prüfen, ob die Seite wieder sauber ist (sonst die zwei Links auf
+  czh.de vorerst entfernen).</mark>
+
+  Weitere Funde, die (noch) nicht auf der Seite stehen: Gebetskonferenz Paderborn 2013, Konferenz „Wonach Gott sucht“
+  Fulda 2022/2023, Interview mit dem Evangelisten Friedhelm Appel (2018) und „Ein Abend im Bundestag“ mit Uwe Heimowski
+  (Evangelische Allianz) auf YouTube. Für Fulda 2019 und 2024, Gelsenkirchen 2023 und Juni 2025 sowie Bonn 2022 und 2026
+  war keine Gastgebergemeinde zu finden – wenn ihr sie kennt, ergänzt sie in der Zeitleiste oder als weitere Karte.
+  Noch nicht zweimal geprüft (alte Seiten von wach-auf.com im Internet Archive): Das CLW Bonn war 2022 Ort der
+  20-Jahr-Feier; die Kirche 62 war schon im November 2023 Gastgeberin von „ON FIRE“; in der Jesus Haus Gemeinde Fulda
+  fanden auch 2020, 2023 und 2024 Veranstaltungen statt; Gloria International Ministries (Fulda) ist seit Dezember 2025
+  als Veranstaltungsort angelegt. Ältere Gemeinden von Verantwortlichen (Blog 2009): Freie Christengemeinde Bremen,
+  EFG Frankfurt-Nordwest, JEB-CityKirche Darmstadt, eine freie evangelische Gemeinde in Mainz, Wort Gottes Gemeinde
+  Nürnberg, Internationale Jesus Gemeinde Erlangen; 2016 außerdem „Christen Gemeinde Freiburg“ (nicht eindeutig
+  zuzuordnen). Partner von „Licht in der Stadt“ Magdeburg 2010: Scala Gemeinde, FeG Magdeburg, Christus-Gemeinde (EFG).
+- **NEW FIRE Essen 2024 mit Fotostrecke** (im Abschnitt `#gemeinden`, unter den fünf Karten): Text links, rechts ein
+  Fotobetrachter mit den **10 Fotos** aus dem gemeinsamen Instagram-Beitrag von @essen.newfire und @wach_auf_e.v
+  (https://www.instagram.com/p/C1w_djIIqgK/, gepostet am 6. 1. 2024 um 17:27 Uhr). Großes Foto mit Pfeilen und Zähler
+  („Foto 3 von 10“), darunter alle Vorschaubilder; auch mit Pfeiltasten und Wischen bedienbar. Ohne JavaScript öffnen die
+  Vorschaubilder einfach das große Foto. Die Fotos liegen lokal (`media/newfire-2024-01.jpg` … `-10.jpg`, 1440 × 960,
+  unverändert von Instagram, und `…-klein.jpg`, 360 × 240) – beim Ansehen der Seite geht nichts an Instagram.
+  Originale in `tools/quellen/newfire-2024/`, erzeugt mit `tools/build_photos.py`.
+  Jede Angabe wurde ein zweites Mal an der Quelle geprüft (18. 11. 2026):
+
+  | Angabe auf der Seite | Beleg |
+  |---|---|
+  | NEW FIRE 2024: 5.–6. Januar, 18–18 Uhr, 24 Stunden Lobpreis, Anbetung und Gebet im Lighthouse Essen | lighthouse-essen.de/2024/01/05/new-fire-2023-24h-worship/ (Adresse: Liebigstr. 1, 45145 Essen; früher die katholische Kirche St. Mariä Geburt, heute Konferenzkirche ohne eigene Gemeinde); Website newfire-essen.de im Internet Archive (29. 2. 2024) |
+  | „unter dem Dach von Gemeinsam für Essen“ | Lighthouse: „VERANSTALTER New Fire Essen unter dem Dach von Gemeinsam für Essen e.V.“; newfire-essen.de: „Wir stehen als Dienst unter dem Dach von ‚Gemeinsam für Essen‘, einem übergemeindlichen, christlichen Netzwerk“ (Impressum: Gemeinsam für Essen e.V., Vereinsregister Essen VR 5453) |
+  | „mit dem wir schon den Einsatz 2019 gestaltet haben“ | derselbe Netzwerkname wie in der Karte „Licht in der Stadt, Essen“ (Mai 2019) |
+  | Im Endspurt stand unser Lobpreisteam auf der Bühne; „Die Veranstalter schrieben dazu auf Instagram: ‚Endspurt – @wach_auf_e.v reißt die Hütte ab‘“ | Bildunterschrift des Beitrags („ENDSPURT — @wach_auf_e.v reißt die Hütte ab 🔥🔥🔥 NEW FIRE // 24 Stunden Lobpreis & Gebet …“; der gemeinsame Beitrag wurde laut Instagram von @essen.newfire geteilt) und das Reel C1w_dGEILut, das @essen.newfire allein eine halbe Minute später gepostet hat („ENDSPURT — @wach_auf_e.v reißt die Hütte ab. Kommt vorbei, bis 18 Uhr läuft NEW FIRE noch“) – beide etwa 33 Minuten vor Schluss. Beide standen auch im Instagram-Band auf newfire-essen.de (Internet Archive, 29. 2. 2024). |
+  | Fotos: @julialthoff und @holgerkayser | „📸 @julialthoff @holgerkayser“ in der Bildunterschrift; Instagram-Profil „Julia Althoff \| Fotografin“; bei @holgerkayser ist nur der Name des Kontos bekannt |
+
+  **Link:** Die Website **newfire-essen.de ist nicht mehr erreichbar** (Adresse löst nicht mehr auf, 18. 11. 2026). Darum
+  verlinkt die Karte die Ankündigung beim Lighthouse Essen und den Instagram-Beitrag.
+
+  ⚠️ <mark>**Vor dem Livegang klären:** (1) **Erlaubnis der Fotografen** Julia Althoff (@julialthoff) und @holgerkayser
+  sowie von NEW FIRE / Gemeinsam für Essen e.V., die Fotos auf wach-auf.com zu zeigen – eine eigene Website oder
+  Kontaktseite der beiden war nicht zu finden, am einfachsten per Instagram-Nachricht fragen und dabei gleich die
+  Originaldateien erbitten. (2) **Bestätigen**, dass die Fotos euer Lobpreisteam zeigen und alle Abgebildeten
+  einverstanden sind – auf Foto 8 ist auch eine Besucherin groß zu sehen. (3) Ob „Lobpreisteam“ das richtige Wort ist
+  (die Quellen sagen nur, dass @wach_auf_e.v im Endspurt „die Hütte abreißt“; ein Programm mit Bands gibt es nicht).</mark>
+
+  Nicht auf die Seite genommen: Für NEW FIRE 2023 und 2025 (ebenfalls im Lighthouse) und andere Jahre war keine
+  Teilnahme von Wach Auf zu finden; ein NEW FIRE 2026 war nicht zu finden. Die Veranstaltung „Wacht auf!“ mit David
+  Hathaway im Lighthouse (19. 11. 2023) hat nichts mit Wach Auf e.V. zu tun.
+- **Porträt von Stéphane Tchangang:** neues Foto (vor Bücherregal, weißes Hemd), ausgeschnitten aus einem runden
+  Profilbild (Bildschirmfoto, 285 × 272 Pixel, `tools/quellen/stephane-profil.png`). Weil der Kreis Schultern und Kopf
+  anschneidet, ist nur ein enger Ausschnitt möglich (`media/team-stephane.jpg`, 480 × 600, vergrößert) – etwas weicher
+  als die anderen Porträts. ⚠️ <mark>Bitte bei Stéphane die **Originaldatei** dieses Fotos erfragen; dann wird der
+  Ausschnitt scharf und kann wie bei den anderen Porträts Kopf und Schultern zeigen.</mark> Das vorige Foto (vor Bäumen,
+  `stephane_changa_profil_image.jpeg` aus der WordPress-Mediathek) liegt weiter in `tools/quellen/stephane.jpg`;
+  `tools/build_photos.py` beschreibt, wie man zurückwechselt. In WordPress das Foto aus `media/team-stephane.jpg` einsetzen.
 - **Jahresthema 2026** „Ausgerüstet zur Alltagsmission“ mit der Grafik von Instagram.
 - **Zeugnisse:** drei Reels (Joel, Vulon, Mitglieder) im Hochformat, abspielbar auf der Seite.
 - **Veranstaltungen:** Newsletter-Hinweis, solange kein Termin feststeht, daneben die letzte
   Gebetskonferenz (Oktober 2026) mit Plenum 1 – und darunter eine **Zeitleiste** der Konferenzen
   2019–2026 mit Thema, Ort und Video.
-- **Mediathek:** 15 ausgewählte YouTube-Videos in fünf Themen (Lobpreis, Tanz & Pantomime,
+- **Mediathek:** 20 ausgewählte YouTube-Videos in fünf Themen (Lobpreis, Tanz & Pantomime,
   Licht in der Stadt, Interviews, Lehre), Button zu allen Videos auf YouTube.
+  Fünf davon stammen vom **Kanal der Region NRW** (youtube.com/@nrwwach-auf3115, „Nrw Wach-auf“, 6 Videos, alle
+  hochgeladen Januar bis Juni 2018) und stehen jeweils am Ende ihres Themas:
+
+  | Video | Thema auf der Seite | Angabe laut Videobeschreibung |
+  |---|---|---|
+  | „Der einzige, dem meine Anbetung gilt“ (tfZDK2XxcDs, 4:26, nur 360p) | Lobpreis | „Wach-auf NRW Band in der Luisenstr. in Düsseldorf“, hochgeladen 30. 6. 2018 |
+  | „L'Eternel est bon“ – Zelle Essen (Mt_zxuYlruI, 4:05) | Lobpreis | „Regionales Treffen 20.01.2018 in Dortmund“ |
+  | „Lifehouse pantomime“ (ShHF0p0pA9s, 5:36) | Tanz & Pantomime | „Evangelisation in der Stadt Essen 2017“ |
+  | „Pantomime (Warum vergiss man Jesus?)“ (ptIEeg23mjg, 5:41) | Tanz & Pantomime | „Evangelisation in der Stadt Essen 2017“ |
+  | „Zelle Von Dortmund (Break every c)“ (bi5sXNT0S3o, 3:38, nur 360p) | Tanz & Pantomime | „Regionales Treffen 20.01.2018 Dortmund“ |
+
+  Nicht übernommen: die 56-Sekunden-Einladung zur „Evangelisation in Wuppertal am 24.03.2018“ (pogfUVUP4uE) – ein
+  abgelaufener Termin. Ihre Beschreibung enthält aber eine schöne Selbstbeschreibung von damals („überkonfessionell
+  und multirassisch … weder eine Gemeinde, noch von irgendeiner abhängig … arbeiten eng mit den christlichen Gemeinden
+  zusammen“), die zum Abschnitt „Über uns“ passt. Den Kanal selbst verlinkt die Seite nicht (seit 2018 still,
+  17 Abonnenten). ⚠️ <mark>Bitte bei der Region NRW nachfragen, ob die Personen in diesen Videos einverstanden sind,
+  dass die Aufnahmen auf der Website erscheinen.</mark>
 - **Instagram-Leiste:** die sechs neuesten Beiträge, jeder verlinkt auf Instagram.
 - **Instagram** ist jetzt auch im Footer verlinkt.
 - Einheitliche Farben und Schriften: Nachtblau `#161A44`, Gold aus dem Logo `#F6A805`,
@@ -46,7 +168,9 @@ Die Live-Seite wurde nicht verändert.
 - **Umsetzung in WordPress:** z. B. mit dem Plugin **Polylang** (kostenlos) oder WPML / TranslatePress,
   Adressen `/fr/` und `/en/`. Die fertigen Texte stehen in den beiden Dateien und können übernommen werden.
 - **Französisch** mit „vous“, Bibelverse nach Louis Segond (1910); **Englisch** nach der King James Version – beide gemeinfrei.
-- Die Videos gibt es nur auf Deutsch – das steht jeweils dabei („en allemand“ / „in German“).
+- Die meisten Videos sind auf Deutsch. Bei gesprochenen Videos (Interviews, Lehre, Einsätze) steht das dabei
+  („en allemand“ / „in German“). Lieder, Tanz und Pantomime haben keinen Hinweis; ein Lied (Zelle Essen,
+  „L’Éternel est bon“) ist auf Französisch.
 - Bei Impressum und Datenschutzerklärung steht in FR/EN: **nur die deutsche Fassung ist rechtlich verbindlich.**
 - ⚠️ <mark>Beim Einbau in WordPress auch die Plugin-Einstellungen prüfen: Kein Plugin darf wieder Google Fonts oder Tracking nachladen.</mark>
 - Kleine Texte, die das Skript schreibt (z. B. „Besuch in Bonn anfragen“), stehen in `script.js` oben in drei Sprachen.
@@ -114,7 +238,8 @@ Zwei mögliche Wege:
 Beim Einbau anbinden bzw. ersetzen:
 
 - [ ] Kontaktformular → Contact Form 7 (Felder: Name, E-Mail, Betreff, Nachricht, Datenschutz-Häkchen).
-      Das Betreff-Feld braucht die ID `c-subject` bzw. das Attribut `data-subject`, damit die Karte es ausfüllen kann.
+      Das Betreff-Feld braucht die ID `c-subject` bzw. das Attribut `data-subject`, damit die Karte und der Knopf
+      „Einladung schicken“ (Attribut `data-church-invite`) es ausfüllen können.
 - [ ] Newsletter-Formular → bestehender Newsletter-Dienst.
 - [ ] Veranstaltungen → nächste Termine aus The Events Calendar; der Hinweis „Der nächste Termin
       steht noch nicht fest“ nur, wenn die Liste leer ist.
@@ -129,6 +254,9 @@ Beim Einbau anbinden bzw. ersetzen:
   `https://i.ytimg.com/vi/VIDEO-ID/maxresdefault.jpg`.
 - **Nach jeder Konferenz:** einen Eintrag vorn in die Zeitleiste setzen und 1–3 Zeugnisse tauschen.
 - **Instagram-Leiste:** alle paar Wochen die sechs Bilder durch die neuesten Beiträge ersetzen.
+- **Neue Fotostrecke** (wie NEW FIRE): Originale in einen Ordner unter `tools/quellen/` legen, in `tools/build_photos.py`
+  die NEW-FIRE-Schleife für diesen Ordner kopieren, dann in `index.html` den Block `<article class="newfire">` kopieren und
+  Dateinamen, Alternativtexte und Text anpassen. Vorher die Erlaubnis der Fotografen einholen.
 
 ## Dringend, unabhängig vom Design
 
@@ -154,9 +282,10 @@ Beim Einbau anbinden bzw. ersetzen:
 - ⚠️ <mark>Startseite nennt **7 Gebetshäuser**, „Über uns“ **8 Erweckungszellen in 8 Städten**. Der Entwurf verwendet die 8 Städte.</mark>
 - ⚠️ <mark>**Zeitleiste prüfen:** Thema 2019 („Was hast du da in deiner Hand?“, aus dem Rückblick-Video abgeleitet),
   Datum der Konferenzen Fulda 2023 und Fulda 2025 sowie der Retraite in Bonn 2026.</mark>
-- ⚠️ <mark>Vereinssitz „**Boxenheim**“ – Schreibweise prüfen (im Entwurf vorerst weggelassen).</mark>
+- ⚠️ <mark>Vereinssitz „**Boxenheim**“ – diesen Ort gibt es nicht; richtigen Sitz, Registergericht und Registernummer nennen
+  (im Entwurf vorerst weggelassen, Details oben unter „Inhalte der bisherigen Über-uns-Seite“).</mark>
 - ⚠️ <mark>Anrede **du oder Sie** auf Deutsch? (Französisch nutzt „vous“, Englisch „you“.)</mark>
-- ⚠️ <mark>Besseres **Porträtfoto von Stéphane** (bisher ein rundes YouTube-Profilbild).</mark>
+- ⚠️ <mark>Stéphane bitten, das neue **Porträtfoto** (`media/team-stephane.jpg`) freizugeben und die Originaldatei zu schicken.</mark>
 
 ## Dateien
 
@@ -166,6 +295,6 @@ Beim Einbau anbinden bzw. ersetzen:
 | `mitglied-werden.html`, `impressum.html`, `datenschutz.html` | Mitgliedsantrag, Impressum (Entwurf), Datenschutzerklärung |
 | `fr/`, `en/` | Französische und englische Fassung aller vier Seiten |
 | `styles.css` | Farben, Schriften, Layout (mit Kommentaren) |
-| `script.js` | Menü, Karte, Video-Player mit Zustimmung, Mediathek-Filter, Zeitleiste, IBAN kopieren |
+| `script.js` | Menü, Karte, Video-Player mit Zustimmung, Mediathek-Filter, Zeitleiste, IBAN kopieren, Betreff für die Gemeinde-Einladung |
 | `media/` | Hintergrundvideo (quer + hoch), Standbilder, Vorschaubilder von YouTube/Instagram/Facebook, Schriften (`media/fonts/`) |
 | `vorschau/` | Bilder der Startseite (Deutsch am Computer und Handy, Französisch, Englisch) und des Mitgliedsantrags |

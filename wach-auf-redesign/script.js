@@ -1,5 +1,7 @@
 (() => {
   // Texte, die das Skript selbst schreibt – je nach Sprache der Seite (<html lang="…">)
+  // Französisch: „de“ vor Vokal wird zu „d’“ (Cellule de réveil d’Essen)
+  const fr = (name) => (/^[aeiouyàâéèêîôû]/i.test(name) ? `d’${name}` : `de ${name}`);
   const T = {
     de: {
       videoPlay: 'Hintergrundvideo abspielen',
@@ -7,6 +9,9 @@
       cellTitle: (name, region) => `Erweckungszelle ${name}, Region ${region}`,
       cellCta: (name) => `Besuch in ${name} anfragen`,
       cellSubject: (name) => `Besuch der Erweckungszelle ${name}`,
+      cellVideo: (title) => `Video: ${title}`,
+      churchSubject: 'Einladung in unsere Gemeinde',
+      galleryCount: (n, total) => `Foto ${n} von ${total}`,
       ibanCopy: 'IBAN kopieren',
       ibanCopied: 'IBAN kopiert',
       ibanSelected: 'IBAN markiert – jetzt kopieren',
@@ -15,9 +20,12 @@
     fr: {
       videoPlay: 'Lire la vidéo de fond',
       videoPause: 'Mettre la vidéo de fond en pause',
-      cellTitle: (name, region) => `Cellule de réveil de ${name}, région ${region}`,
+      cellTitle: (name, region) => `Cellule de réveil ${fr(name)}, région ${region}`,
       cellCta: (name) => `Demander une visite à ${name}`,
-      cellSubject: (name) => `Visite de la cellule de réveil de ${name}`,
+      cellSubject: (name) => `Visite de la cellule de réveil ${fr(name)}`,
+      cellVideo: (title) => `Vidéo : ${title}`,
+      churchSubject: 'Invitation dans notre Église',
+      galleryCount: (n, total) => `Photo ${n} sur ${total}`,
       ibanCopy: 'Copier l’IBAN',
       ibanCopied: 'IBAN copié',
       ibanSelected: 'IBAN sélectionné – copiez-le maintenant',
@@ -29,6 +37,9 @@
       cellTitle: (name, region) => `Revival cell ${name}, ${region} region`,
       cellCta: (name) => `Ask to visit in ${name}`,
       cellSubject: (name) => `Visiting the revival cell in ${name}`,
+      cellVideo: (title) => `Video: ${title}`,
+      churchSubject: 'Invitation to our church',
+      galleryCount: (n, total) => `Photo ${n} of ${total}`,
       ibanCopy: 'Copy IBAN',
       ibanCopied: 'IBAN copied',
       ibanSelected: 'IBAN selected – copy it now',
@@ -96,6 +107,7 @@
   const body = document.querySelector('[data-cell-body]');
   const title = document.querySelector('[data-cell-title]');
   const cta = document.querySelector('[data-cell-cta]');
+  const cellVideo = document.querySelector('[data-cell-video-link]');
   const subject = document.querySelector('[data-subject]');
 
   const selectCity = (key) => {
@@ -107,6 +119,14 @@
     title.textContent = t.cellTitle(name, chip.dataset.region);
     cta.textContent = t.cellCta(name);
     cta.dataset.city = name;
+    // Video der Zelle, falls am Stadt-Knopf eines hinterlegt ist (data-cell-video, Titel in data-title)
+    if (cellVideo) {
+      const video = chip.dataset.cellVideo;
+      cellVideo.hidden = !video;
+      cellVideo.dataset.video = video || '';
+      cellVideo.dataset.title = video ? chip.dataset.title : '';
+      cellVideo.textContent = video ? t.cellVideo(chip.dataset.title) : '';
+    }
     empty.hidden = true;
     body.hidden = false;
   };
@@ -114,6 +134,63 @@
   points.forEach((p) => p.addEventListener('click', () => selectCity(p.dataset.city)));
   cta?.addEventListener('click', () => {
     if (subject) subject.value = t.cellSubject(cta.dataset.city);
+  });
+  // "Lade uns in deine Gemeinde ein": Betreff im Kontaktformular vorausfüllen
+  document.querySelectorAll('[data-church-invite]').forEach((link) => link.addEventListener('click', () => {
+    if (subject) subject.value = t.churchSubject;
+  }));
+
+  // Fotobetrachter (NEW FIRE Essen): Vorschaubild anklicken, Pfeile, Pfeiltasten, Wischen auf dem Handy.
+  // Das große Foto kommt aus dem href des Vorschaubilds, der Alternativtext aus dessen <img alt>.
+  document.querySelectorAll('[data-gallery]').forEach((gallery) => {
+    const image = gallery.querySelector('[data-gallery-image]');
+    const thumbs = [...gallery.querySelectorAll('[data-gallery-thumb]')];
+    const prevBtn = gallery.querySelector('[data-gallery-prev]');
+    const nextBtn = gallery.querySelector('[data-gallery-next]');
+    const count = gallery.querySelector('[data-gallery-count]');
+    const status = gallery.querySelector('[data-gallery-status]');
+    if (!image || thumbs.length < 2) return;
+    let index = 0;
+    const show = (i) => {
+      index = (i + thumbs.length) % thumbs.length;
+      const thumb = thumbs[index];
+      const alt = thumb.querySelector('img')?.alt || '';
+      image.src = thumb.getAttribute('href');
+      image.alt = alt;
+      thumbs.forEach((el, n) => (n === index ? el.setAttribute('aria-current', 'true') : el.removeAttribute('aria-current')));
+      const position = t.galleryCount(index + 1, thumbs.length);
+      if (count) count.textContent = position;
+      if (status) status.textContent = `${position}: ${alt}`;
+    };
+    // Strg/Cmd/Umschalt-Klick öffnet das große Foto wie gewohnt in einem neuen Tab
+    thumbs.forEach((el, n) => el.addEventListener('click', (e) => {
+      if (e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      show(n);
+    }));
+    [prevBtn, nextBtn].forEach((btn) => { if (btn) btn.hidden = false; });
+    prevBtn?.addEventListener('click', () => show(index - 1));
+    nextBtn?.addEventListener('click', () => show(index + 1));
+    gallery.addEventListener('keydown', (e) => {
+      if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return; // z. B. Alt+← = zurück im Browser
+      if (e.key === 'ArrowLeft') { e.preventDefault(); show(index - 1); }
+      if (e.key === 'ArrowRight') { e.preventDefault(); show(index + 1); }
+    });
+    // Wischen: nur mit einem Finger und deutlich waagerecht, damit Zoomen und Scrollen das Foto nicht wechseln
+    let start = null;
+    const stage = image.parentElement;
+    stage.addEventListener('touchstart', (e) => {
+      start = e.touches.length === 1 ? { x: e.touches[0].clientX, y: e.touches[0].clientY } : null;
+    }, { passive: true });
+    stage.addEventListener('touchcancel', () => { start = null; });
+    stage.addEventListener('touchend', (e) => {
+      if (!start || e.touches.length > 0) { start = null; return; }
+      const dx = e.changedTouches[0].clientX - start.x;
+      const dy = e.changedTouches[0].clientY - start.y;
+      start = null;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > 1.5 * Math.abs(dy)) show(index + (dx < 0 ? 1 : -1));
+    });
+    if (count) count.textContent = t.galleryCount(1, thumbs.length);
   });
 
   // Video-Player: YouTube / Instagram werden erst nach Zustimmung geladen

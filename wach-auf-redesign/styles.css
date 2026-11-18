@@ -447,7 +447,15 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
   stroke-linecap: round; stroke-linejoin: round;
   margin-bottom: 22px;
 }
-.pillar h3 { font-size: 1.5rem; margin-bottom: 12px; }
+.pillar h4 {
+  margin: 0 0 12px;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-stretch: 112%;
+  line-height: 1.05;
+  letter-spacing: -0.015em;
+  color: #fff;
+}
 .pillar p { color: var(--on-night-muted); }
 
 .verse {
@@ -471,6 +479,230 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
   font-weight: 700;
   color: var(--dawn);
 }
+.verse blockquote { margin: 0; }
+.verse .verse__lead {
+  margin-bottom: 18px;
+  font-family: var(--font-display);
+  font-style: normal;
+  font-weight: 600;
+  font-size: 1.05rem;
+  letter-spacing: 0.02em;
+  color: var(--on-night-muted);
+}
+
+/* ---------- Motto und Ziel (Vision) ---------- */
+.aims {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(20px, 3vw, 32px);
+  margin-bottom: clamp(56px, 8vw, 96px);
+}
+.aim {
+  padding: clamp(24px, 3.5vw, 40px);
+  border-radius: var(--radius-l);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+.aim h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--dawn);
+}
+.aim .aim__big {
+  margin: 14px 0 16px;
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 2.6vw, 2.1rem);
+  font-weight: 800;
+  font-stretch: 110%;
+  line-height: 1.15;
+  color: #fff;
+  text-wrap: balance;
+}
+.aim p { color: var(--on-night-muted); max-width: 52ch; }
+.pillars__title {
+  margin-bottom: 28px;
+  font-size: clamp(1.3rem, 2.2vw, 1.7rem);
+}
+
+/* ---------- Wächter-Gedanke (Erweckungszellen) ---------- */
+.watchman {
+  max-width: 58ch;
+  margin-top: 24px;
+  padding: 18px 22px;
+  border-left: 4px solid var(--dawn);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  background: var(--paper);
+}
+.watchman strong { font-family: var(--font-display); font-stretch: 108%; }
+
+/* ---------- Gemeinsam mit Gemeinden ---------- */
+.churches {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(32px, 5vw, 72px);
+  align-items: center;
+  margin-bottom: clamp(40px, 6vw, 64px);
+}
+.churches__intro h2 { max-width: 16ch; margin-bottom: 24px; }
+.churches__intro p { max-width: 52ch; font-size: 1.2rem; color: var(--mist); }
+.churches__media { margin: 0; }
+.churches__media img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  object-position: 40% 50%;
+  border-radius: var(--radius-l);
+}
+.churches__media figcaption { margin-top: 12px; font-size: 0.95rem; color: var(--mist); }
+.partners {
+  list-style: none; margin: 0; padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(14px, 2vw, 20px);
+}
+.partner {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(20px, 2.6vw, 28px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--sky);
+}
+.partner .partner__links { margin-top: auto; padding-top: 4px; }
+.partner .partner__kind, .home-churches .partner__kind, .newfire .partner__kind {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--mist);
+}
+.partner h3 { margin: 6px 0 10px; font-size: clamp(1.2rem, 1.8vw, 1.4rem); }
+.partner p { font-size: 1.02rem; line-height: 1.6; }
+.partner__links { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.partner__links a {
+  display: inline-block;
+  margin-top: 10px;
+  padding-bottom: 2px;
+  border-bottom: 2px solid var(--dawn);
+  font-family: var(--font-display);
+  font-size: 0.95rem; font-weight: 700;
+  color: var(--ink);
+  text-decoration: none;
+}
+/* Erste Karte (neueste Gastgeberin) über zwei Spalten, damit die fünf Karten aufgehen */
+.partner--wide { grid-column: span 2; }
+.partner--wide p { max-width: 66ch; }
+
+/* NEW FIRE Essen: Text links, rechts ein Fotobetrachter (großes Foto, Pfeile, Zähler, 10 Vorschaubilder).
+   Pfeile und Zähler erscheinen erst mit JavaScript; ohne öffnen die Vorschaubilder das große Foto. */
+.newfire {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.6fr);
+  align-items: start;
+  gap: clamp(24px, 4vw, 56px);
+  margin-top: clamp(14px, 2vw, 20px);
+  padding: clamp(22px, 3vw, 36px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--sky);
+}
+.newfire__text h3 { margin: 6px 0 10px; font-size: clamp(1.2rem, 1.8vw, 1.4rem); }
+.newfire__text p { font-size: 1.02rem; line-height: 1.6; }
+.newfire__text p + p { margin-top: 12px; }
+.newfire .partner__links { margin-top: 8px; }
+.gallery { margin: 0; }
+.gallery__stage {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--night-deep);
+}
+.gallery__stage img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+/* .round-btn.… statt nur .gallery__arrow, damit die Regel gegen .round-btn (weiter unten) gewinnt */
+.round-btn.gallery__arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border-color: rgba(255, 255, 255, 0.6);
+  background: rgba(13, 16, 48, 0.55);
+}
+.round-btn.gallery__arrow:hover { border-color: #fff; background: rgba(13, 16, 48, 0.85); }
+.gallery__arrow--prev { left: 12px; }
+.gallery__arrow--next { right: 12px; }
+.gallery__arrow[hidden] { display: none; }
+.gallery__count {
+  position: absolute;
+  right: 12px; bottom: 12px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(13, 16, 48, 0.72);
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 0.85rem; font-weight: 600;
+}
+.gallery__count:empty { display: none; }
+.gallery__thumbs {
+  list-style: none; margin: 10px 0 0; padding: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+}
+.gallery__thumbs a { display: block; overflow: hidden; border-radius: 8px; transition: box-shadow .2s; }
+.gallery__thumbs img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; opacity: 0.7; transition: opacity .2s; }
+.gallery__thumbs a:hover img, .gallery__thumbs a:focus-visible img, .gallery__thumbs a[aria-current="true"] img { opacity: 1; }
+.gallery__thumbs a[aria-current="true"] { box-shadow: 0 0 0 3px var(--dawn); }
+.gallery figcaption { margin-top: 10px; font-size: 0.9rem; color: var(--mist); }
+
+/* Gemeinden unserer Mitglieder: Text links, rechts eine Liste mit Links zu den Gemeinden */
+.home-churches {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.6fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 56px);
+  margin-top: clamp(14px, 2vw, 20px);
+  padding: clamp(22px, 3vw, 36px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--sky);
+}
+.home-churches__head h3 { margin: 6px 0 10px; font-size: clamp(1.2rem, 1.8vw, 1.4rem); }
+.home-churches__head p { font-size: 1.02rem; line-height: 1.6; }
+.home-churches__head p a { text-decoration-color: var(--dawn); text-decoration-thickness: 2px; text-decoration-skip-ink: none; }
+.church-list {
+  list-style: none; margin: 0; padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 32px;
+}
+.church-list__note { color: var(--mist); font-size: 0.95rem; white-space: nowrap; }
+.church-list a {
+  padding-bottom: 1px;
+  border-bottom: 2px solid var(--dawn);
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.churches__invite {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px 40px;
+  margin-top: clamp(40px, 6vw, 64px);
+  padding: clamp(24px, 4vw, 44px);
+  border-radius: var(--radius-l);
+  background: var(--night);
+  color: var(--on-night);
+}
+.churches__invite h3 { color: #fff; font-size: clamp(1.35rem, 2.4vw, 1.85rem); }
+.churches__invite p { max-width: 58ch; margin-top: 10px; color: var(--on-night-muted); }
 
 /* ---------- Erweckungszellen ---------- */
 .cells {
@@ -540,6 +772,9 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
 .cell-panel__hint { color: var(--mist); }
 .cell-panel__body h3 { margin-bottom: 10px; }
 .cell-panel__body p { margin-bottom: 20px; }
+/* .play-link.… statt nur .cell-panel__video, damit die Regel gegen .play-link (weiter unten) gewinnt */
+.play-link.cell-panel__video { display: table; margin-top: 18px; text-align: left; }
+.play-link.cell-panel__video[hidden] { display: none; }
 
 /* ---------- Veranstaltungen ---------- */
 .events {
@@ -722,8 +957,6 @@ input:focus, textarea:focus { outline: none; border-color: var(--ink); box-shado
   object-fit: cover;
   object-position: 50% 20%;
 }
-/* Rundes Profilbild auf grauem Grund: so weit zoomen, dass die Ecken verschwinden */
-.person__photo--avatar img { transform: scale(1.42); transform-origin: 50% 42%; }
 .person h3 { font-size: 1.2rem; }
 .person__role { margin-top: 4px; color: var(--mist); font-size: 1rem; }
 
@@ -1352,7 +1585,10 @@ mark.todo {
 
 /* ---------- Responsive ---------- */
 @media (max-width: 960px) {
-  .about, .cells, .events, .join, .contact, .stories, .history__grid, .form-page { grid-template-columns: 1fr; }
+  .about, .cells, .events, .join, .contact, .stories, .history__grid, .form-page, .churches { grid-template-columns: 1fr; }
+  .partners { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .home-churches, .newfire { grid-template-columns: 1fr; }
+  .home-churches__head p, .newfire__text p { max-width: 58ch; }
   .voices { position: static; }
   .about__photo { display: none; }
   .about__media { padding-bottom: 0; }
@@ -1362,7 +1598,7 @@ mark.todo {
   .year-theme { grid-template-columns: 140px minmax(0, 1fr); }
   .cells__map { position: static; }
   .cells__map svg { max-width: 380px; }
-  .pillars { grid-template-columns: 1fr; }
+  .pillars, .aims { grid-template-columns: 1fr; }
   .site-footer__grid { grid-template-columns: 1fr 1fr; }
   .site-footer__brand { grid-column: 1 / -1; }
 }
@@ -1389,13 +1625,18 @@ mark.todo {
   .latest { grid-template-columns: 1fr; }
   .thanks { grid-template-columns: 1fr; }
   .member-form .fields { grid-template-columns: 1fr; }
-  .thanks__actions .btn { width: 100%; }
+  .thanks__actions .btn, .churches__invite .btn { width: 100%; }
   .chronicle li { padding-left: 28px; }
   .library__grid { grid-template-columns: 1fr; }
   .year-theme { grid-template-columns: 1fr; }
   .year-theme img { max-width: 180px; }
   .timeline__list { grid-auto-columns: 78%; }
-  .facts { grid-template-columns: 1fr; }
+  .facts, .partners, .home-churches, .church-list { grid-template-columns: 1fr; }
+  .partner--wide { grid-column: auto; }
+  .round-btn.gallery__arrow { width: 38px; height: 38px; }
+  .gallery__arrow--prev { left: 8px; }
+  .gallery__arrow--next { right: 8px; }
+  .gallery__thumbs { gap: 6px; }
   .region { grid-template-columns: 1fr; }
   .contact__form { grid-template-columns: 1fr; }
   .team { grid-template-columns: 1fr; gap: 28px; }

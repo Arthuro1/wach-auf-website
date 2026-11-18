@@ -3,6 +3,9 @@
 
 FRAGMENTS = [
     # Elemente mit gemischtem Inhalt – als HTML-Stück ersetzen
+    ('<p>Unsere Mitglieder gehören zu vielen verschiedenen Gemeinden in ganz Deutschland. Hier nur einige Beispiele: die Gemeinden unseres <a href="#team">Leitungsteams</a>.</p>',
+     '<p>Nos membres font partie de nombreuses Églises différentes dans toute l’Allemagne. Voici seulement quelques exemples : les Églises de notre <a href="#team">équipe dirigeante</a>.</p>',
+     '<p>Our members belong to many different churches all over Germany. Here are just a few examples: the churches of our <a href="#team">leadership team</a>.</p>'),
     ('<strong>Joel</strong> erzählt von seiner Erfahrung<small>April 2026</small>',
      '<strong>Joel</strong> raconte son expérience<small>Avril 2026</small>',
      '<strong>Joel</strong> shares his story<small>April 2026</small>'),
@@ -71,9 +74,9 @@ T = {
     "Wach Auf wurde 2001 in Magdeburg gegründet. Heute verbindet die Bewegung Christen aus unterschiedlichen Nationen, Kirchen und deutschen Städten. Wir bekennen, dass Jesus Christus der Weg, die Wahrheit und das Leben ist – der einzige Weg zu Gott.": (
         "Wach Auf a été fondé en 2001 à Magdebourg. Aujourd’hui, le mouvement rassemble des chrétiens de différentes nations, Églises et villes d’Allemagne. Nous confessons que Jésus-Christ est le chemin, la vérité et la vie – le seul chemin vers Dieu.",
         "Wach Auf was founded in Magdeburg in 2001. Today the movement brings together Christians from different nations, churches and German cities. We confess that Jesus Christ is the way, the truth and the life – the only way to God."),
-    "Wir unterstützen Ortsgemeinden vor allem in Fürbitte und Evangelisation. Denn wir glauben: Eine nachhaltige Erweckung in Deutschland braucht eine erweckte Kirche, die bibeltreu lebt und den Missionsbefehl ausführt.": (
-        "Nous soutenons les Églises locales surtout dans l’intercession et l’évangélisation. Car nous croyons qu’un réveil durable en Allemagne a besoin d’une Église réveillée, fidèle à la Bible, qui accomplit le mandat missionnaire.",
-        "We support local churches above all in intercession and evangelism. We believe that lasting revival in Germany needs an awakened church that lives by the Bible and carries out the Great Commission."),
+    "Wir unterstützen Ortsgemeinden vor allem in Fürbitte und Evangelisation – denn wir glauben, dass Erweckung in Deutschland in der Kirche beginnt.": (
+        "Nous soutenons les Églises locales surtout dans l’intercession et l’évangélisation – car nous croyons que le réveil en Allemagne commence dans l’Église.",
+        "We support local churches above all in intercession and evangelism – because we believe that revival in Germany begins in the church."),
     "Gegründet": ("Fondé", "Founded"),
     "2001 in Magdeburg": ("2001 à Magdebourg", "2001 in Magdeburg"),
     "Eingetragener Verein": ("Association déclarée", "Registered association"),
@@ -142,9 +145,23 @@ T = {
 
     # Vision
     "Worauf unsere Vision steht": ("Les fondements de notre vision", "What our vision stands on"),
-    "Wir vertrauen Gott für einen Wind der Erweckung, der über ganz Deutschland weht. Drei Säulen tragen unsere Arbeit.": (
-        "Nous comptons sur Dieu pour un vent de réveil qui souffle sur toute l’Allemagne. Trois piliers portent notre travail.",
-        "We trust God for a wind of revival blowing across all of Germany. Three pillars carry our work."),
+    "Wir vertrauen Gott für einen mächtigen Wind der Erweckung, der über ganz Deutschland weht.": (
+        "Nous comptons sur Dieu pour un puissant vent de réveil qui souffle sur toute l’Allemagne.",
+        "We trust God for a mighty wind of revival blowing across all of Germany."),
+    "Unser Motto": ("Notre devise", "Our motto"),
+    "„Stärke die Kirche, verändere das Land!“": ("« Fortifier l’Église, transformer le pays ! »", "“Strengthen the church, change the nation!”"),
+    "Eine nachhaltige Erweckung braucht eine erweckte Kirche. In unserer Gesellschaft steht die Kirche vor der Herausforderung, ihre Identität bibeltreu zu leben. Wir wollen, dass sie ihren Platz wieder einnimmt und den Missionsbefehl ausführt.": (
+        "Un réveil durable a besoin d’une Église réveillée. Dans notre société, l’Église est confrontée au défi de vivre son identité dans la fidélité à la Bible. Nous voulons qu’elle reprenne sa place et accomplisse le mandat missionnaire.",
+        "Lasting revival needs an awakened church. In our society the church faces the challenge of living out its identity faithful to the Bible. We want it to take its place again and carry out the Great Commission."),
+    "Unser Ziel": ("Notre but", "Our goal"),
+    "Dass Gott seine Herrschaft in Deutschland aufrichtet.": ("Que Dieu établisse son règne en Allemagne.", "That God would establish his reign in Germany."),
+    "Dieses eine Ziel haben wir vor Augen – in allem, was wir tun.": (
+        "C’est le seul but que nous avons devant les yeux, dans tout ce que nous faisons.",
+        "This one goal is before our eyes in everything we do."),
+    "Drei Säulen tragen unsere Arbeit": ("Trois piliers portent notre travail", "Three pillars carry our work"),
+    "Wir geben unser Ja zum Ruf Gottes – so wie die Gründer in der ersten Gebetsnacht:": (
+        "Nous disons oui à l’appel de Dieu – comme les fondateurs lors de la première nuit de prière :",
+        "We say yes to God’s call – just as the founders did on that first night of prayer:"),
     "Fürbitte": ("Intercession", "Intercession"),
     "Wir beten regelmäßig und gezielt für unsere Städte, unsere Gemeinden und für Deutschland.": (
         "Nous prions régulièrement et de façon ciblée pour nos villes, nos Églises et pour l’Allemagne.",
@@ -163,10 +180,12 @@ T = {
         "Après une année consacrée à un service équilibré, l’accent est mis sur le quotidien : chacun et chacune doit recevoir l’équipement nécessaire pour être témoin du Christ là où il vit et travaille.",
         "After a year focused on balanced service, the focus now is everyday life: each of us should receive what we need to be a witness for Christ wherever we live and work."),
     "vgl. 2. Korinther 2,14": ("cf. 2 Corinthiens 2.14", "cf. 2 Corinthians 2:14"),
-    "„Wen soll ich senden, und wer wird für uns gehen? Da sprach ich: Hier bin ich, sende mich!“": (
-        "« Qui enverrai-je, et qui marchera pour nous ? Je répondis : Me voici, envoie-moi. »",
-        "“Whom shall I send, and who will go for us? Then said I, Here am I; send me.”"),
-    "Jesaja 6,8": ("Ésaïe 6.8", "Isaiah 6:8"),
+    "„Und ich hörte die Stimme des Herrn, der sprach: Wen soll ich senden, und wer wird für uns gehen? Da sprach ich: Hier bin ich, sende mich!“": (
+        "« J’entendis la voix du Seigneur, disant : Qui enverrai-je, et qui marchera pour nous ? Je répondis : Me voici, envoie-moi. »",
+        "“Also I heard the voice of the Lord, saying, Whom shall I send, and who will go for us? Then said I, Here am I; send me.”"),
+    "Jesaja 6,8 (Elberfelder Bibel)": (
+        "Ésaïe 6.8 (Louis Segond)",
+        "Isaiah 6:8 (King James Version)"),
 
     # Zeugnisse
     "Was Menschen bei uns erleben": ("Ce que vivent les gens parmi nous", "What people experience with us"),
@@ -184,9 +203,13 @@ T = {
     "Hannover": ("Hanovre", "Hanover"),
     "München": ("Munich", "Munich"),
     "Erweckungszellen in acht Städten": ("Des cellules de réveil dans huit villes", "Revival cells in eight cities"),
-    "In einer Erweckungszelle treffen sich Christen aus verschiedenen Gemeinden. Sie beten für ihre Stadt, stärken ihre Ortsgemeinden und erreichen Menschen mit dem Evangelium. Je nach Stadt trifft sich eine Zelle ein- bis viermal im Monat.": (
-        "Dans une cellule de réveil, des chrétiens de différentes Églises se retrouvent. Ils prient pour leur ville, fortifient leurs Églises locales et atteignent les gens avec l’Évangile. Selon la ville, une cellule se réunit d’une à quatre fois par mois.",
-        "In a revival cell, Christians from different churches meet. They pray for their city, strengthen their local churches and reach people with the gospel. Depending on the city, a cell meets one to four times a month."),
+    "In einer Erweckungszelle treffen sich Christen aus verschiedenen Gemeinden. Sie befassen sich gründlich mit der geistlichen Lage ihrer Stadt, beten für sie und suchen gemeinsam Wege, ihre Ortsgemeinden neu zu beleben. Und sie erreichen Menschen mit dem Evangelium. Je nach Stadt trifft sich eine Zelle ein- bis viermal im Monat.": (
+        "Dans une cellule de réveil, des chrétiens de différentes Églises se retrouvent. Ils examinent attentivement la situation spirituelle de leur ville, prient pour elle et cherchent ensemble des moyens de redonner vie à leurs Églises locales. Et ils atteignent les gens avec l’Évangile. Selon la ville, une cellule se réunit d’une à quatre fois par mois.",
+        "In a revival cell, Christians from different churches meet. They take a close look at the spiritual condition of their city, pray for it and look together for ways to bring new life to their local churches. And they reach people with the gospel. Depending on the city, a cell meets one to four times a month."),
+    "Ein Wächter für deinen Ort.": ("Un veilleur pour votre ville.", "A watchman for where you live."),
+    "Jede und jeder ist gefragt: Fühl dich verantwortlich für die geistliche Lage deines Wohnorts, sei ein Wächter für deine Ortsgemeinde und lass dich von Gott gebrauchen, um Menschen zu Christus zu führen.": (
+        "Chacun est concerné : sentez-vous responsable de la situation spirituelle de votre lieu de vie, soyez un veilleur pour votre Église locale et laissez Dieu vous utiliser pour conduire des personnes à Christ.",
+        "Everyone is needed: feel responsible for the spiritual condition of the place where you live, be a watchman for your local church and let God use you to lead people to Christ."),
     "Nord": ("Nord", "North"),
     "Alle übrigen Bundesländer": ("Tous les autres Länder", "All other federal states"),
     "Nordrhein-Westfalen": ("Rhénanie-du-Nord-Westphalie", "North Rhine-Westphalia"),
@@ -253,9 +276,9 @@ T = {
 
     # Mediathek
     "Videos zum Anschauen": ("Vidéos à regarder", "Videos to watch"),
-    "Lobpreis, Einsätze in den Städten, Gespräche und Predigten von unserem YouTube-Kanal „Licht in der Stadt“.": (
-        "Louange, actions dans les villes, entretiens et prédications de notre chaîne YouTube « Licht in der Stadt » (Lumière dans la ville). Les vidéos sont en allemand.",
-        "Worship, outreaches in the cities, conversations and sermons from our YouTube channel “Licht in der Stadt” (Light in the City). The videos are in German."),
+    "Lobpreis, Einsätze in den Städten, Gespräche und Predigten – von unserem YouTube-Kanal „Licht in der Stadt“ und vom Kanal unserer Region NRW.": (
+        "Louange, actions dans les villes, entretiens et prédications – de notre chaîne YouTube « Licht in der Stadt » (Lumière dans la ville) et de celle de notre région NRW. La plupart des vidéos sont en allemand.",
+        "Worship, outreaches in the cities, conversations and sermons – from our YouTube channel “Licht in der Stadt” (Light in the City) and the channel of our NRW region. Most of the videos are in German."),
     "Alle Videos auf YouTube": ("Toutes les vidéos sur YouTube", "All videos on YouTube"),
     "Videos nach Thema": ("Vidéos par thème", "Videos by topic"),
     "Lobpreis": ("Louange", "Worship"),
@@ -286,6 +309,28 @@ T = {
     "Muss jeder evangelisieren? Teil 2": ("Tout le monde doit-il évangéliser ? 2e partie", "Does everyone have to evangelise? Part 2"),
     "Philippe Kamdem – Wonach Gott sucht": ("Philippe Kamdem – Ce que Dieu recherche (en allemand)", "Philippe Kamdem – What God is looking for (in German)"),
     "Wonach Gott sucht": ("Ce que Dieu recherche", "What God is looking for"),
+    # Kanal der Region NRW (youtube.com/@nrwwach-auf3115), Aufnahmen 2017/2018
+    "Der Einzige, dem meine Anbetung gilt – Band der Region NRW": (
+        "Der Einzige, dem meine Anbetung gilt – groupe de louange de la région NRW",
+        "Der Einzige, dem meine Anbetung gilt – worship band of the NRW region"),
+    "Band der Region NRW in Düsseldorf": ("Groupe de louange de la région NRW à Düsseldorf", "NRW region worship band in Düsseldorf"),
+    "L’Éternel est bon – Zelle Essen": ("L’Éternel est bon – cellule de réveil d’Essen", "L’Éternel est bon – Essen revival cell"),
+    "Zelle Essen, Regionaltreffen NRW 2018": ("Cellule de réveil d’Essen, rencontre régionale NRW 2018", "Essen revival cell, NRW regional meeting 2018"),
+    "Lifehouse-Pantomime – Straßeneinsatz in Essen 2017": ("Mime « Lifehouse » – évangélisation de rue à Essen, 2017", "Lifehouse mime – street outreach in Essen, 2017"),
+    "Lifehouse-Pantomime": ("Mime « Lifehouse »", "Lifehouse mime"),
+    "Straßeneinsatz in Essen 2017": ("Évangélisation de rue à Essen, 2017", "Street outreach in Essen, 2017"),
+    "Warum vergisst man Jesus? – Pantomime, Essen 2017": ("Pourquoi oublie-t-on Jésus ? – mime, Essen 2017", "Why do people forget Jesus? – mime, Essen 2017"),
+    "Warum vergisst man Jesus?": ("Pourquoi oublie-t-on Jésus ?", "Why do people forget Jesus?"),
+    "Pantomime, Straßeneinsatz in Essen 2017": ("Mime, évangélisation de rue à Essen, 2017", "Mime, street outreach in Essen, 2017"),
+    "Break Every Chain – Tanz der Zelle Dortmund": ("Break Every Chain – danse de la cellule de réveil de Dortmund", "Break Every Chain – dance by the Dortmund revival cell"),
+    "Tanz der Zelle Dortmund, Regionaltreffen NRW 2018": ("Danse de la cellule de réveil de Dortmund, rencontre régionale NRW 2018", "Dance by the Dortmund revival cell, NRW regional meeting 2018"),
+    # Erweckungszellen: Video im Kasten der Stadt (data-title am Stadt-Knopf)
+    "Lobpreis der Zelle Essen beim Regionaltreffen NRW 2018": (
+        "Louange de la cellule de réveil d’Essen à la rencontre régionale NRW 2018",
+        "Worship by the Essen revival cell at the NRW regional meeting 2018"),
+    "Tanz der Zelle Dortmund beim Regionaltreffen NRW 2018": (
+        "Danse de la cellule de réveil de Dortmund à la rencontre régionale NRW 2018",
+        "Dance by the Dortmund revival cell at the NRW regional meeting 2018"),
 
     # Team
     "Das Leitungsteam": ("L’équipe dirigeante", "The leadership team"),
@@ -319,8 +364,8 @@ T = {
         "Je suis marié à Ariane ; nous vivons avec nos deux enfants à Königswinter. Notre Église est la Kirche für Bonn (KFB), et nous faisons partie de la cellule de réveil de Bonn. Je suis aide-soignant auprès des personnes âgées.",
         "I am married to Ariane; we live with our two children in Königswinter. Our church is Kirche für Bonn (KFB), and we are part of the Bonn revival cell. I work as a geriatric nurse."),
     "Ich wohne mit meiner Frau Elisabeth in Berlin und arbeite als Lehrkraft für DaF/DaZ, Grundbildung und Sprachdiagnostik. Unser geistliches Zuhause ist die Every Nation Kirche Berlin, und wir sind Teil der Erweckungszelle Berlin.": (
-        "Je vis à Berlin avec mon épouse Elisabeth et je suis enseignant d’allemand langue étrangère et seconde, de formation de base et de diagnostic linguistique. Notre foyer spirituel est l’Église Every Nation de Berlin, et nous faisons partie de la cellule de réveil de Berlin.",
-        "I live in Berlin with my wife Elisabeth and teach German as a foreign and second language, basic education and language assessment. Our spiritual home is Every Nation Church Berlin, and we are part of the Berlin revival cell."),
+        "Je vis à Berlin avec mon épouse Elisabeth et je suis enseignant d’allemand langue étrangère et seconde, de formation de base et de diagnostic linguistique. Notre foyer spirituel est l’Every Nation Kirche Berlin, et nous faisons partie de la cellule de réveil de Berlin.",
+        "I live in Berlin with my wife Elisabeth and teach German as a foreign and second language, basic education and language assessment. Our spiritual home is Every Nation Kirche Berlin, and we are part of the Berlin revival cell."),
     "Ich arbeite als Softwareentwickler und bin mit Emerencienne verheiratet; wir haben einen Sohn. Wir wohnen in Sankt Augustin, unsere Gemeinde ist das Centrum Lebendiges Wort (CLW), und wir sind Teil der Erweckungszelle Bonn.": (
         "Je suis développeur de logiciels et marié à Emerencienne ; nous avons un fils. Nous vivons à Sankt Augustin, notre Église est le Centrum Lebendiges Wort (CLW), et nous faisons partie de la cellule de réveil de Bonn.",
         "I work as a software developer and am married to Emerencienne; we have a son. We live in Sankt Augustin, our church is Centrum Lebendiges Wort (CLW), and we are part of the Bonn revival cell."),
@@ -373,6 +418,58 @@ T = {
     "Folge uns": ("Suivez-nous", "Follow us"),
     "Video schließen": ("Fermer la vidéo", "Close video"),
     "Video abspielen": ("Lire la vidéo", "Play video"),
+
+    # Gemeinsam mit Gemeinden (Quellen: siehe UEBERGABE.md)
+    "So arbeiten wir mit Gemeinden zusammen": ("Comment nous travaillons avec les Églises", "How we work with churches"),
+    "Mit Gemeinden": ("Avec les Églises", "With churches"),
+    "Gemeinsam mit Gemeinden vor Ort": ("Avec les Églises locales", "Together with local churches"),
+    "Wach Auf ist keine eigene Gemeinde. Wir sind in deutschen Ortsgemeinden zu Hause, beten und evangelisieren mit ihnen – und Gemeinden öffnen uns ihre Türen für Konferenzen und Einsätze.": (
+        "Wach Auf n’est pas une Église à part. Nous sommes membres d’Églises locales allemandes, nous prions et évangélisons avec elles – et des Églises nous ouvrent leurs portes pour des conférences et des actions.",
+        "Wach Auf is not a church of its own. We belong to local German churches, pray and share the gospel with them – and churches open their doors to us for conferences and outreaches."),
+    "Lobpreisteam auf einer Bühne, auf der Leinwand der deutsche Liedtext „Alle Ehre, König Jesus“": (
+        "Équipe de louange sur scène ; sur l’écran, les paroles du chant allemand « Alle Ehre, König Jesus »",
+        "Worship team on a stage; on the screen the German lyrics “Alle Ehre, König Jesus”"),
+    "Lobpreis auf Deutsch – mit Christen aus vielen Nationen.": ("Louange en allemand – avec des chrétiens de nombreuses nations.", "Worship in German – with Christians from many nations."),
+    "Gastgeberin 2026": ("Hôte en 2026", "Host in 2026"),
+    "Die evangelische Freikirche im Mülheimer Verband hat uns 2026 zweimal ihre Türen geöffnet: im April für die Erweckungskonferenz und im Oktober für die Gebetskonferenz. Ihr eigener Rückblick auf Instagram: „Abschluss einer wunderbaren Gebetskonferenz mit @wach_auf_e.v“.": (
+        "Cette Église évangélique libre, membre du Mülheimer Verband, nous a ouvert ses portes deux fois en 2026 : en avril pour la conférence de réveil et en octobre pour la conférence de prière. Son propre bilan sur Instagram : « Clôture d’une merveilleuse conférence de prière avec @wach_auf_e.v ».",
+        "This evangelical free church in the Mülheimer Verband opened its doors to us twice in 2026: in April for the revival conference and in October for the prayer conference. Their own look back on Instagram: “Closing a wonderful prayer conference with @wach_auf_e.v”."),
+    "Gastgeberin 2025": ("Hôte en 2025", "Host in 2025"),
+    "Die evangelisch-charismatische Freikirche aus dem Bund Freikirchlicher Pfingstgemeinden (BFP) war Gastgeberin unserer Erweckungskonferenz „Feurig für sein Werk“ vom 27. Februar bis 2. März 2025.": (
+        "Cette Église libre évangélique et charismatique, membre de la Fédération des Églises pentecôtistes libres (BFP), a accueilli notre conférence de réveil « Brûlants pour son œuvre » du 27 février au 2 mars 2025.",
+        "This evangelical charismatic free church, a member of the Federation of Free Pentecostal Churches (BFP), hosted our revival conference “On fire for his work” from 27 February to 2 March 2025."),
+    "Einladungsvideo": ("Vidéo d’invitation", "Invitation video"),
+    "Gemeinsame Konferenz 2026": ("Conférence commune 2026", "Joint conference 2026"),
+    "Im Juli 2026 hat die Gemeinde in Heilbronn eine Erweckungskonferenz in Zusammenarbeit mit unseren Regionen Süd und HRS veranstaltet – mit Lobpreis, Predigten, Workshops und gemeinsamen Straßeneinsätzen.": (
+        "En juillet 2026, cette Église de Heilbronn a organisé une conférence de réveil en collaboration avec nos régions Sud et HRS – avec louange, prédications, ateliers et actions d’évangélisation communes dans la rue.",
+        "In July 2026 this church in Heilbronn held a revival conference in cooperation with our South and HRS regions – with worship, preaching, workshops and joint street outreaches."),
+    "Gemeinsame Einsätze 2018 und 2019": (
+        "Actions communes 2018 et 2019",
+        "Joint outreaches 2018 and 2019"),
+    "Im Oktober 2018 beteten wir in Essen-Kettwig gemeinsam mit der Evangelisch-Freikirchlichen und der Freien evangelischen Gemeinde für die Stadt. Den Einsatz im Mai 2019 haben wir mit dem Netzwerk „Gemeinsam für Essen“ und der Evangelischen Allianz gestaltet – Interviews gaben uns damals der Liedermacher Arno Backhaus und Pastor Bastian Decker.": (
+        "En octobre 2018, nous avons prié pour la ville à Essen-Kettwig avec les deux Églises libres du quartier, l’EFG et la FeG. Nous avons mené l’action de mai 2019 avec le réseau « Gemeinsam für Essen » et l’Alliance évangélique – le chanteur Arno Backhaus et le pasteur Bastian Decker nous ont alors accordé des entretiens.",
+        "In October 2018 we prayed for the city in Essen-Kettwig together with the district’s two free churches, the EFG and the FeG. We held the outreach in May 2019 with the network “Gemeinsam für Essen” and the Evangelical Alliance – songwriter Arno Backhaus and pastor Bastian Decker gave us interviews at the time."),
+    "Trailer": ("Bande-annonce", "Trailer"),
+    "Licht in der Stadt – Essen 2019, Trailer": ("Licht in der Stadt – Essen 2019, bande-annonce (en allemand)", "Licht in der Stadt – Essen 2019, trailer (in German)"),
+    "Schulung in der Gemeinde 2021": (
+        "Formation dans une Église en 2021",
+        "Training in a local church, 2021"),
+    "Hier leitet unser Vorsitzender Cedric Poutong das Evangelisationsteam. Mit Geschwistern von Wach Auf hat er einen Workshop gegeben, wie man den Glauben im Alltag weitergibt – mit anschließendem Einsatz auf der Straße.": (
+        "Notre président Cedric Poutong y dirige l’équipe d’évangélisation. Avec des frères et sœurs de Wach Auf, il a animé un atelier pour apprendre à partager sa foi au quotidien – suivi d’une action dans la rue.",
+        "Our chairman Cedric Poutong leads the evangelism team here. Together with brothers and sisters from Wach Auf he ran a workshop on sharing your faith in everyday life – followed by an outreach on the streets."),
+    "Ankündigung auf czh.de": ("Annonce sur czh.de (en allemand)", "Announcement on czh.de (in German)"),
+    "Zu Hause in Ortsgemeinden": ("Enracinés dans des Églises locales", "At home in local churches"),
+    "Gemeinden unserer Mitglieder": ("Les Églises de nos membres", "Our members’ churches"),
+    "(früher Kirche für Bonn)": ("(anciennement Kirche für Bonn)", "(formerly Kirche für Bonn)"),
+    "Rückblick auf Instagram": ("Leur bilan sur Instagram", "Their recap on Instagram"),
+    "Kirche 62: Abschluss der Gebetskonferenz 2026": (
+        "Kirche 62 : clôture de la conférence de prière 2026",
+        "Kirche 62: closing of the 2026 prayer conference"),
+    "Lade uns in deine Gemeinde ein": ("Invitez-nous dans votre Église", "Invite us to your church"),
+    "Du möchtest mit deiner Gemeinde für eure Stadt beten, einen Einsatz planen oder eine Konferenz ausrichten? Wir kommen gern zu euch.": (
+        "Votre Église souhaite prier pour sa ville, préparer une action d’évangélisation ou accueillir une conférence ? Nous venons volontiers chez vous.",
+        "Would your church like to pray for your city, plan an outreach or host a conference? We’d love to come to you."),
+    "Einladung schicken": ("Envoyer une invitation", "Send an invitation"),
 }
 
 # Bleiben in allen Sprachen gleich (Namen, Liedtitel, Zahlen …)
@@ -386,6 +483,7 @@ SAME = {
     "Philippe Kamdem, Fulda 2022", "Cedric Poutong", "Leonel Ketcha", "Thierry Wouanang Yota", "Ulrich Quentin Tchoudji",
     "Stéphane Tchangang", "IBAN", "DE36 5009 2100 0001 9959 01", "BIC", "GENODE51BH2", "Freikirchen.Bank eG", "@wach_auf_e.v",
     "Instagram", "YouTube", "Facebook", "©",
+    "Der Einzige, dem meine Anbetung gilt", "L’Éternel est bon", "Break Every Chain", "4:26", "4:05", "5:36", "5:41", "3:38",
 }
 
 # ---------- Unterseiten: Mitgliedsantrag, Impressum, Datenschutz ----------
@@ -458,3 +556,45 @@ POLICY_NOTICE = {
     "fr": '<p class="notice">Traduction non officielle, fournie à titre informatif. Seule la <a href="../datenschutz.html">version allemande</a> fait foi.</p>',
     "en": '<p class="notice">Unofficial translation for information only. Only the <a href="../datenschutz.html">German version</a> is legally binding.</p>',
 }
+SAME |= {"Kirche 62, Gelsenkirchen", "kirche62.de", "Jesus Haus Gemeinde, Fulda", "jhg-fulda.de",
+         "Revival Church Germany, Heilbronn", "Licht in der Stadt, Essen", "Christliches Zentrum Hannover",
+         "revival-church.de", "VitaKirche Bonn", "Every Nation Kirche Berlin", "Centrum Lebendiges Wort, Bonn",
+         "EFG Pforzheim"}
+
+# ---------- NEW FIRE Essen 2024 (Fotobetrachter im Abschnitt „Gemeinsam mit Gemeinden vor Ort“) ----------
+T.update({
+    "Lobpreis im Endspurt 2024": ("Louange pour le final en 2024", "Worship in the final stretch, 2024"),
+    "Vom 5. bis 6. Januar 2024 lud NEW FIRE zu 24 Stunden Lobpreis, Anbetung und Gebet ins Lighthouse Essen ein – veranstaltet unter dem Dach von „Gemeinsam für Essen“, dem Netzwerk, mit dem wir schon den Einsatz 2019 gestaltet haben. Im Endspurt stand unser Lobpreisteam auf der Bühne.": (
+        "Du 5 au 6 janvier 2024, NEW FIRE a invité à 24 heures de louange, d’adoration et de prière au Lighthouse d’Essen – sous l’égide de « Gemeinsam für Essen », le réseau avec lequel nous avions déjà mené l’action de 2019. Dans la dernière ligne droite, c’est notre équipe de louange qui était sur scène.",
+        "From 5 to 6 January 2024, NEW FIRE invited people to 24 hours of worship, adoration and prayer at Lighthouse Essen – run under the umbrella of “Gemeinsam für Essen”, the network we had already worked with on the 2019 outreach. In the final stretch, our worship team was on stage."),
+    "Die Veranstalter schrieben dazu auf Instagram: „Endspurt – @wach_auf_e.v reißt die Hütte ab“.": (
+        "Les organisateurs ont écrit sur Instagram : « Dernière ligne droite – @wach_auf_e.v met le feu ».",
+        "The organisers wrote on Instagram: “Final stretch – @wach_auf_e.v is raising the roof”."),
+    "Ankündigung auf lighthouse-essen.de": ("Annonce sur lighthouse-essen.de (en allemand)", "Announcement on lighthouse-essen.de (in German)"),
+    "Voriges Foto": ("Photo précédente", "Previous photo"),
+    "Nächstes Foto": ("Photo suivante", "Next photo"),
+    "Fotos: @julialthoff und @holgerkayser": ("Photos : @julialthoff et @holgerkayser", "Photos: @julialthoff and @holgerkayser"),
+    "Blick über die Besucher zur Bühne: Lichtstrahlen, die Band und erhobene Hände": (
+        "Vue sur les participants et la scène : faisceaux lumineux, le groupe et des mains levées",
+        "View over the attendees to the stage: beams of light, the band and raised hands"),
+    "Gitarrist im gemusterten Mantel im Gegenlicht": ("Guitariste en manteau à motifs, à contre-jour", "Guitarist in a patterned coat, backlit"),
+    "Sänger mit Gitarre am Mikrofon, hinter ihm eine Sängerin": (
+        "Chanteur à la guitare au micro, derrière lui une chanteuse",
+        "Singer with a guitar at the microphone, a singer behind him"),
+    "Bassist mit Kopfhörern breitet im Lobpreis die Arme aus": (
+        "Bassiste avec un casque, les bras ouverts dans la louange",
+        "Bass player wearing headphones spreads his arms in worship"),
+    "Sängerin mit Mikrofon im roten Bühnenlicht": ("Chanteuse au micro dans la lumière rouge de la scène", "Singer with a microphone in red stage light"),
+    "Schlagzeuger am Schlagzeug": ("Batteur à la batterie", "Drummer at the drum kit"),
+    "Sängerin mit Mikrofon, hinter ihr zwei Sängerinnen und die Band": (
+        "Chanteuse au micro, derrière elle deux autres chanteuses et le groupe",
+        "Singer with a microphone, two other singers and the band behind her"),
+    "Eine Frau streckt im Lobpreis den Arm nach oben, um sie herum Besucher mit erhobenen Händen": (
+        "Une femme lève le bras dans la louange, autour d’elle des participants les mains levées",
+        "A woman raises her arm in worship, surrounded by attendees with hands lifted"),
+    "Sängerin kniet singend auf der Bühne, hinter ihr die Band": (
+        "Une chanteuse chante à genoux sur la scène, derrière elle le groupe",
+        "A singer kneels on stage as she sings, the band behind her"),
+    "Zwei Gitarristen im roten Bühnenlicht": ("Deux guitaristes dans la lumière rouge de la scène", "Two guitarists in red stage light"),
+})
+SAME |= {"NEW FIRE, Essen"}
