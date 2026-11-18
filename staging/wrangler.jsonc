@@ -1,0 +1,17 @@
+// Cloudflare Workers config for the review copy. Deploy from this folder: npx wrangler deploy
+// Build ./public first with tools/build_staging.py (see README.md). Access protection is
+// switched on in the Cloudflare dashboard (Worker > Access tab), not here.
+{
+  "name": "wach-auf-vorschau",
+  "main": "worker.js",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": true,
+  // Only the one workers.dev address; no extra per-version preview URLs to protect.
+  "preview_urls": false,
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    // Videos go through worker.js so iPhones get the 206 range responses they need.
+    "run_worker_first": ["/media/*.mp4"]
+  }
+}

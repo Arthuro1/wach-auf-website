@@ -446,9 +446,7 @@ T = {
     "Gemeinsame Einsätze 2018 und 2019": (
         "Actions communes 2018 et 2019",
         "Joint outreaches 2018 and 2019"),
-    "Im Oktober 2018 beteten wir in Essen-Kettwig gemeinsam mit der Evangelisch-Freikirchlichen und der Freien evangelischen Gemeinde für die Stadt. Den Einsatz im Mai 2019 haben wir mit dem Netzwerk „Gemeinsam für Essen“ und der Evangelischen Allianz gestaltet – Interviews gaben uns damals der Liedermacher Arno Backhaus und Pastor Bastian Decker.": (
-        "En octobre 2018, nous avons prié pour la ville à Essen-Kettwig avec les deux Églises libres du quartier, l’EFG et la FeG. Nous avons mené l’action de mai 2019 avec le réseau « Gemeinsam für Essen » et l’Alliance évangélique – le chanteur Arno Backhaus et le pasteur Bastian Decker nous ont alors accordé des entretiens.",
-        "In October 2018 we prayed for the city in Essen-Kettwig together with the district’s two free churches, the EFG and the FeG. We held the outreach in May 2019 with the network “Gemeinsam für Essen” and the Evangelical Alliance – songwriter Arno Backhaus and pastor Bastian Decker gave us interviews at the time."),
+    "Licht in der Stadt auf Instagram": ("Licht in der Stadt sur Instagram", "Licht in der Stadt on Instagram"),
     "Trailer": ("Bande-annonce", "Trailer"),
     "Licht in der Stadt – Essen 2019, Trailer": ("Licht in der Stadt – Essen 2019, bande-annonce (en allemand)", "Licht in der Stadt – Essen 2019, trailer (in German)"),
     "Schulung in der Gemeinde 2021": (
@@ -560,6 +558,15 @@ SAME |= {"Kirche 62, Gelsenkirchen", "kirche62.de", "Jesus Haus Gemeinde, Fulda"
          "Revival Church Germany, Heilbronn", "Licht in der Stadt, Essen", "Christliches Zentrum Hannover",
          "revival-church.de", "VitaKirche Bonn", "Every Nation Kirche Berlin", "Centrum Lebendiges Wort, Bonn",
          "EFG Pforzheim"}
+
+# Karte „Licht in der Stadt, Essen“: Absatz mit Links zu Gemeinsam für Essen und zur Ev. Allianz Essen
+# (beide Websites nur auf Deutsch, darum hreflang="de" in FR/EN)
+FRAGMENTS += [
+    ('<p>Im Oktober 2018 beteten wir in Essen-Kettwig gemeinsam mit der Evangelisch-Freikirchlichen und der Freien evangelischen Gemeinde für die Stadt. Den Einsatz im Mai 2019 haben wir mit dem Netzwerk „<a href="https://gemeinsam-fuer-essen.jimdosite.com/" target="_blank" rel="noopener">Gemeinsam für Essen</a>“ und der <a href="https://ev-allianz-essen.de/" target="_blank" rel="noopener">Evangelischen Allianz</a> gestaltet – Interviews gaben uns damals der Liedermacher Arno Backhaus und Pastor Bastian Decker.</p>',
+     '<p>En octobre 2018, nous avons prié pour la ville à Essen-Kettwig avec deux Églises libres du quartier, l’EFG et la FeG. Nous avons mené l’action de mai 2019 avec le réseau « <a href="https://gemeinsam-fuer-essen.jimdosite.com/" target="_blank" rel="noopener" hreflang="de">Gemeinsam für Essen</a> » et l’<a href="https://ev-allianz-essen.de/" target="_blank" rel="noopener" hreflang="de">Alliance évangélique</a> – le chanteur Arno Backhaus et le pasteur Bastian Decker nous ont alors accordé des entretiens.</p>',
+     '<p>In October 2018 we prayed for the city in Essen-Kettwig together with two free churches there, the EFG and the FeG. We held the outreach in May 2019 with the network “<a href="https://gemeinsam-fuer-essen.jimdosite.com/" target="_blank" rel="noopener" hreflang="de">Gemeinsam für Essen</a>” and the <a href="https://ev-allianz-essen.de/" target="_blank" rel="noopener" hreflang="de">Evangelical Alliance</a> – songwriter Arno Backhaus and pastor Bastian Decker gave us interviews at the time.</p>'),
+]
+SAME |= {"Gemeinsam für Essen"}
 
 # ---------- NEW FIRE Essen 2024 (Fotobetrachter im Abschnitt „Gemeinsam mit Gemeinden vor Ort“) ----------
 T.update({

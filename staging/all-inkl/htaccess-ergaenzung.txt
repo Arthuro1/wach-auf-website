@@ -1,0 +1,27 @@
+# --- Ergänzung für die Vorschau (staging) ---------------------------------------------
+# UNTER die Zeilen setzen, die der KAS-"Verzeichnisschutz" in die .htaccess des
+# Vorschau-Ordners geschrieben hat (AuthType / AuthUserFile / Require valid-user).
+# Diese Zeilen NIE löschen und keine eigene .htaccess darüber hochladen – sonst ist die
+# Vorschau ohne Passwort erreichbar. Danach mit tools/check_staging.py prüfen.
+#
+# HTTPS: Eine Umleitung hier in der .htaccess käme zu spät – Apache fragt das Passwort
+# vorher ab. Darum in KAS bei der Subdomain unter "SSL-Schutz" das Erzwingen von HTTPS
+# ("SSL erzwingen") einschalten. Die Zeile Strict-Transport-Security unten sorgt dafür,
+# dass Browser nach dem ersten Besuch nur noch https:// verwenden.
+
+<IfModule mod_headers.c>
+  # Nicht in Suchmaschinen, Seiten immer frisch laden, nur noch HTTPS
+  Header always set X-Robots-Tag "noindex, nofollow, noarchive"
+  Header set Cache-Control "no-cache"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Strict-Transport-Security "max-age=31536000"
+</IfModule>
+
+# Zeichensatz und Dateitypen
+AddDefaultCharset UTF-8
+AddCharset UTF-8 .css .js
+AddType font/woff2 .woff2
+AddType video/mp4 .mp4
+
+# Keine Ordnerlisten
+Options -Indexes

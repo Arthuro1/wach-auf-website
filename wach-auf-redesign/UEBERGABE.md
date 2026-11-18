@@ -6,6 +6,27 @@ Er ist ein statischer Prototyp (HTML, CSS, JavaScript) und noch **nicht** in Wor
 Die Live-Seite wurde nicht verändert.
 
 > ⚠️ <mark>Gelb markiert</mark> = muss noch geprüft oder geklärt werden, bevor die neue Seite online geht.
+> ✓ **Bestätigt** = in einer Rückmeldung zur Vorschau mit „passt“ beantwortet (Name und Datum stehen dabei).
+
+## Rückmeldungen aus der Vorschau
+
+- **Paul, 18. 11. 2026** (Prüfliste der Version c52b2fb + lokale Änderungen): 20 von 43 Punkten mit „passt“
+  beantwortet, kein Problem gemeldet, keine Anmerkungen.
+  - **Damit geklärt:** „Wo alles begann“ (Angaben und Zitate), Zeitleiste der Konferenzen, Kasten „Gemeinden unserer
+    Mitglieder“ (bleibt bei den Beispielen), der NEW-FIRE-Satz „Im Endspurt stand unser Lobpreisteam auf der Bühne“,
+    der französische Kontakttext, die Anrede „du“; außerdem: Die NEW-FIRE-Fotos zeigen euer Lobpreisteam und die
+    Abgebildeten sind einverstanden, die Personen in den Zeugnis-Videos und in den fünf NRW-Videos sind einverstanden,
+    Stéphanes neues Porträtfoto ist freigegeben.
+  - **Zugestimmt, aber noch offen:** Wer künftig jede Änderung in allen drei Sprachen nachträgt (es ist noch kein Name
+    genannt). Das Impressum soll bald online – dafür fehlen noch Sitz, Registergericht und -nummer; Anschrift und
+    Vertretung sind noch zu bestätigen.
+  - **Darstellung und Bedienung:** Die acht Punkte, die Paul ausprobiert hat, liefen bei ihm ohne Fehler (Gerät und
+    Browser nicht angegeben). Hintergrundvideo und Links zu anderen Websites hat er nicht bewertet.
+  - Nicht beantwortet sind u. a. die Fragen zu den Erweckungszellen, zu Heilbronn, zum Gebet in Essen-Kettwig 2018, zu
+    Leonels Gemeinde, zum PayPal-Link, zur Erlaubnis der NEW-FIRE-Fotografen und alle Angaben für Impressum und
+    Datenschutz.
+  - In der Prüfliste der Vorschau stehen die geklärten Punkte nicht mehr. Bei den Punkten, denen Paul zugestimmt
+    hat, die aber noch offen sind, zeigt sie seine Antwort an (`tools/staging_checklist.py`).
 
 ## So siehst du dir den Entwurf an
 
@@ -23,8 +44,8 @@ Die Live-Seite wurde nicht verändert.
 - **Unsere Geschichte („Wo alles begann“):** Gebetsnacht am 27. Januar 2001 in Magdeburg, Zeitleiste bis heute,
   die zwei Gründer-Interviews (2018) mit je einem Zitat und ein Dank an die Gründer. Namen werden bewusst nicht genannt.
   „Unsere Geschichte“ steht im Menü und im Footer; mit sechs Menüpunkten und Sprachwahl klappt das Menü unter 1240 px ein.
-  ⚠️ <mark>**Bitte prüfen:** Zitate und Angaben (Februar 2001 zu viert, Juli 2001 Stuttgart mit 25, 2002 fast 100) stammen aus
-  automatischen YouTube-Untertiteln und sollten mit den Videos bzw. den Gründern abgeglichen werden.</mark>
+  ✓ **Bestätigt (Paul, 18. 11. 2026):** Zitate und Angaben (Februar 2001 zu viert, Juli 2001 Stuttgart mit 25, 2002 fast
+  100) stammen aus automatischen YouTube-Untertiteln; in der Rückmeldung zur Vorschau mit „passt“ bestätigt.
 - **Inhalte der bisherigen Über-uns-Seite übernommen** (Reiter Über, Vision, Strategie, Aufbau):
   - Vision: „mächtiger Wind der Erweckung“, neue Karten **Unser Motto** („Stärke die Kirche, verändere das Land!“ mit
     Begründung: Kirche bibeltreu, ihren Platz wieder einnehmen, Missionsbefehl) und **Unser Ziel** („Dass Gott seine
@@ -56,9 +77,24 @@ Die Live-Seite wurde nicht verändert.
   | Kirche 62, Gelsenkirchen (ev. Freikirche, Mülheimer Verband): Gastgeberin im April und Oktober 2026 | Instagram @wach_auf_e.v („Kirche 62 in Gelsenkirchen öffnet uns ihre Tür vom 16. bis zum 19. April 2026“); wach-auf.com/events/wach-auf-gebetskonferenz/ (1.–4. 10. 2026, Kirche 62); Reel von @kirche62_gelsenkirchen („Abschluss einer wunderbaren Gebetskonferenz mit @wach_auf_e.v“, instagram.com/reel/DeIBSZNuamj/); kirche62.de |
   | Jesus Haus Gemeinde, Fulda (ev.-charismatisch, BFP): Gastgeberin 27. 2.–2. 3. 2025 | Beschreibung des Einladungsvideos „Feurig für sein Werk“ (YouTube ErOewM3Jh-0); jhg-fulda.de/wersindwir |
   | Revival Church Germany, Heilbronn: Konferenz 24.–26. 7. 2026 „in Zusammenarbeit mit Wach auf! e.V.“ (Regionen HRS und Süd) | Veranstaltungsportal cvents.ch („Diese Konferenz ist eine Zusammenarbeit mit Wach auf! e.V.“); revival-church.de (Wimpfener Weg 16, Heilbronn) |
-  | Licht in der Stadt, Essen: Oktober 2018 Gebet mit EFG und FeG Kettwig; Mai 2019 „gemeinsame Aktion von Wach Auf e.V., Gemeinsam für Essen und die evangelische Allianz“ | Lokalkompass-Artikel vom 17. 10. 2018 (heute offline, nur noch als Suchergebnis); Beschreibung des Trailers (YouTube DhSHQTPwOiM); Interviews „Essen – LidS2019“ mit Arno Backhaus und Bastian Decker |
+  | Licht in der Stadt, Essen: Oktober 2018 Gebet mit EFG und FeG Kettwig; Mai 2019 „gemeinsame Aktion von Wach Auf e.V., Gemeinsam für Essen und die evangelische Allianz“ | Lokalkompass-Artikel „Christen aus Kamerun bei der Freien evangelischen Gemeinde Kettwig“ von Markus Tillmann, 17. 10. 2018 (lokalkompass.de/essen-kettwig/c-ueberregionales/christen-aus-kamerun-bei-der-freien-evangelischen-gemeinde-kettwig_a1007412 – heute offline: lokalkompass.de leitet auf wvw-anzeigenblaetter.de um, dort 404; kein Internet-Archive- oder archive.today-Abzug; Volltext gelesen in einer Kopie von Common Crawl vom 22. 1. 2019); Beschreibung des Trailers (YouTube DhSHQTPwOiM: „Eine gemeinsame Aktion von: Wach Auf e.V., Gemeinsam für Essen und die evangelische Allianz.“); Interviews „Essen – LidS2019“ mit Arno Backhaus und Bastian Decker |
   | Christliches Zentrum Hannover: Workshop „Glauben im Alltag weitergeben“ mit Geschwistern von Wach Auf, danach Straßeneinsatz (April 2021) | czh.de (Beitrag vom 24. 4. 2021: „… von einigen Geschwistern von „Wach auf!“ unterstützt“) |
   | Gemeinden unserer Mitglieder (Beispiele: die Gemeinden des heutigen Leitungsteams): Christliches Zentrum Hannover (czh.de), VitaKirche Bonn (früher Kirche für Bonn, FeG; vitakirche-bonn.de), Every Nation Kirche Berlin (everynationberlin.org), Centrum Lebendiges Wort (CLW) in **Bonn**-Bad Godesberg (BFP; clwbonn.de), EFG Pforzheim (efg-pforzheim.de) | bisherige Über-uns-Seite; efg-pforzheim.de/ueber-uns (Stéphane Tchangang: Pastor und Ältester); vitakirche-bonn.de („Was als Kirche für Bonn begann, lebt als VitaKirche weiter“); clwbonn.de/impressum (CLW – Freie Christengemeinde Bonn e.V., Quellenstr. 17, 53177 Bonn) |
+
+  **Links in der Karte „Licht in der Stadt, Essen“** (alle am 18. 11. 2026 aufgerufen und zweimal unabhängig geprüft):
+  „Gemeinsam für Essen“ → https://gemeinsam-fuer-essen.jimdosite.com/ (Impressum: Gemeinsam für Essen e.V., Vereinsregister
+  Essen VR 5453; die alte Adresse gemeinsam-fuer-essen.de zeigt keine Website mehr; die Jimdo-Seite sperrt manche
+  automatischen Linkprüfer mit 403 aus, im Browser lädt sie). „Evangelischen Allianz“ → https://ev-allianz-essen.de/ (die
+  Ortsallianz Essen; die Deutsche Evangelische Allianz verweist für Essen auf diese Seite; die Gemeinsam-für-Essen-Seite
+  nennt die Allianz Essen als eines ihrer Netzwerke). „Licht in der Stadt auf Instagram“ → https://www.instagram.com/licht_in_der_stadt/
+  (auf Wunsch des Vereins). Die Website-Texte beider Organisationen sind deutsch; in FR/EN tragen die Links `hreflang="de"`.
+  ⚠️ <mark>**Instagram-Konto bestätigen:** Das Profil @licht_in_der_stadt nennt keinen Namen, nur „Gebet für unsere Stadt
+  Essen“, und verweist nicht auf Wach Auf; Wach Aufs YouTube-Kanal „Licht in der Stadt“ und wach-auf.com verlinken es nicht.
+  Die Ev. Allianz Essen beschreibt „Licht in der Stadt“ als überkonfessionelle, internationale Gebetsgruppe, unterstützt von
+  der Allianz und „Gemeinsam für Essen“ (ev-allianz-essen.de/gebetstreffen/gebet-fuer-stadtteile/). Bitte bestätigen, dass
+  das Konto zu Wach Auf gehört bzw. so verlinkt werden soll.</mark>
+  Der Zeitungsbericht von 2018 ist nicht verlinkt, weil er nicht mehr öffentlich abrufbar ist (nur noch als Rohdaten-Kopie
+  bei Common Crawl); die Prüfliste nennt Titel, Autor, Datum und den Inhalt in Kurzform.
 
   **Wo die Zusammenarbeit am meisten zu sehen ist:** auf YouTube (Essen 2019 und Fulda 2025 nennen die Partner ausdrücklich)
   und auf Instagram (Kirche 62). Facebook war ohne Anmeldung nicht auswertbar. Die Websites der Gastgemeinden erwähnen
@@ -71,11 +107,11 @@ Die Live-Seite wurde nicht verändert.
   genannt werden möchten; (4) Leonels Gemeinde heißt inzwischen **VitaKirche** – in seinem Steckbrief steht noch
   „Kirche für Bonn (KFB)“. Das CLW liegt in Bonn-Bad Godesberg (laut Impressum), nicht in Sankt Augustin.</mark>
 
-  ⚠️ <mark>**Gemeinden unserer Mitglieder:** Der Kasten nennt bewusst nur Beispiele – die Gemeinden des heutigen
-  Leitungsteams, wie sie in den Steckbriefen stehen. Wer weitere Gemeinden nennen möchte (Name, Ort, Website), kann sie
-  einfach in die Liste setzen. Die Gemeinden **früherer Leitungsteams** (2016–2021, aus alten Seiten von wach-auf.com im
+  ✓ **Gemeinden unserer Mitglieder – bestätigt (Paul, 18. 11. 2026):** Der Kasten nennt bewusst nur Beispiele – die
+  Gemeinden des heutigen Leitungsteams, wie sie in den Steckbriefen stehen; so passt es. Wer später weitere Gemeinden
+  nennen möchte (Name, Ort, Website), kann sie einfach in die Liste setzen. Die Gemeinden **früherer Leitungsteams** (2016–2021, aus alten Seiten von wach-auf.com im
   Internet Archive: Rheinkirche Düsseldorf/früher EFG Christophstraße, FeG Hanau, FeG Offenburg, FeG Paderborn,
-  Christliches Zentrum VS) sind wieder von der Seite genommen: Ob sie noch stimmen, ist unsicher.</mark>
+  Christliches Zentrum VS) sind wieder von der Seite genommen: Ob sie noch stimmen, ist unsicher.
 
   ⚠️ <mark>**Website des Christlichen Zentrums Hannover gehackt:** Auf der Startseite von czh.de stehen unter „CZH News“
   Beiträge mit dem Titel „Hacked by CoupDeGrace“ (21. 8. und 21. 9. 2026, gesehen am 18. 11. 2026). Bitte Cedric bitten,
@@ -113,12 +149,13 @@ Die Live-Seite wurde nicht verändert.
   **Link:** Die Website **newfire-essen.de ist nicht mehr erreichbar** (Adresse löst nicht mehr auf, 18. 11. 2026). Darum
   verlinkt die Karte die Ankündigung beim Lighthouse Essen und den Instagram-Beitrag.
 
-  ⚠️ <mark>**Vor dem Livegang klären:** (1) **Erlaubnis der Fotografen** Julia Althoff (@julialthoff) und @holgerkayser
+  ⚠️ <mark>**Vor dem Livegang klären:** **Erlaubnis der Fotografen** Julia Althoff (@julialthoff) und @holgerkayser
   sowie von NEW FIRE / Gemeinsam für Essen e.V., die Fotos auf wach-auf.com zu zeigen – eine eigene Website oder
   Kontaktseite der beiden war nicht zu finden, am einfachsten per Instagram-Nachricht fragen und dabei gleich die
-  Originaldateien erbitten. (2) **Bestätigen**, dass die Fotos euer Lobpreisteam zeigen und alle Abgebildeten
-  einverstanden sind – auf Foto 8 ist auch eine Besucherin groß zu sehen. (3) Ob „Lobpreisteam“ das richtige Wort ist
-  (die Quellen sagen nur, dass @wach_auf_e.v im Endspurt „die Hütte abreißt“; ein Programm mit Bands gibt es nicht).</mark>
+  Originaldateien erbitten.</mark>
+  ✓ **Bestätigt (Paul, 18. 11. 2026):** Die Fotos zeigen euer Lobpreisteam, und alle Abgebildeten sind einverstanden
+  (auch die Besucherin auf Foto 8). Der Satz „Im Endspurt stand unser Lobpreisteam auf der Bühne“ und das Wort
+  „Lobpreisteam“ passen so (die Quellen selbst sagen nur, dass @wach_auf_e.v im Endspurt „die Hütte abreißt“).
 
   Nicht auf die Seite genommen: Für NEW FIRE 2023 und 2025 (ebenfalls im Lighthouse) und andere Jahre war keine
   Teilnahme von Wach Auf zu finden; ein NEW FIRE 2026 war nicht zu finden. Die Veranstaltung „Wacht auf!“ mit David
@@ -126,8 +163,9 @@ Die Live-Seite wurde nicht verändert.
 - **Porträt von Stéphane Tchangang:** neues Foto (vor Bücherregal, weißes Hemd), ausgeschnitten aus einem runden
   Profilbild (Bildschirmfoto, 285 × 272 Pixel, `tools/quellen/stephane-profil.png`). Weil der Kreis Schultern und Kopf
   anschneidet, ist nur ein enger Ausschnitt möglich (`media/team-stephane.jpg`, 480 × 600, vergrößert) – etwas weicher
-  als die anderen Porträts. ⚠️ <mark>Bitte bei Stéphane die **Originaldatei** dieses Fotos erfragen; dann wird der
-  Ausschnitt scharf und kann wie bei den anderen Porträts Kopf und Schultern zeigen.</mark> Das vorige Foto (vor Bäumen,
+  als die anderen Porträts. ✓ **Freigegeben (Paul, 18. 11. 2026).** Eine Originaldatei liegt noch nicht vor; wenn
+  Stéphane sie schickt, wird der Ausschnitt scharf und kann wie bei den anderen Porträts Kopf und Schultern zeigen.
+  Das vorige Foto (vor Bäumen,
   `stephane_changa_profil_image.jpeg` aus der WordPress-Mediathek) liegt weiter in `tools/quellen/stephane.jpg`;
   `tools/build_photos.py` beschreibt, wie man zurückwechselt. In WordPress das Foto aus `media/team-stephane.jpg` einsetzen.
 - **Jahresthema 2026** „Ausgerüstet zur Alltagsmission“ mit der Grafik von Instagram.
@@ -152,8 +190,8 @@ Die Live-Seite wurde nicht verändert.
   abgelaufener Termin. Ihre Beschreibung enthält aber eine schöne Selbstbeschreibung von damals („überkonfessionell
   und multirassisch … weder eine Gemeinde, noch von irgendeiner abhängig … arbeiten eng mit den christlichen Gemeinden
   zusammen“), die zum Abschnitt „Über uns“ passt. Den Kanal selbst verlinkt die Seite nicht (seit 2018 still,
-  17 Abonnenten). ⚠️ <mark>Bitte bei der Region NRW nachfragen, ob die Personen in diesen Videos einverstanden sind,
-  dass die Aufnahmen auf der Website erscheinen.</mark>
+  17 Abonnenten). ✓ **Bestätigt (Paul, 18. 11. 2026):** Die Personen in diesen Videos sind einverstanden, dass die
+  Aufnahmen auf der Website erscheinen.
 - **Instagram-Leiste:** die sechs neuesten Beiträge, jeder verlinkt auf Instagram.
 - **Instagram** ist jetzt auch im Footer verlinkt.
 - Einheitliche Farben und Schriften: Nachtblau `#161A44`, Gold aus dem Logo `#F6A805`,
@@ -177,8 +215,10 @@ Die Live-Seite wurde nicht verändert.
 - [ ] ⚠️ <mark>**Übersetzungen gegenlesen lassen** (Muttersprachler), besonders das Motto
       „Fortifier l’Église. Transformer le pays.“ / „Strengthen the church. Change the nation.“
       und Begriffe wie „cellule de réveil“ / „revival cell“.</mark>
-- [ ] ⚠️ <mark>**Bestätigen:** Der französische Kontakttext lädt ein, „en français“ zu schreiben – stimmt das so?</mark>
-- [ ] Künftig jede Änderung in allen drei Sprachen pflegen.
+- [x] ✓ **Bestätigt (Paul, 18. 11. 2026):** Der französische Kontakttext lädt ein, „en français“ zu schreiben – im Team
+      kann jemand französische Nachrichten beantworten.
+- [ ] Künftig jede Änderung in allen drei Sprachen pflegen. (Paul, 18. 11. 2026: „passt“ – wer das übernimmt, ist noch
+      nicht genannt.)
 
 ## Datenschutz bei Videos (wichtig)
 
@@ -188,7 +228,8 @@ Die Live-Seite wurde nicht verändert.
 - **Vorschaubilder liegen lokal** im Ordner `media/` – beim bloßen Ansehen der Seite geht nichts an Google oder Meta.
 - In WordPress lässt sich das Gleiche z. B. mit dem Plugin **Embed Privacy** umsetzen.
 - [x] **Schriften lokal eingebunden** (Archivo und Source Serif 4, OFL-Lizenz, in `media/fonts/`) – kein Abruf bei Google mehr.
-- [ ] ⚠️ <mark>**Einverständnis der Personen** in den Zeugnis-Videos klären, dass ihr Video auch auf der Website erscheint.</mark>
+- [x] ✓ **Einverständnis der Personen** in den Zeugnis-Videos, dass ihr Video auch auf der Website erscheint –
+      bestätigt (Paul, 18. 11. 2026).
 
 ## Neue Seiten: Mitgliedsantrag, Impressum, Datenschutzerklärung
 
@@ -223,7 +264,7 @@ Die Live-Seite wurde nicht verändert.
 - [ ] ⚠️ <mark>Newsletter: Bestätigungs-E-Mail nach der Anmeldung und Versand in **Bcc** – bitte so umsetzen.</mark>
 - [ ] ⚠️ <mark>Veranstaltungen: Website-Anmeldung, Google Forms oder beides? Löschfrist für Anmeldedaten.</mark>
 - [ ] ⚠️ <mark>Prüfen, ob Google und Meta weiterhin unter dem **EU-US Data Privacy Framework** zertifiziert sind.</mark>
-- [ ] ⚠️ <mark>Einverständnis der Personen in Zeugnis-Videos einholen (so steht es jetzt in der Erklärung).</mark>
+- [x] ✓ Einverständnis der Personen in Zeugnis-Videos (so steht es jetzt in der Erklärung) – bestätigt (Paul, 18. 11. 2026).
 - [ ] ⚠️ <mark>Vor dem Veröffentlichen **rechtlich prüfen lassen** – die Erklärung ist ein sorgfältiger Entwurf, keine Rechtsberatung.</mark>
 
 ## Umsetzung in WordPress
@@ -261,6 +302,8 @@ Beim Einbau anbinden bzw. ersetzen:
 ## Dringend, unabhängig vom Design
 
 - [ ] **Impressum fehlt** auf der Live-Seite (§ 5 DDG, `/impressum/` liefert 404). Entwurf liegt als `impressum.html` bei.
+      Paul (18. 11. 2026): „passt“ – möglichst bald online stellen. Vorher müssen Sitz, Registergericht und -nummer
+      ergänzt und Anschrift und Vertretung bestätigt sein.
 - [ ] **Mitgliedsformular:** Im Einwilligungstext der Live-Seite steht „GK“ statt „Wach Auf e.V.“ (im Entwurf korrigiert).
 - [ ] **„Blogs“** zeigt nur „Demnächst verfügbar“ – aus dem Menü nehmen, bis es Beiträge gibt.
 - [ ] **Veranstaltungsseite** sagt „keine Veranstaltungen“, obwohl auf Instagram Konferenzen angekündigt wurden –
@@ -280,12 +323,14 @@ Beim Einbau anbinden bzw. ersetzen:
 ## Bitte vom Vorstand klären
 
 - ⚠️ <mark>Startseite nennt **7 Gebetshäuser**, „Über uns“ **8 Erweckungszellen in 8 Städten**. Der Entwurf verwendet die 8 Städte.</mark>
-- ⚠️ <mark>**Zeitleiste prüfen:** Thema 2019 („Was hast du da in deiner Hand?“, aus dem Rückblick-Video abgeleitet),
-  Datum der Konferenzen Fulda 2023 und Fulda 2025 sowie der Retraite in Bonn 2026.</mark>
+- ✓ **Zeitleiste – bestätigt (Paul, 18. 11. 2026):** Thema 2019 („Was hast du da in deiner Hand?“, aus dem
+  Rückblick-Video abgeleitet), Datum der Konferenzen Fulda 2023 und Fulda 2025 sowie der Retraite in Bonn 2026.
 - ⚠️ <mark>Vereinssitz „**Boxenheim**“ – diesen Ort gibt es nicht; richtigen Sitz, Registergericht und Registernummer nennen
   (im Entwurf vorerst weggelassen, Details oben unter „Inhalte der bisherigen Über-uns-Seite“).</mark>
-- ⚠️ <mark>Anrede **du oder Sie** auf Deutsch? (Französisch nutzt „vous“, Englisch „you“.)</mark>
-- ⚠️ <mark>Stéphane bitten, das neue **Porträtfoto** (`media/team-stephane.jpg`) freizugeben und die Originaldatei zu schicken.</mark>
+- ✓ **Anrede – bestätigt (Paul, 18. 11. 2026):** Deutsch bleibt beim „du“ wie im Entwurf. (Französisch nutzt „vous“,
+  Englisch „you“.)
+- ✓ **Porträtfoto von Stéphane** (`media/team-stephane.jpg`) – freigegeben (Paul, 18. 11. 2026).
+- [ ] Bei Stéphane die **Originaldatei** des Fotos erbitten – für den Livegang nicht nötig, aber damit würde das Foto schärfer.
 
 ## Dateien
 

@@ -18,3 +18,10 @@ renders/
 
 # Erzeugte Übergabe-Pakete (werden aus den Ordnern gebaut)
 *.zip
+
+# Vorschau (staging): erzeugt von tools/build_staging.py
+staging/public/
+staging/public.staging-build
+staging/public.tmp/
+staging/public.tmp.staging-build
+.wrangler/
