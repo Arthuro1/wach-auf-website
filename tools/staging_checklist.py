@@ -1,6 +1,6 @@
 """Prüfliste für die Vorschau (Staging) – wird von build_staging.py zu pruefen.html.
 
-Quelle: die gelb markierten bzw. offenen Punkte in wach-auf-redesign/UEBERGABE.md und die
+Quelle: die offenen Punkte in wach-auf-redesign/UEBERGABE.md (Schritt 3) und die
 <mark>-Stellen in Impressum und Datenschutz. Punkte, die erst beim Einbau in WordPress
 anfallen (Contact Form 7, Events Calendar, Plugins …), stehen nur in UEBERGABE.md.
 

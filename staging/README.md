@@ -6,7 +6,7 @@ copy in `staging/public/` and adds only what a review needs:
 
 | Added for staging | Why |
 |---|---|
-| `pruefen.html` – review checklist (German, with FR/EN notes for proofreaders) | Each reviewer ticks "Passt" / "Problem / Frage", adds notes and copies one summary to send back. It shows only the most important open questions. Points come from the yellow items in `UEBERGABE.md` and are edited in `tools/staging_checklist.py`. |
+| `pruefen.html` – review checklist (German, with FR/EN notes for proofreaders) | Each reviewer ticks "Passt" / "Problem / Frage", adds notes and copies one summary to send back. It shows only the most important open questions. Points come from the open points (step 3) in `UEBERGABE.md` and are edited in `tools/staging_checklist.py`. |
 | "Vorschau · Prüfliste" badge, bottom left on every page | Nobody mistakes the copy for the live site, and it leads back to the checklist. |
 | `noindex` on every page, `robots.txt`, `X-Robots-Tag` header | Search engines stay out. |
 | PayPal button points to `#mitmachen` | In the draft it goes to the live membership page with real forms. |
