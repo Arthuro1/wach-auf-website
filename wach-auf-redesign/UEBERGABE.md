@@ -1,6 +1,6 @@
 # Neues Design für wach-auf.com – Übergabe an die Website-Betreuung
 
-**Stand:** 18. 11. 2026 · **Rückfragen und Rückmeldungen** bitte an Arthur, der den Entwurf erstellt hat. Er bleibt bis
+**Stand:** 19. 11. 2026 · **Rückfragen und Rückmeldungen** bitte an Arthur, der den Entwurf erstellt hat. Er bleibt bis
 zum Livegang Ansprechpartner und pflegt den Entwurf. Bei ihm liegen außerdem sein Arbeitsordner `tools/` mit
 Hilfsskripten und Originalfotos (nicht in diesem Paket; wo unten `tools/…` steht, ist dieser Ordner gemeint) und die
 passwortgeschützte **Vorschau**: eine Kopie dieses Entwurfs im Netz mit der **Prüfliste** `pruefen.html` zum Abhaken
@@ -62,7 +62,7 @@ Wer ist dran? Die Einzelheiten stehen weiter unten bei den Stellen mit ⚠️.
   Gemeinsam für Essen e.V. um Erlaubnis für die zehn Fotos bitten.
 - **Muttersprachler FR und EN:** Übersetzungen gegenlesen.
 - **Jurist:** Impressum und Datenschutzerklärung prüfen, auch ob die Angabe nach § 18 Abs. 2 MStV nötig ist.
-- **Prüfer aus dem Team:** Darstellung und Bedienung auf den eigenen Geräten testen (Prüfliste der Vorschau). Noch
+- **Prüfer aus dem Team:** Darstellung und Bedienung auf den eigenen Geräten testen. Noch
   ungetestet sind das Hintergrundvideo (auch auf dem iPhone) und die Links zu anderen Websites.
 - **Website-Betreuung:** sofort die Punkte unter „Dringend, unabhängig vom Design“ und die Tippfehler; später der Einbau
   in WordPress (siehe „Umsetzung in WordPress“) mit Plugins ohne Google Fonts und Tracking; vor dem Livegang prüfen, ob
@@ -88,8 +88,11 @@ Für den Livegang nicht nötig: wer künftig alle drei Sprachen pflegt (Vorstand
   - Nicht beantwortet sind u. a. die Fragen zu den Erweckungszellen, zu Heilbronn, zum Gebet in Essen-Kettwig 2018, zu
     Leonels Gemeinde, zum PayPal-Link, zur Erlaubnis der NEW-FIRE-Fotografen und alle Angaben für Impressum und
     Datenschutz.
-  - In der Prüfliste der Vorschau stehen die geklärten Punkte nicht mehr. Bei den Punkten, denen Paul zugestimmt
-    hat, die aber noch offen sind, zeigt sie seine Antwort an (`tools/staging_checklist.py`).
+  - Die Prüfliste der Vorschau zeigt seit dem 19. 11. 2026 nur noch die zehn wichtigsten offenen Fragen: Erweckungszellen,
+    Heilbronn, „Licht in der Stadt, Essen“, PayPal-Link, Erlaubnis für die NEW-FIRE-Fotos; fürs Impressum Sitz und
+    Register, Anschrift und Vertretung; für die Datenschutzerklärung der Vertrag mit All-Inkl und der Speicherort der
+    Mitgliederdaten. Geklärte Punkte, die Punkte, denen Paul zugestimmt hat, und alle übrigen offenen Punkte stehen
+    dort nicht mehr. Sie bleiben in diesem Dokument und in `tools/staging_checklist.py`.
 
 ## So siehst du dir den Entwurf an
 
@@ -162,10 +165,16 @@ Für den Livegang nicht nötig: wer künftig alle drei Sprachen pflegt (Vorstand
   ⚠️ <mark>**Instagram-Konto bestätigen:** Das Profil @licht_in_der_stadt nennt keinen Namen, nur „Gebet für unsere Stadt
   Essen“, und verweist nicht auf Wach Auf; Wach Aufs YouTube-Kanal „Licht in der Stadt“ und wach-auf.com verlinken es nicht.
   Die Ev. Allianz Essen beschreibt „Licht in der Stadt“ als überkonfessionelle, internationale Gebetsgruppe, unterstützt von
-  der Allianz und „Gemeinsam für Essen“ (ev-allianz-essen.de/gebetstreffen/gebet-fuer-stadtteile/). Bitte bestätigen, dass
+  der Allianz und „Gemeinsam für Essen“ (ev-allianz-essen.de/gebetstreffen/gebet-fuer-stadtteile/). Auch „Gemeinsam für
+  Essen“ nennt ein wöchentliches Zoom-Gebet „Licht in der Stadt“; beide Seiten erwähnen Wach Auf nicht. Bitte bestätigen, dass
   das Konto zu Wach Auf gehört bzw. so verlinkt werden soll.</mark>
   Der Zeitungsbericht von 2018 ist nicht verlinkt, weil er nicht mehr öffentlich abrufbar ist (nur noch als Rohdaten-Kopie
-  bei Common Crawl); die Prüfliste nennt Titel, Autor, Datum und den Inhalt in Kurzform.
+  bei Common Crawl). Kurz der Inhalt: Mehr als 100 Christen aus Kamerun, die in Deutschland leben, kamen zu einer
+  Gebetskonferenz nach Essen. Unter dem Motto „Licht in der Stadt“ wollten sie gemeinsam mit Essener Christen für die
+  Stadt beten. Dazu gab es Gebetswanderungen in mehreren Stadtteilen, auch in Kettwig – dort mit der
+  Evangelisch-Freikirchlichen und der Freien evangelischen Gemeinde (zitiert wird Ulrich Schmidt, Pastor der FeG). Den
+  Abschluss in Kettwig bildeten ein Frühstück und ein internationaler Gottesdienst in der FeG am Steinweg. Wach Auf wird
+  nicht genannt.
 
   **Wo die Zusammenarbeit am meisten zu sehen ist:** auf YouTube (Essen 2019 und Fulda 2025 nennen die Partner ausdrücklich)
   und auf Instagram (Kirche 62). Facebook war ohne Anmeldung nicht auswertbar. Die Websites der Gastgemeinden erwähnen

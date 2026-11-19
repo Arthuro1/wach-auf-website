@@ -205,15 +205,15 @@ def item_extras(what, rest):
 
 def build_review_page(out, checklist, when, version):
     texts = {}
-    parts, nav, total, settled_total = [], [], 0, 0
+    parts, nav, total, left_out = [], [], 0, 0
     for role in checklist.ROLES:
         rows = []
-        for i, (page, anchor, what, blocks, *rest) in enumerate(role["items"], 1):
+        for i, (page, anchor, what, listed, *rest) in enumerate(role["items"], 1):
             extra = item_extras(what, rest)
-            # Settled items stay in staging_checklist.py as the record of who settled them,
-            # but are left off the review page so reviewers only see what is still open.
-            if extra.get("settled"):
-                settled_total += 1
+            # Settled and unlisted items stay in staging_checklist.py as the record, but are left
+            # off the review page so reviewers only see the most important open questions.
+            if extra.get("settled") or not listed:
+                left_out += 1
                 continue
             if page not in texts:
                 if not (out / page).exists():
@@ -225,7 +225,6 @@ def build_review_page(out, checklist, when, version):
             # and a reworded item starts unticked again. Links and answers are not part of it.
             iid = f"{role['id']}-" + hashlib.sha1(f"{page}{anchor}{what}".encode()).hexdigest()[:8]
             total += 1
-            flag = '<span class="flag">vor dem Livegang klären</span>' if blocks else ""
             sources = "".join(f'<a class="src" href="{html.escape(url)}" target="_blank" rel="noopener">{html.escape(label)} ↗</a>'
                               for label, url in extra.get("links", []))
             source = f'\n        <p class="source">{html.escape(extra["source"])}</p>' if extra.get("source") else ""
@@ -236,34 +235,33 @@ def build_review_page(out, checklist, when, version):
             rows.append(f"""
       <li class="item" id="{iid}" data-item="{iid}">
         <p class="what" id="{iid}-what">{html.escape(what)}</p>{source}
-        <p class="meta"><a class="go" href="{page}{anchor}" data-go="{iid}">{html.escape(link_label(page, texts[page], anchor))} →</a>{sources}{flag}</p>{answers}
+        <p class="meta"><a class="go" href="{page}{anchor}" data-go="{iid}">{html.escape(link_label(page, texts[page], anchor))} →</a>{sources}</p>{answers}
         <div class="state" role="group" aria-labelledby="{iid}-what">
           <button type="button" data-set="ok" aria-pressed="false">✓ Passt</button>
           <button type="button" data-set="issue" aria-pressed="false">✗ Problem / Frage</button>
           <button type="button" data-set="" class="reset" hidden>zurücksetzen</button>
         </div>
-        <label class="note" hidden><span>Anmerkung</span><textarea rows="2" data-note aria-describedby="{iid}-what"></textarea></label>
+        <label class="note"><span>Antwort</span><textarea rows="2" data-note aria-describedby="{iid}-what"></textarea></label>
       </li>""")
-        if not rows:  # every point of this role is settled
+        if not rows:  # nothing from this role is on the page
             continue
         nav.append(f'<a href="#{role["id"]}">{html.escape(role["title"].split(":")[0])} <span data-count="{role["id"]}"></span></a>')
+        intro = f'\n      <p class="intro">{html.escape(role["intro"])}</p>' if role.get("intro") else ""
         parts.append(f"""
     <section class="role" id="{role['id']}" data-role="{role['id']}" data-title="{html.escape(role['title'])}">
-      <h2>{html.escape(role['title'])}</h2>
-      <p class="intro">{html.escape(role['intro'])}</p>
+      <h2>{html.escape(role['title'])}</h2>{intro}
       <ol>{''.join(rows)}
       </ol>
     </section>""")
     tr = "".join(f"""
-      <div class="tr" lang="{lang}"><h3>{html.escape(t)}</h3><p>{html.escape(body)} <a href="{link}">{link} →</a></p></div>"""
-                 for lang, (t, body, link) in checklist.TRANSLATOR_NOTE.items())
-    count = (f"{total} offene{'r' if total == 1 else ''} Prüfpunkt{'' if total == 1 else 'e'}"
-             + (f" ({settled_total} geklärte{'r' if settled_total == 1 else ''} nicht mehr aufgeführt)" if settled_total else ""))
+      <div class="tr" lang="{lang}"><h3>{html.escape(t)}</h3><p>{html.escape(body)} <a href="{link}">{html.escape(label)} →</a></p></div>"""
+                 for lang, (t, body, link, label) in checklist.TRANSLATOR_NOTE.items())
+    count = f"{total} Frage{'' if total == 1 else 'n'}"
     page = TEMPLATE.format(when=html.escape(when), version=html.escape(version), nav="\n      ".join(nav),
                            roles="".join(parts), translators=tr, count=count,
                            when_js=json.dumps(when), version_js=json.dumps(version))
     write(out / "pruefen.html", page)
-    return total, settled_total
+    return total, left_out
 
 
 def check_refs(out):
@@ -361,7 +359,7 @@ def main():
     write(tmp / "robots.txt", "User-agent: *\nDisallow: /\n")
     if a.host == "cloudflare":
         shutil.copy2(REPO / "staging" / "_headers", tmp / "_headers")
-    forms = total = settled = 0
+    forms = total = left_out = 0
     if a.placeholder:
         write(tmp / "index.html", PLACEHOLDER)
     else:
@@ -372,7 +370,7 @@ def main():
                 text, n = transform_page(read(p), prefix, lang, page)
                 forms += n
                 write(p, text)
-        total, settled = build_review_page(tmp, load("staging_checklist"), when, version)
+        total, left_out = build_review_page(tmp, load("staging_checklist"), when, version)
     verify(tmp, a.placeholder)
     publish(tmp, out)
 
@@ -382,8 +380,8 @@ def main():
     files = [p for p in out.rglob("*") if p.is_file()]
     size = sum(p.stat().st_size for p in files)
     print(f"Staging build OK: {len(files)} files, {size / 1e6:.1f} MB in {out}")
-    print(f"  version {version}, {when}; {forms} preview forms; review page with {total} open check{'' if total == 1 else 's'}"
-          + (f" ({settled} settled left out)" if settled else ""))
+    print(f"  version {version}, {when}; {forms} preview forms; review page with {total} question{'' if total == 1 else 's'}"
+          + (f" ({left_out} settled or unlisted left out)" if left_out else ""))
     if a.host == "all-inkl":
         print("  All-Inkl: append staging/all-inkl/htaccess-ergaenzung.txt to the .htaccess that the")
         print("  KAS 'Verzeichnisschutz' created - never upload an .htaccess over it.")
@@ -440,7 +438,6 @@ TEMPLATE = """<!doctype html>
     .what{{margin:0 0 8px}}
     .meta{{margin:0 0 12px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font:500 14px/1.3 var(--display)}}
     .go{{font-weight:700}}
-    .flag{{padding:.2em .6em;border-radius:6px;background:#fff1cc;color:#6b4a00}}
     .src{{font-weight:600}}
     .source{{margin:0 0 10px;padding:.55em .8em;border-left:3px solid var(--line);background:var(--sky);border-radius:0 8px 8px 0;
       font-size:15px;line-height:1.5;color:var(--ink)}}
@@ -465,30 +462,25 @@ TEMPLATE = """<!doctype html>
     .actions .primary{{background:var(--dawn);border-color:var(--dawn);color:var(--night)}}
     .send output{{display:block;margin-top:10px;font:600 14px/1.3 var(--display);color:var(--dawn)}}
     #summary{{margin-top:12px;min-height:9em}}
-    footer{{color:var(--mist);font:14px/1.4 var(--display);padding-bottom:40px}}
   </style>
 </head>
 <body>
   <header>
     <div class="wrap">
       <h1>Vorschau prüfen</h1>
-      <p>Das ist der Entwurf der neuen Website von Wach Auf e.V. – noch nicht öffentlich. Hier steht, was vor dem Livegang geprüft werden muss.</p>
+      <p>Der Entwurf der neuen Website von Wach Auf e.V. ist noch nicht öffentlich. Hier stehen nur noch die wichtigsten offenen Fragen.</p>
       <p class="stamp">Stand: {when} · Version {version} · {count}</p>
-      <a class="start" href="index.html">Zur Vorschau der Startseite →</a>
+      <a class="start" href="index.html">Entwurf ansehen →</a>
     </div>
   </header>
   <main class="wrap">
     <section class="notes" aria-labelledby="notes-h">
       <h2 id="notes-h">Bitte beachten</h2>
       <ul>
-        <li><strong>Vertraulich:</strong> Link und Zugangsdaten bitte nicht weitergeben und keine Bildschirmfotos öffentlich teilen – einige Fotos sind noch nicht freigegeben.</li>
-        <li><strong>Echte Angaben:</strong> IBAN und E-Mail-Adressen auf der Seite sind echt. Bitte keine Test-Überweisungen und keine Test-Mails an diese Adressen.</li>
-        <li><strong>Formulare</strong> verschicken in der Vorschau nichts. Der Knopf „Mit PayPal spenden“ hat noch kein Ziel, und die zwei Links auf czh.de sind abgeschaltet.</li>
-        <li>Unten links auf jeder Seite führt der Knopf <strong>„Vorschau · Prüfliste“</strong> hierher zurück.</li>
-        <li>Logo, Gebetsfoto und vier Porträts werden von der heutigen Website wach-auf.com geladen.</li>
-        <li>„Künftig direkt abspielen“ bei Videos wird im Browser gespeichert. Um den Hinweis wieder zu sehen: Website-Daten dieser Seite im Browser löschen.</li>
-        <li><strong>Schon beantwortet:</strong> Was schon geklärt ist, steht nicht mehr auf der Liste. Bei manchen Punkten steht eine Rückmeldung, die schon eingegangen ist. Sie bleiben offen, weil noch etwas fehlt – oder, bei „Darstellung und Bedienung“, weil jedes Gerät zählt: bitte selbst ausprobieren.</li>
-        <li><strong>So gibst du Rückmeldung:</strong> Punkte, die dich betreffen, öffnen, „Passt“ oder „Problem / Frage“ wählen und eine Anmerkung schreiben. Ganz unten „Rückmeldung kopieren“ und an die Person schicken, die dir den Link gegeben hat. Bei Darstellungsfehlern bitte Gerät, Browser und ein Bildschirmfoto dazu. Deine Häkchen bleiben in diesem Browser gespeichert.</li>
+        <li><strong>Vertraulich:</strong> Link und Zugangsdaten nicht weitergeben, keine Bildschirmfotos veröffentlichen – einige Fotos sind noch nicht freigegeben.</li>
+        <li><strong>IBAN und E-Mail-Adressen sind echt:</strong> bitte keine Test-Überweisungen und keine Test-Mails.</li>
+        <li>Formulare verschicken in der Vorschau nichts. Der Knopf „Mit PayPal spenden“ und zwei Links auf czh.de sind abgeschaltet.</li>
+        <li><strong>So antwortest du:</strong> Bei jeder Frage „Passt“ oder „Problem / Frage“ wählen oder die Antwort ins Feld schreiben. Am Ende „Rückmeldung kopieren“ und den Text an die Person schicken, von der du den Link hast. Deine Antworten bleiben in diesem Browser gespeichert.</li>
       </ul>
     </section>
     <nav class="roles" aria-label="Bereiche">
@@ -497,11 +489,10 @@ TEMPLATE = """<!doctype html>
     </nav>
     {roles}
     <section class="role" aria-labelledby="tr-h">
-      <h2 id="tr-h">Für Übersetzer / Pour les relecteurs / For proofreaders</h2>{translators}
+      <h2 id="tr-h">Übersetzung</h2>{translators}
     </section>
     <section class="send" id="senden" aria-labelledby="send-h">
       <h2 id="send-h">Rückmeldung senden</h2>
-      <p>Fasst alle Punkte mit „Passt“, „Problem / Frage“ und deinen Anmerkungen zusammen.</p>
       <label>Dein Name<input type="text" id="who" autocomplete="name"></label>
       <div class="actions">
         <button type="button" class="primary" id="copy">Rückmeldung kopieren</button>
@@ -510,7 +501,6 @@ TEMPLATE = """<!doctype html>
       <output id="copied" aria-live="polite"></output>
       <textarea id="summary" readonly hidden aria-label="Zusammenfassung"></textarea>
     </section>
-    <footer>Erzeugt mit tools/build_staging.py · Version {version}</footer>
   </main>
   <script>
   (() => {{
@@ -540,8 +530,6 @@ TEMPLATE = """<!doctype html>
         if (b.dataset.set) b.setAttribute('aria-pressed', String(s.v === b.dataset.set));
         else b.hidden = !s.v;
       }});
-      const note = li.querySelector('.note');
-      note.hidden = !s.v && !s.n;
       const ta = li.querySelector('[data-note]');
       if (document.activeElement !== ta) ta.value = s.n || '';
     }}
@@ -589,14 +577,14 @@ TEMPLATE = """<!doctype html>
         sec.querySelectorAll('[data-item]').forEach((li, i) => {{
           const s = state[li.dataset.item] || {{}};
           if (!s.v && !s.n) {{ open++; return; }}
-          const mark = s.v === 'ok' ? '✓ passt' : s.v === 'issue' ? '✗ Problem/Frage' : '• Anmerkung';
+          const mark = s.v === 'ok' ? '✓ passt' : s.v === 'issue' ? '✗ Problem/Frage' : '• Antwort';
           rows.push((i + 1) + '. ' + mark + ' – ' + li.querySelector('.what').textContent.trim());
           rows.push('   Seite: ' + li.querySelector('[data-go]').textContent.replace(' →', ''));
-          if (s.n && s.n.trim()) rows.push('   Anmerkung: ' + s.n.trim());
+          if (s.n && s.n.trim()) rows.push('   Antwort: ' + s.n.trim());
         }});
         if (rows.length) lines.push('', '== ' + sec.dataset.title + ' ==', ...rows);
       }});
-      lines.push('', 'Nicht bearbeitet: ' + open + ' von ' + items.length + ' Punkten.');
+      lines.push('', 'Noch offen: ' + open + ' von ' + items.length + ' Fragen.');
       return lines.join('\\n');
     }}
     const out = document.getElementById('copied'), box = document.getElementById('summary');
@@ -607,7 +595,7 @@ TEMPLATE = """<!doctype html>
       catch (e) {{ box.focus(); box.select(); out.textContent = 'Text unten markiert – bitte selbst kopieren (Strg+C bzw. lange tippen).'; }}
     }});
     document.getElementById('clear').addEventListener('click', () => {{
-      if (!confirm('Alle Häkchen und Anmerkungen in diesem Browser löschen?')) return;
+      if (!confirm('Alle Antworten in diesem Browser löschen?')) return;
       state = {{}}; save(); items.forEach(paint); counts(); box.hidden = true; out.textContent = '';
     }});
   }})();

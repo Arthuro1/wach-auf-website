@@ -6,7 +6,7 @@ copy in `staging/public/` and adds only what a review needs:
 
 | Added for staging | Why |
 |---|---|
-| `pruefen.html` – review checklist (German, with FR/EN notes for proofreaders) | Each reviewer ticks "Passt" / "Problem / Frage", adds notes and copies one summary to send back. Points come from the yellow items in `UEBERGABE.md` and are edited in `tools/staging_checklist.py`. |
+| `pruefen.html` – review checklist (German, with FR/EN notes for proofreaders) | Each reviewer ticks "Passt" / "Problem / Frage", adds notes and copies one summary to send back. It shows only the most important open questions. Points come from the yellow items in `UEBERGABE.md` and are edited in `tools/staging_checklist.py`. |
 | "Vorschau · Prüfliste" badge, bottom left on every page | Nobody mistakes the copy for the live site, and it leads back to the checklist. |
 | `noindex` on every page, `robots.txt`, `X-Robots-Tag` header | Search engines stay out. |
 | PayPal button points to `#mitmachen` | In the draft it goes to the live membership page with real forms. |
@@ -146,7 +146,7 @@ Send each reviewer the address and (All-Inkl) their own login, for example:
 
 > Hallo …, hier ist die Vorschau der neuen Website: **https://…/pruefen.html**
 > (Zugang: Benutzer … / Passwort kommt separat · bzw.: deine E-Mail-Adresse eingeben, du bekommst einen Code).
-> Bitte zuerst die Prüfliste lesen und die Punkte für deinen Bereich abhaken. Unten auf der Seite
+> Bitte die Fragen auf der Prüfliste beantworten. Unten auf der Seite
 > „Rückmeldung kopieren“ und mir schicken. Bitte den Link nicht weitergeben – einige Fotos sind noch nicht freigegeben.
 
 Send passwords on a different channel from the link. Never send a `….cloudflareaccess.com` login link;
@@ -177,9 +177,11 @@ unticked again.
 
 When a reviewer sends their summary back, record it in `tools/staging_checklist.py` (see the notes at the
 top of that file): `answers` shows who answered and when, and `settled` takes the point off the checklist
-page. A settled point stays in `staging_checklist.py` as the record of who settled it; the checklist header
-says how many were left out. `source` and `links` add background or sources to a point. None of these
-change a point's ID, so ticks in reviewers' browsers stay. Update the matching notes in `UEBERGABE.md` too.
+page. A settled point stays in `staging_checklist.py` as the record of who settled it. The fourth field of
+each point says whether it is on the page: `True` only for the most important open questions, `False` for
+points that stay open but should not take the reviewers' time. `source` and `links` add background or
+sources to a point. None of these change a point's ID, so ticks in reviewers' browsers stay. Update the
+matching notes in `UEBERGABE.md` too.
 
 ## 5. When the review is done
 
