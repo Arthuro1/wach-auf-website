@@ -19,6 +19,9 @@ renders/
 # Erzeugte Übergabe-Pakete (werden aus den Ordnern gebaut)
 *.zip
 
+# 4K-Originale für den Kopfbereich-Film (je ~150 MB, zu groß für git; siehe tools/quellen/README.md)
+tools/quellen/fulda-2024/*.mp4
+
 # Vorschau (staging): erzeugt von tools/build_staging.py
 staging/public/
 staging/public.staging-build

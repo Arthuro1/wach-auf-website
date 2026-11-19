@@ -218,8 +218,9 @@ Bilder in die Mediathek. Jede Änderung in allen drei Sprachen nachtragen.
 
 Startseite, von oben nach unten:
 
-- **Kopfbereich:** stummer Ausschnitt (24 s, Schleife) aus dem Highlight-Reel der Erweckungskonferenz Fulda 2024, mit
-  eigener Hochformat-Version fürs Handy und Pause-Knopf. Bei „weniger Bewegung“ startet er nicht von selbst.
+- **Kopfbereich:** stummer Film (49 s, Schleife) aus den Highlight-Videos von Tag 2 und Tag 3 der Erweckungskonferenz
+  Fulda 2024, ohne Titel und Schrifttafeln, mit eigener Hochformat-Version fürs Handy (Bildausschnitt pro Szene
+  gewählt) und Pause-Knopf. Bei „weniger Bewegung“ startet er nicht von selbst.
 - **Über uns:** Video „Wer sind wir?“ (YouTube, 2:48) über dem Gebetsfoto.
 - **Unsere Geschichte („Wo alles begann“):** Gebetsnacht am 27. Januar 2001 in Magdeburg, Zeitleiste bis heute, die
   zwei Gründer-Interviews (2018) mit je einem Zitat, Dank an die Gründer. Namen werden bewusst nicht genannt.
