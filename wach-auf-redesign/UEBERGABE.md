@@ -30,7 +30,7 @@ neue Seite erst, wenn die Punkte aus Schritt 3 geklärt sind.
 2. YouTube-Videos zeigen per Doppelklick „Fehler 153“. Zum Ansehen die Online-Vorschau nutzen oder im entpackten
    Ordner (Python nötig) `python -m http.server 8000 --bind 127.0.0.1` ausführen und http://127.0.0.1:8000 öffnen.
    Instagram-Videos laufen auch per Doppelklick.
-3. In `vorschau/` liegen Bilder der ganzen Seiten (Stand 18. 11. 2026): Startseite am Computer und am Handy, auf
+3. In `vorschau/` liegen Bilder der ganzen Seiten (Stand 19. 11. 2026): Startseite am Computer und am Handy, auf
    Französisch und Englisch, Mitgliedsantrag und Datenschutzerklärung.
 
 ## 2. Fehler auf der Live-Seite beheben
