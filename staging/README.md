@@ -75,7 +75,7 @@ Hobby), **GitHub Pages** (always public on free plans).
    ```bash
    python -I tools/check_staging.py https://vorschau.wach-auf.com --user anna
    ```
-   It checks the lock, the http→https redirect, all 12 pages plus the checklist, noindex, that internal
+   It checks the lock, the http→https redirect, all 24 pages plus the checklist, noindex, that internal
    files are absent, and that the videos answer Range requests (needed on iPhones).
 
 ## 2B. Cloudflare (Workers + Access)

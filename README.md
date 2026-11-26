@@ -18,9 +18,9 @@
 
 This is the redesign of the website of **Wach Auf e.V.**, a mission movement of Christians from many nations and
 churches that has been praying for Germany since 2001. It's a static prototype of the homepage plus the membership,
-legal-notice and privacy pages, in German, French and English, with the scripts that build it, a password-protected
-review copy for the board and a 30-second teaser video. The live site (WordPress) is unchanged until the board
-approves the design.
+legal-notice, privacy and events pages, in German, French and English, with the scripts that build it, a
+password-protected review copy for the board and a 30-second teaser video. The live site (WordPress) is unchanged
+until the board approves the design.
 
 > [!IMPORTANT]
 > **Keep this repository private.** It contains photos whose photographers haven't given permission yet, draft
@@ -31,7 +31,7 @@ approves the design.
 
 | Folder | What it is |
 |---|---|
-| [`wach-auf-redesign/`](wach-auf-redesign/) | The draft itself: `index.html`, `mitglied-werden.html`, `impressum.html`, `datenschutz.html`, the same four pages in [`fr/`](wach-auf-redesign/fr/) and [`en/`](wach-auf-redesign/en/), one `styles.css`, one `script.js` and all media |
+| [`wach-auf-redesign/`](wach-auf-redesign/) | The draft itself: `index.html`, `mitglied-werden.html`, `impressum.html`, `datenschutz.html`, the four events pages (`veranstaltungen.html` and three `veranstaltung-…`/`anmeldung-…` pages), the same eight pages in [`fr/`](wach-auf-redesign/fr/) and [`en/`](wach-auf-redesign/en/), one `styles.css`, one `script.js` and all media |
 | [`tools/`](tools/) | Python scripts that build the subpages, translations, photos, hero film, review copy and handover ZIP |
 | [`staging/`](staging/) | Config for the review copy: All-Inkl subdomain or Cloudflare Workers + Access |
 | [`teaser/`](teaser/) | „Dieselbe Mission. Neues Design.“, a 29.4 s [HyperFrames](https://www.npmjs.com/package/hyperframes) video for the board |
@@ -58,12 +58,23 @@ error 153. The `wach-auf-website` entry in [`.claude/launch.json`](.claude/launc
 | 5 | **Zeugnisse** | Three testimony reels in portrait format |
 | 6 | **Erweckungszellen** | Map of Germany with eight cities; each opens a panel to ask for a visit |
 | 7 | **Gemeinden** | Five examples of work with local churches, plus the NEW FIRE Essen 2024 photo viewer (arrows, keys, swipe) |
-| 8 | **Veranstaltungen** | Newsletter sign-up and a timeline of the conferences 2019–2026 |
+| 8 | **Veranstaltungen** | The next event as a compact card, the latest conference with its video, a small newsletter sign-up and „Alle Veranstaltungen“ (the timeline moved to the events page) |
 | 9 | **Mediathek** | 20 YouTube videos in five topics with a filter |
 | 10 | **Team · Mitmachen · Kontakt · Instagram** | Leadership team, membership and donations, contact form, six recent Instagram posts |
 
 Where the church examples and the videos come from is documented in
 [`UEBERGABE.md`](wach-auf-redesign/UEBERGABE.md#belege).
+
+## Events pages
+
+| Page | What it shows |
+|---|---|
+| `veranstaltungen.html` | Upcoming events as cards, the latest conference with its video, and the timeline of the conferences 2019–2026 (moved here from the homepage). No month grid: there are only a few events a year |
+| `veranstaltung-evangelisation-fulda-2027.html` | **Sample, invented and marked „Beispiel“:** an upcoming event with key facts, a first-party `.ics` file, a plain „Route planen“ link to Google Maps, tickets with steppers and a live total, programme, people and practical info |
+| `anmeldung-evangelisation-fulda-2027.html` | **Sample:** the booking step, with names and e-mail per ticket, children, arrival day and payment by Stripe (card, SEPA) or PayPal. Like every form in the draft, it sends nothing |
+| `veranstaltung-erweckungskonferenz-gelsenkirchen-2026.html` | A real past event (16–19 April 2026, Kirche 62) with confirmed facts only: „has taken place“, poster, host church, testimony reels, link to the next event |
+
+They are the model for The Events Calendar and Event Tickets in WordPress. The sample pages never go live.
 
 ## Design
 
@@ -87,15 +98,17 @@ to readers as „du“, French as „vous“. All tokens are at the top of
 - No analytics, advertising or tracking cookies.
 - YouTube and Instagram videos load only after a click, with a note that data goes to them first. YouTube plays from
   `youtube-nocookie.com`. „Künftig direkt abspielen“ remembers the choice in the browser only.
-- The privacy policy is new, written in plain language, and covers membership data (religion, Art. 9 GDPR), event
-  photos and the social-media accounts.
+- Event pages embed no map: the address is text, and „Route planen“ opens Google Maps in a new tab only when clicked.
+  The calendar file comes from the site's own server.
+- The privacy policy is new, written in plain language, and covers membership data (religion, Art. 9 GDPR), ticket
+  booking (Stripe, PayPal), event photos and the social-media accounts.
 
 ## How it's built
 
 ```mermaid
 flowchart TB
   Q["tools/quellen/<br/>original photos + 4K films"] -->|build_photos.py<br/>build_hero.py| M["media/"]
-  DE["index.html<br/>(German original)"] -->|make_subpages.py| SUB["membership, legal notice,<br/>privacy pages"]
+  DE["index.html<br/>(German original)"] -->|make_subpages.py| SUB["membership, legal notice,<br/>privacy, events pages"]
   T["translations.py<br/>policy2.py"] --> L
   DE --> L["build_languages.py"] --> FREN["fr/ and en/"]
   M & SUB & FREN --> R(["wach-auf-redesign/"])
@@ -149,7 +162,8 @@ Brief: [`teaser/SPEC.md`](teaser/SPEC.md) · checks and creative calls: [`teaser
    calendar. These don't depend on the new design.
 3. **Settle the open points**: board approval, the association's registry details for the legal notice, photo
    permissions, proofreading in French and English, a legal check.
-4. **Build it into WordPress** (Flatsome, Contact Form 7, The Events Calendar), first on a non-public test copy.
+4. **Build it into WordPress** (Flatsome, Contact Form 7, The Events Calendar, Event Tickets), first on a non-public
+   test copy.
 5. **Check before going live**: forms arrive, nothing loads from Google or Meta, phone and iPhone tested.
 
 The full checklist, in German for the website team, is [`wach-auf-redesign/UEBERGABE.md`](wach-auf-redesign/UEBERGABE.md).

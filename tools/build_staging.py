@@ -23,7 +23,9 @@ HERE = pathlib.Path(__file__).resolve().parent
 REPO = HERE.parent
 MARKER = ".staging-build"
 EXCLUDE_TOP = {"UEBERGABE.md", "vorschau"}
-PAGES = ["index.html", "mitglied-werden.html", "impressum.html", "datenschutz.html"]
+PAGES = ["index.html", "mitglied-werden.html", "impressum.html", "datenschutz.html", "veranstaltungen.html",
+         "veranstaltung-evangelisation-fulda-2027.html", "anmeldung-evangelisation-fulda-2027.html",
+         "veranstaltung-erweckungskonferenz-gelsenkirchen-2026.html"]
 LANGS = {"": "de", "fr/": "fr", "en/": "en"}
 LIVE_MEMBER_LINK = '<a class="btn btn--dawn" href="https://wach-auf.com/mitglied-werden/">'
 SKIP_NAMES = {"thumbs.db", "desktop.ini"}
@@ -57,7 +59,11 @@ box-shadow:0 4px 14px rgba(13,16,48,.35)}
 </style>"""
 SECTION_NAMES = {"#top": "Kopfbereich mit Video", "#site-nav": "Menü", "#main": "", "": ""}
 PAGE_NAMES = {"index.html": "Startseite", "mitglied-werden.html": "Mitglied werden",
-              "impressum.html": "Impressum", "datenschutz.html": "Datenschutz"}
+              "impressum.html": "Impressum", "datenschutz.html": "Datenschutz",
+              "veranstaltungen.html": "Veranstaltungen",
+              "veranstaltung-evangelisation-fulda-2027.html": "Fulda 2027 (Beispiel)",
+              "anmeldung-evangelisation-fulda-2027.html": "Anmeldung Fulda 2027 (Beispiel)",
+              "veranstaltung-erweckungskonferenz-gelsenkirchen-2026.html": "Erweckungskonferenz April 2026"}
 
 
 def load(name):
@@ -367,6 +373,8 @@ def main():
         for prefix, lang in LANGS.items():
             for page in PAGES:
                 p = tmp / prefix / page
+                if not p.exists():
+                    die(f"{prefix}{page} is missing - run make_subpages.py and build_languages.py first")
                 text, n = transform_page(read(p), prefix, lang, page)
                 forms += n
                 write(p, text)
@@ -479,7 +487,8 @@ TEMPLATE = """<!doctype html>
       <ul>
         <li><strong>Vertraulich:</strong> Link und Zugangsdaten nicht weitergeben, keine Bildschirmfotos veröffentlichen – einige Fotos sind noch nicht freigegeben.</li>
         <li><strong>IBAN und E-Mail-Adressen sind echt:</strong> bitte keine Test-Überweisungen und keine Test-Mails.</li>
-        <li>Formulare verschicken in der Vorschau nichts. Der Knopf „Mit PayPal spenden“ und zwei Links auf czh.de sind abgeschaltet.</li>
+        <li>Formulare verschicken in der Vorschau nichts, auch die Ticket-Anmeldung nicht. Der Knopf „Mit PayPal spenden“ und zwei Links auf czh.de sind abgeschaltet.</li>
+        <li><strong>Fulda 2027 ist ein erfundenes Beispiel</strong> (mit „Beispiel“ markiert): Es zeigt, wie eine kommende Veranstaltung mit Tickets aussehen kann.</li>
         <li><strong>So antwortest du:</strong> Bei jeder Frage „Passt“ oder „Problem / Frage“ wählen oder die Antwort ins Feld schreiben. Am Ende „Rückmeldung kopieren“ und den Text an die Person schicken, von der du den Link hast. Deine Antworten bleiben in diesem Browser gespeichert.</li>
       </ul>
     </section>

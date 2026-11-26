@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Wach Auf e.V.//Veranstaltungen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:evangelisation-fulda-2027@wach-auf.com
+DTSTAMP:20261126T120000Z
+DTSTART:20270708T153000Z
+DTEND:20270711T113000Z
+SUMMARY:Beispiel: Evangelisation Fulda 2027
+LOCATION:Gloria International Ministries\, Dieselstraße 12 A\, 36041 Fulda
+DESCRIPTION:Beispiel-Veranstaltung im Entwurf der neuen Website von Wach Au
+ f e.V. Termin und Programm sind erfunden.
+END:VEVENT
+END:VCALENDAR

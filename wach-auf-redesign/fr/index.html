@@ -28,7 +28,7 @@
           <li><a href="#ueber-uns">Qui sommes-nous</a></li>
           <li><a href="#geschichte">Notre histoire</a></li>
           <li><a href="#zellen">Cellules de réveil</a></li>
-          <li><a href="#events">Événements</a></li>
+          <li><a href="veranstaltungen.html">Événements</a></li>
           <li><a href="#videos">Vidéos</a></li>
           <li><a href="#kontakt">Contact</a></li>
         </ul>
@@ -492,25 +492,32 @@
       </div>
     </section>
 
-    <!-- VERANSTALTUNGEN + RÜCKBLICK -->
+    <!-- VERANSTALTUNGEN: nächster Termin, letzte Konferenz, Newsletter. Alle Termine und der Rückblick auf die
+         Konferenzen stehen auf veranstaltungen.html. In WordPress kommt der nächste Termin aus The Events Calendar;
+         steht keiner an, statt der Karte nur den Satz „Der nächste Termin steht noch nicht fest.“ zeigen. Der
+         Newsletter darunter bleibt; den Kasten mit eigenem Formular (Kommentar in veranstaltungen.html) gibt es nur dort. -->
     <section class="section section--night" id="events">
       <div class="container">
-        <div class="section-head">
-          <h2>Événements</h2>
-          <p>Conférences, retraites et soirées de prière – retrouvez ici ce qui est prévu et ce qui a eu lieu récemment.</p>
+        <div class="events__head">
+          <div class="section-head">
+            <h2>Événements</h2>
+            <p>Conférences, retraites et soirées de prière – retrouvez ici ce qui est prévu et ce qui a eu lieu récemment.</p>
+          </div>
+          <a class="btn btn--ghost" href="veranstaltungen.html">Tous les événements</a>
         </div>
 
         <div class="events">
-          <div class="empty">
-            <p class="empty__title">La prochaine date n’est pas encore fixée.</p>
-            <p>Inscrivez-vous à la newsletter pour l’apprendre en premier.</p>
-            <form class="inline-form" data-preview-form>
-              <label class="sr-only" for="nl-email">Adresse e-mail</label>
-              <input id="nl-email" type="email" name="email" placeholder="vous@exemple.fr" autocomplete="email" required>
-              <button class="btn btn--dawn" type="submit">S’abonner à la newsletter</button>
-              <p class="form-note" role="status" data-form-status></p>
-            </form>
-          </div>
+          <!-- BEISPIEL (erfunden), siehe veranstaltung-evangelisation-fulda-2027.html -->
+          <article class="event-card">
+            <p class="event-card__when"><span>À venir : du 8 au 11 juillet 2027</span><span class="sample-tag">Exemple</span></p>
+            <h3>Évangélisation, Fulda</h3>
+            <p class="event-card__theme">« Me voici, envoie-moi ! »</p>
+            <p class="event-card__place">Gloria International Ministries, Fulda</p>
+            <div class="event-card__actions">
+              <a class="btn btn--dawn btn--small" href="veranstaltung-evangelisation-fulda-2027.html#tickets">Voir les billets</a>
+              <a href="veranstaltung-evangelisation-fulda-2027.html">Programme et infos</a>
+            </div>
+          </article>
 
           <article class="latest">
             <button class="video-card video-card--dark" type="button" data-video="youtube:-Od40RTJHvI" data-title="Plénière 1 avec Marco – conférence de prière 2026 (en allemand)">
@@ -519,6 +526,7 @@
                 <span class="video-card__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
                 <span class="video-card__time">1:02:35</span>
               </span>
+              <span class="sr-only">Voir la plénière 1</span>
             </button>
             <div class="latest__text">
               <p class="latest__when">Dernièrement : du 1er au 4 octobre 2026, Gelsenkirchen</p>
@@ -528,97 +536,13 @@
           </article>
         </div>
 
-        <div class="timeline">
-          <div class="timeline__head">
-            <h3>Retour sur nos conférences</h3>
-            <div class="timeline__nav">
-              <button class="round-btn" type="button" aria-label="Précédent" data-tl-prev><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-              <button class="round-btn" type="button" aria-label="Suivant" data-tl-next><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
-            </div>
-          </div>
-          <ol class="timeline__list" data-tl-list>
-            <li class="tl">
-              <p class="tl__date">Octobre 2026</p>
-              <div class="tl__card">
-                <img src="../media/insta-gelsenkirchen-herbst-2026.jpg" alt="" loading="lazy" width="1080" height="1080">
-                <h4>Conférence de prière, Gelsenkirchen</h4>
-                <p>« La prière comme préparation à la mission »</p>
-                <button class="tl__link" type="button" data-video="youtube:-Od40RTJHvI" data-title="Plénière 1 avec Marco – conférence de prière 2026 (en allemand)">Voir la plénière 1</button>
-              </div>
-            </li>
-            <li class="tl">
-              <p class="tl__date">2026</p>
-              <div class="tl__card">
-                <img src="../media/insta-bonn-2026.jpg" alt="" loading="lazy" width="848" height="1131">
-                <h4>Retraite régionale NRW, Bonn</h4>
-                <p>« Que ta lumière brille et soit vue de tous »</p>
-                <a class="tl__link" href="https://www.instagram.com/p/DYe3MOJIyAN/" target="_blank" rel="noopener">Publication sur Instagram</a>
-              </div>
-            </li>
-            <li class="tl">
-              <p class="tl__date">Avril 2026</p>
-              <div class="tl__card">
-                <img src="../media/insta-termin-april-2026.jpg" alt="" loading="lazy" width="933" height="1161">
-                <h4>Conférence de réveil, Gelsenkirchen</h4>
-                <p>Du 16 au 19 avril à la Kirche 62</p>
-                <a class="tl__link" href="#zeugnisse">Les témoignages</a>
-              </div>
-            </li>
-            <li class="tl">
-              <p class="tl__date">Juin 2025</p>
-              <div class="tl__card">
-                <img src="../media/konferenz-2025-nrw.jpg" alt="" loading="lazy" width="640" height="636">
-                <h4>Retraite régionale NRW, Gelsenkirchen</h4>
-                <p>« L’équilibre dans le service »</p>
-                <button class="tl__link" type="button" data-video="instagram:DK_fSJsIZjz" data-title="Conférence régionale NRW 2025 – temps forts">Voir les temps forts</button>
-              </div>
-            </li>
-            <li class="tl">
-              <p class="tl__date">2025</p>
-              <div class="tl__card">
-                <img src="../media/yt-ErOewM3Jh-0.jpg" alt="" loading="lazy" width="1280" height="720">
-                <h4>Conférence de réveil, Fulda</h4>
-                <p>« Brûlants pour son œuvre »</p>
-                <button class="tl__link" type="button" data-video="youtube:ErOewM3Jh-0" data-title="Invitation : Brûlants pour son œuvre – Fulda 2025 (en allemand)">Voir la vidéo d’invitation</button>
-              </div>
-            </li>
-            <li class="tl">
-              <p class="tl__date">Octobre 2024</p>
-              <div class="tl__card">
-                <img src="../media/konferenz-2024-fulda.jpg" alt="" loading="lazy" width="960" height="542">
-                <h4>Conférence de réveil, Fulda</h4>
-                <p>« Son peuple est rassemblé »</p>
-                <button class="tl__link" type="button" data-video="instagram:DBHhS9Tul10" data-title="Conférence de réveil Fulda 2024 – jour 3">Voir le jour 3</button>
-              </div>
-            </li>
-            <li class="tl">
-              <p class="tl__date">Novembre 2023</p>
-              <div class="tl__card">
-                <img src="../media/yt-faMLyx-jafA.jpg" alt="" loading="lazy" width="1280" height="720">
-                <h4>Conférence de réveil, Gelsenkirchen</h4>
-                <p>« On Fire »</p>
-                <button class="tl__link" type="button" data-video="youtube:faMLyx-jafA" data-title="On Fire – Gelsenkirchen 2023">Voir la bande-annonce</button>
-              </div>
-            </li>
-            <li class="tl">
-              <p class="tl__date">2023</p>
-              <div class="tl__card">
-                <img src="../media/yt-tZNzoA2GzwQ.jpg" alt="" loading="lazy" width="1280" height="720">
-                <h4>Conférence de réveil, Fulda</h4>
-                <p>« Ce que Dieu recherche », 2e partie</p>
-                <button class="tl__link" type="button" data-video="youtube:tZNzoA2GzwQ" data-title="Ce que Dieu recherche, 2e partie – rétrospective (en allemand)">Voir la rétrospective</button>
-              </div>
-            </li>
-            <li class="tl">
-              <p class="tl__date">2019</p>
-              <div class="tl__card">
-                <img src="../media/yt-RTTmNHuP-LI.jpg" alt="" loading="lazy" width="1280" height="720">
-                <h4>Conférence de réveil, Fulda</h4>
-                <p>« Qu’as-tu dans ta main ? »</p>
-                <button class="tl__link" type="button" data-video="youtube:RTTmNHuP-LI" data-title="Conférence de réveil Fulda 2019 – rétrospective (en allemand)">Voir la rétrospective</button>
-              </div>
-            </li>
-          </ol>
+        <div class="events__more">
+          <form class="inline-form" data-preview-form>
+            <label for="nl-email">Ne manquez aucun événement : inscrivez-vous à la newsletter.</label>
+            <input id="nl-email" type="email" name="email" placeholder="vous@exemple.fr" autocomplete="email" required>
+            <button class="btn btn--ghost" type="submit">S’abonner à la newsletter</button>
+            <p class="form-note" role="status" data-form-status></p>
+          </form>
         </div>
       </div>
     </section>
@@ -842,7 +766,7 @@
           <li><a href="#geschichte">Notre histoire</a></li>
           <li><a href="#zellen">Cellules de réveil</a></li>
           <li><a href="#gemeinden">Avec les Églises</a></li>
-          <li><a href="#events">Événements</a></li>
+          <li><a href="veranstaltungen.html">Événements</a></li>
           <li><a href="#videos">Vidéos</a></li>
           <li><a href="#mitmachen">Devenir membre</a></li>
         </ul>

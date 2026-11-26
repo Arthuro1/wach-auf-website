@@ -12,7 +12,7 @@ Checks, in this order:
      (Cloudflare Access). A 403 or 404 is NOT proof of a password and fails.
   2. http:// redirects to https:// before any login is asked (skipped for --local).
   With login (--user; or --header-env for a Cloudflare Access service token; or --local):
-  3. All 12 pages, pruefen.html and robots.txt load, every page carries noindex, and the
+  3. All 24 pages, pruefen.html and robots.txt load, every page carries noindex, and the
      server sends X-Robots-Tag: noindex.
   4. Internal files are not online (UEBERGABE.md, the ZIP, vorschau/).
   5. Both videos answer a Range request with 206 (needed for Safari/iPhone).
@@ -22,7 +22,9 @@ the environment variable named by --password-env), header values come from envir
 import argparse, base64, getpass, os, sys, urllib.error, urllib.parse, urllib.request
 
 PAGES = [p + f for p in ("", "fr/", "en/")
-         for f in ("index.html", "mitglied-werden.html", "impressum.html", "datenschutz.html")]
+         for f in ("index.html", "mitglied-werden.html", "impressum.html", "datenschutz.html", "veranstaltungen.html",
+                   "veranstaltung-evangelisation-fulda-2027.html", "anmeldung-evangelisation-fulda-2027.html",
+                   "veranstaltung-erweckungskonferenz-gelsenkirchen-2026.html")]
 LOCK_PROBES = ["", "index.html", "pruefen.html", "robots.txt", "media/hero-poster.jpg"]
 INTERNAL = ["UEBERGABE.md", "wach-auf-neues-design.zip", "vorschau/startseite-handy.jpg",
             "public.staging-build", ".staging-build"]

@@ -1,10 +1,11 @@
 # Neues Design für wach-auf.com – Übergabe an die Website-Betreuung
 
-**Stand:** 19. 11. 2026 · **Fragen** an Arthur. Er hat den Entwurf erstellt und pflegt ihn bis zum Livegang.
+**Stand:** 26. 11. 2026 · **Fragen** an Arthur. Er hat den Entwurf erstellt und pflegt ihn bis zum Livegang.
 
 Dieser Ordner enthält den **Entwurf** der neuen Startseite von Wach Auf e.V. und neue Seiten für Mitgliedsantrag,
-Impressum und Datenschutzerklärung – auf Deutsch, Französisch (`fr/`) und Englisch (`en/`). Er ist ein statischer
-Prototyp (HTML, CSS, JavaScript) und noch nicht in WordPress eingebaut. Die Live-Seite ist unverändert.
+Impressum, Datenschutzerklärung und Veranstaltungen (Übersicht, je eine Seite pro Veranstaltung, Anmeldung) – auf
+Deutsch, Französisch (`fr/`) und Englisch (`en/`). Er ist ein statischer Prototyp (HTML, CSS, JavaScript) und noch
+nicht in WordPress eingebaut. Die Live-Seite ist unverändert.
 
 Bei Arthur liegen außerdem der Arbeitsordner `tools/` (Skripte, Originalfotos) und die passwortgeschützte
 Online-Vorschau mit der Prüfliste `pruefen.html`. Beides gehört nicht zum Paket.
@@ -21,6 +22,10 @@ neue Seite erst, wenn die Punkte aus Schritt 3 geklärt sind.
 - Die **HTML-Kommentare** (`<!-- … -->`) nicht nach WordPress übernehmen: Sie enthalten interne Notizen und wären im
   Seitenquelltext für alle lesbar.
 - Die **Formulare** nicht 1:1 übernehmen: Im Entwurf schicken sie nichts ab.
+- Das **Beispiel Fulda 2027** nicht nach WordPress übernehmen: `veranstaltung-evangelisation-fulda-2027.html`,
+  `anmeldung-evangelisation-fulda-2027.html`, die Karten mit dem Etikett „Beispiel“ und
+  `media/evangelisation-fulda-2027.ics`. Termin, Programm und Hinweise sind erfunden; die Seiten zeigen nur, wie eine
+  kommende Veranstaltung mit Tickets aussehen kann.
 - Die zwei Links auf **czh.de** erst übernehmen, wenn die Website des Christlichen Zentrums Hannover wieder sauber ist.
   Unter „CZH News“ standen Beiträge „Hacked by CoupDeGrace“ (21. 8. und 21. 9. 2026, gesehen am 18. 11. 2026).
 
@@ -30,8 +35,10 @@ neue Seite erst, wenn die Punkte aus Schritt 3 geklärt sind.
 2. YouTube-Videos zeigen per Doppelklick „Fehler 153“. Zum Ansehen die Online-Vorschau nutzen oder im entpackten
    Ordner (Python nötig) `python -m http.server 8000 --bind 127.0.0.1` ausführen und http://127.0.0.1:8000 öffnen.
    Instagram-Videos laufen auch per Doppelklick.
-3. In `vorschau/` liegen Bilder der ganzen Seiten (Stand 19. 11. 2026): Startseite am Computer und am Handy, auf
-   Französisch und Englisch, Mitgliedsantrag und Datenschutzerklärung.
+3. In `vorschau/` liegen Bilder der ganzen Seiten: Startseite am Computer und am Handy, auf Französisch und Englisch,
+   die Übersicht `veranstaltungen.html` und die beiden Veranstaltungsseiten (Fulda 2027, Gelsenkirchen 2026) je am
+   Computer und am Handy (Stand 26. 11. 2026), dazu Mitgliedsantrag und Datenschutzerklärung (Stand 18. 11. 2026;
+   der Abschnitt zu Tickets in der Datenschutzerklärung ist seitdem neu).
 
 ## 2. Fehler auf der Live-Seite beheben
 
@@ -41,6 +48,32 @@ Unabhängig vom neuen Design:
 - [ ] **„Blogs“** zeigt nur „Demnächst verfügbar“ – aus dem Menü nehmen, bis es Beiträge gibt.
 - [ ] **Veranstaltungsseite** sagt „keine Veranstaltungen“, obwohl auf Instagram Konferenzen angekündigt wurden –
       Termine auch im Kalender der Website eintragen.
+- [ ] **Veranstaltungen und Tickets** (The Events Calendar, Event Tickets; gesehen am 26. 11. 2026):
+  - Die Links für Liste/Monat/Tag, „Heute“, vor/zurück und „.ics-Datei exportieren“ zeigen auf Adressen wie
+    `/events/(/?:list)/` und liefern 404. Vermutlich teilt sich die leere WordPress-Seite „Events“ (ID 32) die Adresse
+    mit dem Kalender: diese Seite umbenennen oder auf Entwurf setzen, dann unter Einstellungen > Permalinks einmal
+    speichern. Die Ursache ist nicht geprüft.
+  - Der Kategorie-Link `/events/kategorie/nationale-konferenz/` (auf der Veranstaltungsseite und in der Sitemap)
+    liefert 404, nur `/events/category/…` funktioniert.
+  - Der Titel „Gebetskonferenz 2026 in Gelsenkirchen – **Jetzt Tickets sichern!**“ steht nach der Konferenz noch so da,
+    auch in Seitentitel und Liste. Den Aufruf streichen.
+  - Beim Veranstaltungsort steht eine **Handynummer** (auch im Quelltext und unter `/wp-json/`). Klären, wem sie
+    gehört, und sonst entfernen.
+  - Ohne Einwilligung laden auf der Veranstaltungsseite eine **Google-Maps-Karte** und das **Facebook-SDK** (Modul
+    „Virtual Events“, obwohl die Veranstaltung nicht virtuell ist). Karte abschalten, Virtual Events abschalten.
+  - **Englische Beschriftungen** („<< All Events“, „Date“, „Time“, „Cost“, „Local Time“, „All day“) und
+    **US-Datumsformate** („Oktober 1“, „11/26/2026“): deutsche Texte und deutsche Datumsformate einstellen.
+  - **Öffentliche Test- und Restseiten**, alle in der Sitemap: die Testkasse `/test-kassen/`, `/event-ticket-order/` mit
+    Flatsome-Beispieltext („Mega sale starts today!“) und WooCommerce-Reste (`/warenkorb/`, `/mein-konto/`, `/shop/`).
+    Auf Entwurf oder privat setzen.
+  - **Ticket-Texte** (Übersetzung des Plugins, z. B. mit Loco Translate): „Gast-Namen dürfen nicht mehrfach verwendet
+    **wenden**“ → „werden“, ebenso „Gast-Emailadressen nicht mehrfach verwendet **wenden**“ → „Gast-E-Mail-Adressen
+    dürfen nicht mehrfach verwendet werden“; in der Kasse „Veranstaltungen aus **and** fügen“ → „und“.
+  - **Ticketdaten:** Das ermäßigte Ticket sagt „Ermäßigter Preis für Studenten **bis 01.04.2026**“ – ein Datum vor dem
+    Verkaufsstart. Die Kinderzahl („Anzahl der mitreisenden Kinder (8–14 Jahre)“) ist ein Freitextfeld statt einer
+    Zahl. Die Antworten auf „Ab wann willst du dabei sein?“ lauten „Donnerstag, den 1.“ usw., ohne Monat.
+- [ ] **Testkopie neu.wach-auf.com** hat ein selbst ausgestelltes Zertifikat, Browser warnen davor. In KAS für die
+      Subdomain Let's Encrypt einschalten.
 - [ ] **Tippfehler:**
   - Startseite: „Mehr **Efahren**“ → „Mehr erfahren“
   - Über uns: „dass **dir** Kirche“ → „dass die Kirche“
@@ -57,7 +90,7 @@ Unabhängig vom neuen Design:
 ## 3. Offene Punkte klären lassen
 
 Diese Punkte klären andere; die Antworten gehen an Arthur. In Impressum und Datenschutzerklärung sind die offenen
-Stellen gelb markiert. Die zehn dringendsten Fragen beantwortet der Vorstand über die Prüfliste der Online-Vorschau.
+Stellen gelb markiert. Die 16 dringendsten Fragen beantwortet der Vorstand über die Prüfliste der Online-Vorschau.
 
 **Vorstand**
 
@@ -72,8 +105,6 @@ Stellen gelb markiert. Die zehn dringendsten Fragen beantwortet der Vorstand üb
 - [ ] Datenschutz: Wo werden die Mitgliederdaten gespeichert (Programm, Ort)?
 - [ ] Datenschutz, Newsletter: Bestätigungs-E-Mail nach der Anmeldung einrichten, Versand immer in Bcc. Ohne
       Bestätigungs-E-Mail muss der Satz in der Erklärung geändert werden.
-- [ ] Datenschutz, Veranstaltungen: Anmeldung über die Website, über Google Forms oder beides? Nach welcher Frist
-      werden die Anmeldedaten gelöscht?
 - [ ] Datenschutz: Sind Google und Meta weiterhin unter dem EU-US Data Privacy Framework zertifiziert? (Oder den
       Juristen fragen.)
 - [ ] Startseite: 8 Erweckungszellen in 8 Städten (Entwurf und alte Über-uns-Seite) oder 7 Gebetshäuser (alte
@@ -87,6 +118,53 @@ Stellen gelb markiert. Die zehn dringendsten Fragen beantwortet der Vorstand üb
 - [ ] Den echten PayPal-Spendenlink nennen.
 - [ ] Schriftlich festhalten, wer die Einverständnisse wann eingeholt hat: Zeugnis-Videos, NRW-Videos, Abgebildete auf
       den NEW-FIRE-Fotos, Stéphanes Porträt (hier am besten eine kurze Nachricht von ihm selbst).
+
+**Vorstand: Veranstaltungen und Tickets**
+
+- [ ] Den Aufbau freigeben: Übersicht `veranstaltungen.html`, Seite einer Veranstaltung (Beispiel Fulda 2027) und
+      Anmeldeschritt, auch am Handy.
+- [ ] Beispiel Fulda 2027: Sind die fünf Mitglieder des Leitungsteams einverstanden, mit Foto als Mitwirkende eines
+      erfundenen Programms zu erscheinen?
+- [ ] Beispiel Fulda 2027: Ist es in Ordnung, Gloria International Ministries als Ort einer erfundenen Veranstaltung zu
+      nennen? Sonst die Gemeinde fragen oder das Beispiel nur intern zeigen.
+- [ ] Bezahlung: Stimmen „Karte oder SEPA-Lastschrift (über Stripe)“ und „PayPal“ mit dem überein, was in Tickets
+      Commerce eingerichtet ist oder eingerichtet werden soll? Ist eine gültige Event-Tickets-Plus-Lizenz aktiv? Ohne
+      sie behält Tickets Commerce 2 % Gebühr ein.
+- [ ] Datenschutz: Nach welcher Frist werden die Buchungsdaten gelöscht (Name und E-Mail je Ticket, Zahl der Kinder,
+      Anreisetag)? Die Frist ist in der Datenschutzerklärung gelb markiert.
+- [ ] Welche Regeln gelten für Stornierung und Erstattung, bis wann werden Tickets verkauft, und sind Kinder von 8 bis
+      14 Jahren wirklich kostenlos? Eine echte Veranstaltungsseite braucht diese Angaben.
+- [ ] Event Tickets Plus fragt Zusatzfelder pro Ticket ab; der Entwurf fragt Kinderzahl und Anreisetag einmal pro
+      Buchung. Was ist gewünscht?
+- [ ] Adressen in WordPress: Der Entwurf nimmt `/events/`, `/events/<name-der-veranstaltung>/` und `/anmeldung/` an
+      (statt der automatisch erzeugten `/698-2/`). Einverstanden?
+- [ ] Erweckungskonferenz Gelsenkirchen, April 2026 (`veranstaltung-erweckungskonferenz-gelsenkirchen-2026.html`):
+      Stimmen Datum, Ort und „Veranstalter: Wach Auf e.V.“ (aus den Instagram-Ankündigungen abgeleitet)? Ist der
+      Beschreibungstext der echte Text? Er stammt aus dem Eintrag auf der Testkopie neu.wach-auf.com; die Grammatik ist
+      korrigiert, der letzte Satz steht jetzt in der Vergangenheit. Gehört Joels Zeugnis-Video (April 2026) zu dieser
+      Konferenz? Vulons Video nennt sie ausdrücklich.
+
+Im Beispiel Fulda 2027 vorgegeben: Ort (Gloria International Ministries, Dieselstraße 12 A, 36041 Fulda), Termin
+8.–11. Juli 2027, Preise (Normalpreis 45,00 €, ermäßigt 35,00 €), Sprachen (Deutsch und Französisch mit Übersetzung),
+Kinder von 8 bis 14 Jahren und das Leitungsteam als Mitwirkende. **Erfunden** und vor einer echten Veranstaltung durch
+echte Angaben zu ersetzen:
+
+- Name „Evangelisation Fulda 2027“ und Kartentitel „Evangelisation, Fulda“ (nach dem Testeintrag „Wach auf –
+  Evangelisation summer 2026“), Thema „Hier bin ich – sende mich!“ (nach dem Leitvers Jesaja 6,8)
+- Beginn Donnerstag 17:30 Uhr, Ende Sonntag gegen 13:30 Uhr
+- die Beschreibung (vier Tage, vormittags Bibelarbeit und Workshops, nachmittags in Teams in der Innenstadt, abends
+  Gottesdienst; „Christen aus vielen Nationen und Gemeinden sind dabei“)
+- das ganze Programm mit Uhrzeiten und wer welchen Programmpunkt übernimmt
+- „Der Preis gilt pro Person für alle vier Tage“ und höchstens 10 Tickets je Art
+- „Gut zu wissen“: Anreise (Bahn, Bus oder Taxi, Parkplätze am Gebäude), Übernachtung (nicht im Ticket, Vermittlung über
+  info@wach-auf.com), Verpflegung (Mittag- und Abendessen inklusive), Kinderprogramm (kostenlos, Jüngere bleiben bei
+  den Eltern)
+- Anmeldung: „Kinder sind kostenlos dabei.“, Donnerstag als vorausgewählter Anreisetag, der Hinweis zu Stripe und
+  PayPal, der Knopf „Zahlungspflichtig buchen“
+- Kalenderdatei `media/evangelisation-fulda-2027.ics`: Zeiten und Titel „Beispiel: …“; ohne Link, weil es die
+  Adresse der Veranstaltung noch nicht gibt (die echte Datei erzeugt WordPress)
+- die angenommenen WordPress-Adressen in den `hreflang`-Angaben der neuen Seiten
+- das Foto `media/lobpreis-gemeinsam.jpg`: ein vorhandenes Foto von Wach Auf, nicht von dieser Veranstaltung
 
 **Cedric**
 
@@ -112,11 +190,14 @@ Stellen gelb markiert. Die zehn dringendsten Fragen beantwortet der Vorstand üb
 
 - [ ] Impressum und Datenschutzerklärung prüfen. Beide sind sorgfältige Entwürfe, keine Rechtsberatung. Auch klären, ob
       die Angabe nach § 18 Abs. 2 MStV nötig ist.
+- [ ] Ticketbuchung: Reicht der Knopf „Zahlungspflichtig buchen“ (§ 312j BGB)? Ist ein Einwilligungs-Häkchen beim
+      Ticketkauf richtig, oder genügt ein Hinweis auf die Datenschutzerklärung (Rechtsgrundlage ist der Vertrag)?
 
 **Tester aus dem Team**
 
 - [ ] Darstellung und Bedienung auf den eigenen Geräten testen. Noch ungetestet: das Hintergrundvideo (auch auf dem
-      iPhone) und die Links zu anderen Websites.
+      iPhone), die Links zu anderen Websites und die Veranstaltungsseiten (Ticketauswahl, Anmeldung, „In den
+      Kalender“; auch ohne JavaScript und mit Bildschirmleser).
 
 Für den Livegang nicht nötig: wer künftig alle drei Sprachen pflegt, und die Originaldatei von Stéphanes Porträt (damit
 würde es schärfer).
@@ -146,7 +227,8 @@ Zugestimmt, aber noch offen: Das Impressum soll bald online (es fehlen die Angab
 ## 4. In WordPress einbauen
 
 Zuerst in einer nicht öffentlichen Testkopie (z. B. mit Passwortschutz), nicht auf der Live-Seite. Die Seite läuft mit
-**Flatsome** (plus Child-Theme), **Contact Form 7** und **The Events Calendar Pro**. Zwei Wege:
+**Flatsome** (plus Child-Theme), **Contact Form 7**, **The Events Calendar Pro** und **Event Tickets Plus** (Tickets
+Commerce). Zwei Wege:
 
 1. **Im UX Builder von Flatsome nachbauen:** Abschnitte, Farben und Schriften nach `styles.css`.
 2. **Eigene Startseiten-Vorlage im Child-Theme:** Aufbau aus `index.html` als Page-Template, `styles.css` und
@@ -161,8 +243,46 @@ Dabei:
       Contact-Form-7-Formular. Der Einwilligungstext nennt „Wach Auf e.V.“ statt „GK“.
 - [ ] **Newsletter-Formular** → an den bestehenden Newsletter-Versand anbinden. Die Datenschutzerklärung beschreibt
       Versand per E-Mail aus dem Vereinspostfach; nutzt der Verein einen Newsletter-Dienst, muss sie ihn nennen.
-- [ ] **Veranstaltungen** → nächste Termine aus The Events Calendar. Der Hinweis „Der nächste Termin steht noch nicht
-      fest“ nur, wenn die Liste leer ist.
+- [ ] **Veranstaltungen** → The Events Calendar (live 6.18 mit Pro 7.7), Event Tickets 5.31 mit Tickets Commerce und
+      Event Tickets Plus 6.9. Vorbild sind `veranstaltungen.html`, die zwei Veranstaltungsseiten und die Anmeldung:
+  - **Aussehen:** Events > Einstellungen > Anzeige: „Skeleton Styles“ (nur Layout-CSS) und „Default Events Template“
+    (Kopf und Fuß von Flatsome). Farben und Schriften aus `styles.css` im Child-Theme setzen, auch über die
+    `--tec-*`-Variablen (z. B. `--tec-font-family-sans-serif`, `--tec-color-accent-primary`). Auf der Testkopie prüfen:
+    Ein Forum meldet einen JavaScript-Konflikt mit Flatsome.
+  - **Vorlagen im Child-Theme:** Liste unter `tribe/events/v2/…` (z. B. `list/event.php`), Aufbau wie
+    `veranstaltungen.html`: nächste Termine, letzte Konferenz, Rückblick. Keine Monats- und Tagesansicht, dafür gibt es
+    zu wenige Termine. Einzelne Veranstaltung: `tribe-events/single-event.php` (klassischer Editor) oder
+    `tribe/events/single-event-blocks.php` (Block-Editor). Wie im Entwurf: H1 = Name, darunter Datum · Ort, jede Angabe
+    nur einmal, am Handy Eckdaten und Tickets direkt unter der Überschrift, deutsche Formate („8.–11. Juli 2027“,
+    „45,00 €“).
+  - **Plugins ersetzen:** „Event Single Page Builder Pro“ (englische Beschriftungen, Bootstrap, viele Skripte) und
+    „Events Shortcodes & Templates“ (lädt Google Fonts) durch diese Vorlagen ersetzen, dann deaktivieren.
+  - **Startseite:** den nächsten Termin im Child-Theme mit `tribe_get_events()` holen (z. B. `'start_date' => 'now'`,
+    `'posts_per_page' => 1`). Ist die Liste leer, statt der Karte nur den Satz „Der nächste Termin steht noch nicht fest.“
+    zeigen, sonst nie; das Newsletter-Feld darunter bleibt. Den Kasten mit eigenem Newsletter-Formular gibt es nur auf
+    `veranstaltungen.html` (Kommentar dort).
+  - **Karte:** Google-Maps-Einbettung aus (Events > Einstellungen > Anzeige > Karten, oder Filter
+    `tribe_embed_google_map`), den Link „Google Karte anzeigen“ mit dem Filter `tribe_show_google_map_link` ausblenden.
+    Stattdessen die Adresse als Text und einen normalen Link „Route planen (Google Maps)“ in neuem Tab. Keine
+    Telefonnummer beim Veranstaltungsort.
+  - **Kalender:** nur den Export vom eigenen Server anbieten (`.ics`, `tribe_get_single_ical_link()`), die Google- und
+    Outlook-Links ausblenden (Filter `tec_views_v2_subscribe_links`). Das Modul „Virtual Events“ abschalten (lädt das
+    Facebook-SDK).
+  - **Tickets:** Ticketbox, Teilnehmerangaben und Kasse im Stil von `anmeldung-evangelisation-fulda-2027.html`
+    gestalten: Vorlagen unter `tribe/tickets/v2/…` und `tribe/tickets-plus/v2/…`, CSS in
+    `tribe-events/tickets/tickets.css` im Child-Theme. Beide Zahlungsarten sichtbar nebeneinander statt des roten
+    Hinweises zum Aufklappen. Die Skripte von Stripe und PayPal sollen erst in der Kasse laden, nicht schon auf der
+    Veranstaltungsseite. Die Sprachwahl und „Anzahl ändern“ behalten die gewählten Tickets (im Entwurf hängt
+    `script.js` die Anzahl an diese Links).
+  - **Nach der Veranstaltung:** Zustand wie `veranstaltung-erweckungskonferenz-gelsenkirchen-2026.html`: „Diese
+    Veranstaltung hat stattgefunden“ statt Ticketbox, Videos und Stimmen über den Video-Player mit Zustimmung, Link zur
+    nächsten Veranstaltung, Newsletter.
+  - **Strukturierte Daten (JSON-LD):** mit dem Filter `tribe_json_ld_event_object` korrigieren: Veranstalter als
+    Organisation „Wach Auf e.V.“, `addressCountry` „DE“, keine Telefonnummer, kein `performer` „Organization“, nach dem
+    Verkaufsende keine Angebote mit „InStock“.
+  - **Sprachen:** The Events Calendar unterstützt offiziell nur **WPML**. Polylang wird nicht offiziell unterstützt;
+    laut Support-Foren läuft es allenfalls mit Polylang Pro, und es gibt Berichte über 404-Fehler. Darum auf der
+    Testkopie prüfen, bevor das Sprach-Plugin feststeht.
 - [ ] **„Mit PayPal spenden“** → echten Spendenlink eintragen (zeigt im Entwurf noch auf /mitglied-werden/).
 - [ ] **Videos** laden erst nach Klick. Vorher steht ein Hinweis, dass Daten an YouTube bzw. Instagram gehen. YouTube
       läuft über `youtube-nocookie.com`. Wer „künftig direkt abspielen“ wählt, sieht den Hinweis nicht mehr (im Browser
@@ -184,7 +304,13 @@ Weicht dein Aufbau davon ab, muss die Datenschutzerklärung angepasst werden. Si
 - Kontaktformular mit Contact Form 7
 - Spenden über Freikirchen.Bank und PayPal
 - Newsletter per normaler E-Mail
-- Anmeldung zu Veranstaltungen über die Website und/oder Google Forms
+- Ticketbuchung für Veranstaltungen auf der Website (Event Tickets / Tickets Commerce; Name und E-Mail der
+  buchenden Person und je Ticket, Zahl der Kinder, Anreisetag, Zahlungsart), bezahlt mit Karte oder SEPA-Lastschrift
+  über **Stripe** oder mit **PayPal**. Der Abschnitt ist dafür neu geschrieben. Gelb markiert sind noch die
+  Speicherfrist, das Warenkorb-Cookie und was beim Einrichten zu prüfen ist: welche Daten Tickets Commerce an Stripe
+  und PayPal gibt und aus ihrer Antwort speichert und welche Cookies die beiden auf der Kassenseite setzen. Stripe muss genannt sein, sobald es
+  genutzt wird; fällt ein Anbieter weg, den Abschnitt anpassen.
+- Google Maps erst nach Klick auf „Route planen“, Kalenderdatei (`.ics`) vom eigenen Server
 
 ## 5. Vor dem Livegang prüfen
 
@@ -195,7 +321,10 @@ Weicht dein Aufbau davon ab, muss die Datenschutzerklärung angepasst werden. Si
 - [ ] czh.de ist wieder sauber – sonst die zwei Links weglassen.
 - [ ] Im Seitenquelltext stehen keine HTML-Kommentare aus dem Entwurf.
 - [ ] Kontaktformular, Mitgliedsantrag und Newsletter-Anmeldung kommen an.
-- [ ] Beim Laden der Seite geht nichts an Google oder Meta: keine Google Fonts, kein Tracking, Videos erst nach Klick.
+- [ ] Beim Laden der Seite geht nichts an Google oder Meta: keine Google Fonts, kein Tracking, keine Google-Maps-Karte,
+      kein Facebook-SDK, Videos erst nach Klick.
+- [ ] Das Beispiel Fulda 2027 und alle Etiketten „Beispiel“ sind nicht online. Eine Ticketbuchung im Testmodus von
+      Stripe und PayPal kommt an.
 - [ ] Auf Handy und Computer getestet, auch das Hintergrundvideo auf dem iPhone und die Links zu anderen Websites.
 - [ ] Die Übersetzungen sind gegengelesen.
 
@@ -206,7 +335,10 @@ Bilder in die Mediathek. Jede Änderung in allen drei Sprachen nachtragen.
 
 - **Neues Video oder Reel:** in `index.html` eine bestehende Karte kopieren, Video-ID und Titel ändern, Vorschaubild
   nach `media/` legen. YouTube-Vorschaubilder gibt es unter `https://i.ytimg.com/vi/VIDEO-ID/maxresdefault.jpg`.
-- **Nach jeder Konferenz:** einen Eintrag vorn in die Zeitleiste setzen und 1–3 Zeugnisse tauschen.
+- **Nach jeder Konferenz:** ihre Seite auf „hat stattgefunden“ umstellen (Hinweis statt Ticketbox, Aufnahmen oder
+  Stimmen, Link zur nächsten Veranstaltung; Vorbild `veranstaltung-erweckungskonferenz-gelsenkirchen-2026.html`). In
+  `veranstaltungen.html` einen Eintrag vorn in die Zeitleiste setzen – sie steht nicht mehr auf der Startseite – und den
+  Block „Zuletzt“ dort und auf der Startseite austauschen. 1–3 Zeugnisse tauschen.
 - **Instagram-Leiste:** alle paar Wochen die sechs Bilder durch die neuesten Beiträge ersetzen.
 - **Video für eine weitere Stadt:** am Stadt-Knopf `data-cell-video="youtube:VIDEO-ID"` und einen Titel in `data-title`
   eintragen.
@@ -232,14 +364,17 @@ Startseite, von oben nach unten:
 - **Gemeinsam mit Gemeinden vor Ort** (`#gemeinden`): fünf Karten mit belegten Beispielen, der Kasten „Gemeinden unserer
   Mitglieder“, der Aufruf „Lade uns in deine Gemeinde ein“ und NEW FIRE Essen 2024 mit zehn Fotos. Der Fotobetrachter
   lässt sich mit Pfeilen, Pfeiltasten und Wischen bedienen; ohne JavaScript öffnen die Vorschaubilder das große Foto.
-- **Veranstaltungen:** Newsletter-Hinweis, solange kein Termin feststeht, die letzte Gebetskonferenz (Oktober 2026) und
-  eine Zeitleiste der Konferenzen 2019–2026 mit Thema, Ort und Video.
+- **Veranstaltungen:** kürzer als bisher. Der nächste Termin als kompakte Karte (im Entwurf das Beispiel Fulda 2027),
+  die letzte Gebetskonferenz (Oktober 2026) mit Video, ein kleines Newsletter-Feld und der Knopf „Alle
+  Veranstaltungen“. Die Zeitleiste der Konferenzen ist nach `veranstaltungen.html` umgezogen. Steht kein Termin fest,
+  zeigt WordPress „Der nächste Termin steht noch nicht fest.“ (als Kommentar im Entwurf).
 - **Mediathek:** 20 YouTube-Videos in fünf Themen (Lobpreis, Tanz & Pantomime, Licht in der Stadt, Interviews, Lehre).
 - **Team:** neues Porträt von Stéphane Tchangang (`media/team-stephane.jpg`), aus einem kleinen Profilbild vergrößert
   und darum etwas weicher als die anderen.
 - **Mitglied werden und Spenden**, **Kontakt**, **Instagram-Leiste** mit den sechs neuesten Beiträgen. Instagram ist
   auch im Footer verlinkt.
 - **Menü:** sechs Punkte und die Sprachwahl DE | FR | EN (auch am Handy sichtbar). Unter 1240 px klappt das Menü ein.
+  „Veranstaltungen“ führt in Menü und Footer auf allen Seiten zu `veranstaltungen.html`.
 - **Gestaltung:** Nachtblau `#161A44`, Gold aus dem Logo `#F6A805`, Morgenlicht `#F2F4FA`, Text `#15183A`; Archivo
   (Überschriften) und Source Serif 4 (Fließtext). Anrede „du“, Französisch „vous“.
 
@@ -253,13 +388,28 @@ Neue Seiten:
   den Generator-Text von 2021 und behandelt auch die Mitgliedschaft mit besonders geschützten Daten (Religion, Art. 9
   Abs. 2 lit. d DSGVO), Fotos und Videos von Veranstaltungen und die Social-Media-Auftritte (gemeinsame Verantwortung
   mit Meta).
+- **`veranstaltungen.html`:** Übersicht mit den nächsten Terminen (je eine Karte), der letzten Konferenz mit Video und
+  dem Rückblick auf die Konferenzen 2019–2026 (von der Startseite hierher verschoben, Einträge unverändert; April 2026
+  führt jetzt zur eigenen Seite). Keine Monatsansicht, weil es nur wenige Termine im Jahr gibt.
+- **`veranstaltung-evangelisation-fulda-2027.html`** (Beispiel, erfunden): eine kommende Veranstaltung. Eckdaten
+  (am Handy direkt darunter der Knopf „Zu den Tickets“), „In den Kalender (.ics-Datei)“ vom eigenen Server, „Route planen“ als normaler Link zu Google Maps (lädt nichts beim
+  Aufruf), Tickets Normalpreis 45,00 € und ermäßigt 35,00 € mit Plus/Minus und laufender Summe, Thema, Programm nach
+  Tagen, „Mit dabei“ (das Leitungsteam mit den Fotos von der Startseite und das Lobpreisteam), „Gut zu wissen“. Ohne
+  Telefonnummer des Veranstaltungsorts.
+- **`anmeldung-evangelisation-fulda-2027.html`** (Beispiel): Anmeldeschritt mit Übersicht und Summe, je Ticket Vorname,
+  Nachname und E-Mail, Zahl der Kinder (8–14 Jahre), Anreisetag, Bezahlung über Stripe (Karte, SEPA-Lastschrift) oder
+  PayPal, Datenschutz-Häkchen. Schickt im Entwurf nichts ab; ohne JavaScript zeigt sie ein Ticket zum Normalpreis.
+- **`veranstaltung-erweckungskonferenz-gelsenkirchen-2026.html`:** die echte Erweckungskonferenz vom 16.–19. April 2026
+  in der Kirche 62, Gelsenkirchen, als vergangene Veranstaltung: nur belegte Angaben, Plakat, Gastgeberin, „Stimmen
+  danach“ (die Zeugnis-Videos von Joel und Vulon), Link zur nächsten Veranstaltung und Newsletter.
 
 In den französischen und englischen Fassungen steht bei gesprochenen Videos „en allemand“ / „in German“, bei Impressum
 und Datenschutzerklärung: Nur die deutsche Fassung ist rechtlich verbindlich.
 
 ## Belege
 
-Woher die Angaben im Abschnitt „Gemeinsam mit Gemeinden vor Ort“ und in der Mediathek stammen.
+Woher die Angaben im Abschnitt „Gemeinsam mit Gemeinden vor Ort“, in der Mediathek und auf der Seite der
+Erweckungskonferenz April 2026 stammen.
 
 ### Karten der Gemeinden
 
@@ -321,14 +471,27 @@ Fünf Videos der Mediathek stammen vom Kanal youtube.com/@nrwwach-auf3115 („Nr
 | „Pantomime (Warum vergiss man Jesus?)“ (ptIEeg23mjg, 5:41) | Tanz & Pantomime | „Evangelisation in der Stadt Essen 2017“ |
 | „Zelle Von Dortmund (Break every c)“ (bi5sXNT0S3o, 3:38, nur 360p) | Tanz & Pantomime | „Regionales Treffen 20.01.2018 Dortmund“ |
 
+### Erweckungskonferenz Gelsenkirchen, April 2026
+
+| Angabe auf der Seite | Beleg |
+|---|---|
+| Erweckungskonferenz, 16.–19. April 2026, Wanner Str. 153, 45888 Gelsenkirchen | Plakat im Instagram-Beitrag „Save the date“ von @wach_auf_e.v (instagram.com/p/DUBxO7BCCE8/), lokal `media/insta-termin-april-2026.jpg` |
+| Gastgeberin Kirche 62 | Instagram @wach_auf_e.v („Kirche 62 in Gelsenkirchen öffnet uns ihre Tür vom 16. bis zum 19. April 2026“); siehe Karten der Gemeinden |
+| Text unter „Worum es ging“ | Veranstaltungseintrag auf der Testkopie neu.wach-auf.com, vom Websiteverantwortlichen vorgegeben; Grammatik korrigiert, letzter Satz in der Vergangenheit. Bestätigung offen (Schritt 3) |
+| „Veranstalter: Wach Auf e.V.“ | aus den Instagram-Ankündigungen abgeleitet. Bestätigung offen |
+| „Stimmen danach“ | Zeugnis-Videos wie auf der Startseite: Vulon nennt die Erweckungskonferenz; Joels Video ist vom April 2026, die Zuordnung ist offen |
+
 ## Dateien
 
 | Datei | Inhalt |
 |---|---|
 | `index.html` | Aufbau und Texte der Startseite (Deutsch) |
 | `mitglied-werden.html`, `impressum.html`, `datenschutz.html` | Mitgliedsantrag, Impressum (Entwurf), Datenschutzerklärung |
-| `fr/`, `en/` | Französische und englische Fassung aller vier Seiten |
+| `veranstaltungen.html` | Übersicht der Veranstaltungen mit der Zeitleiste der Konferenzen |
+| `veranstaltung-evangelisation-fulda-2027.html`, `anmeldung-evangelisation-fulda-2027.html` | Beispiel (erfunden): kommende Veranstaltung mit Tickets und Anmeldeschritt |
+| `veranstaltung-erweckungskonferenz-gelsenkirchen-2026.html` | Erweckungskonferenz April 2026 als vergangene Veranstaltung |
+| `fr/`, `en/` | Französische und englische Fassung aller acht Seiten |
 | `styles.css` | Farben, Schriften, Layout (mit Kommentaren) |
-| `script.js` | Menü, Karte, Video-Player mit Zustimmung, Mediathek-Filter, Zeitleiste, IBAN kopieren, Betreff für die Gemeinde-Einladung |
-| `media/` | Hintergrundvideo (quer + hoch), Standbilder, Vorschaubilder von YouTube/Instagram/Facebook, Schriften mit Lizenztexten (`media/fonts/`) |
-| `vorschau/` | Bilder der ganzen Startseite (Deutsch am Computer und Handy, Französisch, Englisch), des Mitgliedsantrags und der Datenschutzerklärung |
+| `script.js` | Menü, Karte, Video-Player mit Zustimmung, Mediathek-Filter, Zeitleiste, IBAN kopieren, Betreff für die Gemeinde-Einladung, Ticketauswahl mit Summe, Anmeldeblöcke je Ticket |
+| `media/` | Hintergrundvideo (quer + hoch), Standbilder, Vorschaubilder von YouTube/Instagram/Facebook, Schriften mit Lizenztexten (`media/fonts/`), Kalenderdatei des Beispiels (`evangelisation-fulda-2027.ics`) |
+| `vorschau/` | Bilder der ganzen Startseite (Deutsch am Computer und Handy, Französisch, Englisch), der Veranstaltungsübersicht und der beiden Veranstaltungsseiten (je Computer und Handy), des Mitgliedsantrags und der Datenschutzerklärung |

@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Événements – Wach Auf e.V.</title>
+  <meta name="description" content="Conférences, retraites et soirées de prière de Wach Auf e.V. : les prochaines dates et un retour sur nos conférences.">
+  <link rel="icon" href="https://wach-auf.com/wp-content/uploads/2025/12/cropped-favicon-16x16-1-32x32.png">
+  <link rel="preload" href="../media/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../styles.css">
+  <!-- Sprachversionen (Adressen für die spätere WordPress-Seite) -->
+  <link rel="alternate" hreflang="de" href="https://wach-auf.com/events/">
+  <link rel="alternate" hreflang="fr" href="https://wach-auf.com/fr/events/">
+  <link rel="alternate" hreflang="en" href="https://wach-auf.com/en/events/">
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <header class="site-header" data-header>
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="Wach Auf e.V. – Accueil">
+        <img src="https://wach-auf.com/wp-content/uploads/2025/12/cropped-cropped-Logo_beschnitten-1.png" alt="" width="44" height="44">
+        <span>Wach Auf</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Navigation principale" data-nav>
+        <ul>
+          <li><a href="index.html#ueber-uns">Qui sommes-nous</a></li>
+          <li><a href="index.html#geschichte">Notre histoire</a></li>
+          <li><a href="index.html#zellen">Cellules de réveil</a></li>
+          <li><a href="veranstaltungen.html">Événements</a></li>
+          <li><a href="index.html#videos">Vidéos</a></li>
+          <li><a href="index.html#kontakt">Contact</a></li>
+        </ul>
+        <a class="btn btn--dawn btn--small" href="mitglied-werden.html">Devenir membre</a>
+      </nav>
+      <nav class="lang-switch" aria-label="Langue">
+        <a href="../veranstaltungen.html" hreflang="de" lang="de" title="Deutsch" data-lang="de">DE</a>
+        <a href="../fr/veranstaltungen.html" hreflang="fr" lang="fr" aria-current="page" title="Français" data-lang="fr">FR</a>
+        <a href="../en/veranstaltungen.html" hreflang="en" lang="en" title="English" data-lang="en">EN</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <h1>Événements</h1>
+        <p class="page-head__lead">Conférences, retraites et soirées de prière – retrouvez ici ce qui est prévu et ce qui a eu lieu récemment.</p>
+      </div>
+    </section>
+
+    <!-- NÄCHSTE TERMINE: in WordPress die kommenden Veranstaltungen aus The Events Calendar, je eine Karte.
+         Keine Monatsansicht: Wach Auf hat nur wenige Termine im Jahr. -->
+    <section class="section section--paper" aria-labelledby="next-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="next-title">Prochaines dates</h2>
+        </div>
+        <!-- BEISPIEL (erfunden), siehe veranstaltung-evangelisation-fulda-2027.html -->
+        <article class="event-card event-card--media">
+          <div class="event-card__media">
+            <img src="../media/lobpreis-gemeinsam.jpg" alt="" loading="lazy" width="1600" height="1066">
+          </div>
+          <div>
+            <p class="event-card__when"><span>8–11 juillet 2027</span><span class="sample-tag">Exemple</span></p>
+            <h3>Évangélisation, Fulda</h3>
+            <p class="event-card__theme">« Me voici, envoie-moi ! »</p>
+            <p class="event-card__place">Gloria International Ministries, Fulda</p>
+            <div class="event-card__actions">
+              <a class="btn btn--dawn btn--small" href="veranstaltung-evangelisation-fulda-2027.html#tickets">Voir les billets</a>
+              <a href="veranstaltung-evangelisation-fulda-2027.html">Programme et infos</a>
+            </div>
+          </div>
+        </article>
+        <!-- LEERE LISTE: Nur wenn The Events Calendar keine kommende Veranstaltung liefert, statt der Karten diesen
+             Hinweis zeigen – sonst nie. Aussehen auf hellem Grund ist in styles.css vorbereitet.
+        <div class="empty">
+          <p class="empty__title">La prochaine date n’est pas encore fixée.</p>
+          <p>Inscrivez-vous à la newsletter pour l’apprendre en premier.</p>
+          <form class="inline-form" data-preview-form>
+            <label class="sr-only" for="nl-email">Adresse e-mail</label>
+            <input id="nl-email" type="email" name="email" placeholder="vous@exemple.fr" autocomplete="email" required>
+            <button class="btn btn--dawn" type="submit">S’abonner à la newsletter</button>
+            <p class="form-note" role="status" data-form-status></p>
+          </form>
+        </div>
+        -->
+      </div>
+    </section>
+
+    <!-- VERGANGENE VERANSTALTUNGEN: die letzte Konferenz mit Aufnahme und die Zeitleiste (von der Startseite hierher
+         verschoben, Einträge unverändert; April 2026 verlinkt jetzt seine eigene Seite). -->
+    <section class="section section--night" aria-labelledby="past-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="past-title">Événements passés</h2>
+          <p>La dernière conférence à revoir et une rétrospective jusqu’en 2019.</p>
+        </div>
+
+        <article class="latest">
+          <button class="video-card video-card--dark" type="button" data-video="youtube:-Od40RTJHvI" data-title="Plénière 1 avec Marco – conférence de prière 2026 (en allemand)">
+            <span class="video-card__thumb">
+              <img src="../media/yt--Od40RTJHvI.jpg" alt="" loading="lazy" width="1280" height="720">
+              <span class="video-card__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+              <span class="video-card__time">1:02:35</span>
+            </span>
+            <span class="sr-only">Voir la plénière 1</span>
+          </button>
+          <div class="latest__text">
+            <p class="latest__when">Dernièrement : du 1er au 4 octobre 2026, Gelsenkirchen</p>
+            <h3>Conférence de prière « La prière comme préparation à la mission »</h3>
+            <p>Vous l’avez manquée ? Regardez ici la première plénière avec Marco en entier (en allemand).</p>
+          </div>
+        </article>
+
+        <div class="timeline">
+          <div class="timeline__head">
+            <h3>Retour sur nos conférences</h3>
+            <div class="timeline__nav">
+              <button class="round-btn" type="button" aria-label="Précédent" data-tl-prev hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+              <button class="round-btn" type="button" aria-label="Suivant" data-tl-next hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+            </div>
+          </div>
+          <ol class="timeline__list" data-tl-list>
+            <li class="tl">
+              <p class="tl__date">Octobre 2026</p>
+              <div class="tl__card">
+                <img src="../media/insta-gelsenkirchen-herbst-2026.jpg" alt="" loading="lazy" width="1080" height="1080">
+                <h4>Conférence de prière, Gelsenkirchen</h4>
+                <p>« La prière comme préparation à la mission »</p>
+                <button class="tl__link" type="button" data-video="youtube:-Od40RTJHvI" data-title="Plénière 1 avec Marco – conférence de prière 2026 (en allemand)">Voir la plénière 1</button>
+              </div>
+            </li>
+            <li class="tl">
+              <p class="tl__date">2026</p>
+              <div class="tl__card">
+                <img src="../media/insta-bonn-2026.jpg" alt="" loading="lazy" width="848" height="1131">
+                <h4>Retraite régionale NRW, Bonn</h4>
+                <p>« Que ta lumière brille et soit vue de tous »</p>
+                <a class="tl__link" href="https://www.instagram.com/p/DYe3MOJIyAN/" target="_blank" rel="noopener">Publication sur Instagram</a>
+              </div>
+            </li>
+            <li class="tl">
+              <p class="tl__date">Avril 2026</p>
+              <div class="tl__card">
+                <img src="../media/insta-termin-april-2026.jpg" alt="" loading="lazy" width="933" height="1161">
+                <h4>Conférence de réveil, Gelsenkirchen</h4>
+                <p>Du 16 au 19 avril à la Kirche 62</p>
+                <a class="tl__link" href="veranstaltung-erweckungskonferenz-gelsenkirchen-2026.html">En savoir plus sur la conférence</a>
+              </div>
+            </li>
+            <li class="tl">
+              <p class="tl__date">Juin 2025</p>
+              <div class="tl__card">
+                <img src="../media/konferenz-2025-nrw.jpg" alt="" loading="lazy" width="640" height="636">
+                <h4>Retraite régionale NRW, Gelsenkirchen</h4>
+                <p>« L’équilibre dans le service »</p>
+                <button class="tl__link" type="button" data-video="instagram:DK_fSJsIZjz" data-title="Conférence régionale NRW 2025 – temps forts">Voir les temps forts</button>
+              </div>
+            </li>
+            <li class="tl">
+              <p class="tl__date">2025</p>
+              <div class="tl__card">
+                <img src="../media/yt-ErOewM3Jh-0.jpg" alt="" loading="lazy" width="1280" height="720">
+                <h4>Conférence de réveil, Fulda</h4>
+                <p>« Brûlants pour son œuvre »</p>
+                <button class="tl__link" type="button" data-video="youtube:ErOewM3Jh-0" data-title="Invitation : Brûlants pour son œuvre – Fulda 2025 (en allemand)">Voir la vidéo d’invitation</button>
+              </div>
+            </li>
+            <li class="tl">
+              <p class="tl__date">Octobre 2024</p>
+              <div class="tl__card">
+                <img src="../media/konferenz-2024-fulda.jpg" alt="" loading="lazy" width="960" height="542">
+                <h4>Conférence de réveil, Fulda</h4>
+                <p>« Son peuple est rassemblé »</p>
+                <button class="tl__link" type="button" data-video="instagram:DBHhS9Tul10" data-title="Conférence de réveil Fulda 2024 – jour 3">Voir le jour 3</button>
+              </div>
+            </li>
+            <li class="tl">
+              <p class="tl__date">Novembre 2023</p>
+              <div class="tl__card">
+                <img src="../media/yt-faMLyx-jafA.jpg" alt="" loading="lazy" width="1280" height="720">
+                <h4>Conférence de réveil, Gelsenkirchen</h4>
+                <p>« On Fire »</p>
+                <button class="tl__link" type="button" data-video="youtube:faMLyx-jafA" data-title="On Fire – Gelsenkirchen 2023">Voir la bande-annonce</button>
+              </div>
+            </li>
+            <li class="tl">
+              <p class="tl__date">2023</p>
+              <div class="tl__card">
+                <img src="../media/yt-tZNzoA2GzwQ.jpg" alt="" loading="lazy" width="1280" height="720">
+                <h4>Conférence de réveil, Fulda</h4>
+                <p>« Ce que Dieu recherche », 2e partie</p>
+                <button class="tl__link" type="button" data-video="youtube:tZNzoA2GzwQ" data-title="Ce que Dieu recherche, 2e partie – rétrospective (en allemand)">Voir la rétrospective</button>
+              </div>
+            </li>
+            <li class="tl">
+              <p class="tl__date">2019</p>
+              <div class="tl__card">
+                <img src="../media/yt-RTTmNHuP-LI.jpg" alt="" loading="lazy" width="1280" height="720">
+                <h4>Conférence de réveil, Fulda</h4>
+                <p>« Qu’as-tu dans ta main ? »</p>
+                <button class="tl__link" type="button" data-video="youtube:RTTmNHuP-LI" data-title="Conférence de réveil Fulda 2019 – rétrospective (en allemand)">Voir la rétrospective</button>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <img src="https://wach-auf.com/wp-content/uploads/2025/12/cropped-cropped-Logo_beschnitten-1.png" alt="" width="64" height="64" loading="lazy">
+        <p><strong>Wach Auf e.V.</strong><br>Fortifier l’Église, transformer le pays.</p>
+      </div>
+      <nav aria-label="Pages">
+        <h2>Pages</h2>
+        <ul>
+          <li><a href="index.html#ueber-uns">Qui sommes-nous</a></li>
+          <li><a href="index.html#geschichte">Notre histoire</a></li>
+          <li><a href="index.html#zellen">Cellules de réveil</a></li>
+          <li><a href="index.html#gemeinden">Avec les Églises</a></li>
+          <li><a href="veranstaltungen.html">Événements</a></li>
+          <li><a href="index.html#videos">Vidéos</a></li>
+          <li><a href="index.html#mitmachen">Devenir membre</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Informations légales">
+        <h2>Informations légales</h2>
+        <ul>
+          <li><a href="impressum.html">Mentions légales</a></li>
+          <li><a href="datenschutz.html">Protection des données</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Réseaux sociaux">
+        <h2>Suivez-nous</h2>
+        <ul>
+          <li><a href="https://www.instagram.com/wach_auf_e.v/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.youtube.com/@lichtinderstadt4797" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.facebook.com/Wachaufev" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container site-footer__bottom">
+      <p>© <span data-year>2026</span> Wach Auf e.V.</p>
+    </div>
+  </footer>
+
+  <!-- Video-Player: lädt YouTube / Instagram erst nach Zustimmung -->
+  <dialog class="player" data-player aria-labelledby="player-title">
+    <div class="player__box" data-player-box>
+      <div class="player__head">
+        <h2 id="player-title" data-player-title></h2>
+        <button class="player__close" type="button" aria-label="Fermer la vidéo" data-player-close>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <div class="player__stage" data-player-stage>
+        <div class="player__consent" data-player-consent>
+          <p>Cette vidéo est hébergée par <strong data-player-host>YouTube</strong>. Si vous la lancez, des données comme votre adresse IP sont transmises à ce service. Plus d’informations dans la <a href="datenschutz.html">politique de confidentialité</a>.</p>
+          <label class="check check--light">
+            <input type="checkbox" data-player-remember>
+            <span>Lire directement les vidéos <span data-player-host>YouTube</span> à l’avenir</span>
+          </label>
+          <div class="player__actions">
+            <button class="btn btn--dawn" type="button" data-player-load>Lire la vidéo</button>
+            <a class="btn btn--ghost" href="#" target="_blank" rel="noopener" data-player-external><span>Ouvrir sur <span data-player-host>YouTube</span></span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="../script.js"></script>
+</body>
+</html>

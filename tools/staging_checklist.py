@@ -55,6 +55,24 @@ ROLES = [
         ],
     },
     {
+        "id": "veranstaltungen",
+        "title": "Veranstaltungen und Anmeldung",
+        "intro": "Neu sind die Übersicht „Veranstaltungen“, je eine Seite pro Veranstaltung und der Anmeldeschritt. Fulda 2027 ist ein erfundenes Beispiel (markiert mit „Beispiel“).",
+        "items": [
+            ("veranstaltungen.html", "#main", "Gefällt euch der neue Aufbau? Die Übersicht zeigt die nächsten Termine, die letzte Konferenz und den Rückblick (die Zeitleiste ist von der Startseite hierher umgezogen; die Startseite zeigt nur noch den nächsten Termin, die letzte Konferenz und den Newsletter). Über „Programm und Infos“ geht es zur Seite einer Veranstaltung, dort über „Weiter zur Anmeldung“ zum Anmeldeschritt. Bitte auch am Handy ansehen.", True),
+            ("veranstaltung-evangelisation-fulda-2027.html", "#people-title", "Beispiel Fulda 2027: Unter „Mit dabei“ stehen die fünf Mitglieder des Leitungsteams mit ihren Fotos, und im Programm übernehmen sie erfundene Programmpunkte. Sind alle fünf einverstanden, so in einem Beispiel zu erscheinen?", True),
+            ("veranstaltung-evangelisation-fulda-2027.html", "#main", "Beispiel Fulda 2027: Als Ort steht Gloria International Ministries, Dieselstraße 12 A, Fulda. Ist es in Ordnung, die Gemeinde als Ort einer erfundenen Veranstaltung zu nennen? Sonst die Gemeinde fragen oder das Beispiel nur intern zeigen.", True),
+            ("anmeldung-evangelisation-fulda-2027.html", "#main", "Bezahlung: Die Anmeldung bietet „Karte oder SEPA-Lastschrift (über Stripe)“ und „PayPal“ an. Sind das die Zahlungsarten, die in WordPress (Tickets Commerce) eingerichtet sind oder eingerichtet werden sollen?", True),
+            ("veranstaltung-evangelisation-fulda-2027.html", "#tickets", "Vor dem ersten echten Ticketverkauf: Wie lange werden die Buchungsdaten (Name und E-Mail je Ticket, Zahl der Kinder, Anreisetag) aufbewahrt? Die Frist fehlt noch in der Datenschutzerklärung. Welche Regeln gelten für Stornierung und Erstattung? Und sind Kinder von 8 bis 14 Jahren wirklich kostenlos (wie im Beispiel), oder gibt es einen Kinderpreis?", True),
+            ("veranstaltung-erweckungskonferenz-gelsenkirchen-2026.html", "#main", "Erweckungskonferenz Gelsenkirchen, April 2026: Stimmen die Angaben (16.–19. April 2026, Kirche 62, Wanner Str. 153, Veranstalter Wach Auf e.V.) und der Text unter „Worum es ging“? Gehört Joels Zeugnis-Video unter „Stimmen danach“ zu dieser Konferenz?", True,
+             {"links": [("Instagram-Beitrag mit dem Plakat", "https://www.instagram.com/p/DUBxO7BCCE8/")],
+              "source": "Datum und Ort stehen auf dem Plakat und in der Ankündigung „Kirche 62 in Gelsenkirchen öffnet uns ihre Tür vom 16. bis zum 19. April 2026“. "
+                        "Der Text stammt aus dem Veranstaltungseintrag auf der Testkopie neu.wach-auf.com (Grammatik korrigiert, der letzte Satz "
+                        "jetzt in der Vergangenheit). „Veranstalter: Wach Auf e.V.“ ist aus den Instagram-Ankündigungen abgeleitet. Vulons Video "
+                        "nennt die Erweckungskonferenz, Joels Video (April 2026) nicht ausdrücklich."}),
+        ],
+    },
+    {
         "id": "einwilligungen",
         "title": "Fotos",
         "items": [
@@ -77,7 +95,6 @@ ROLES = [
             ("datenschutz.html", "#ds-24", "Ist der Vertrag zur Auftragsverarbeitung mit All-Inkl abgeschlossen? Das geht im Kundenmenü KAS.", True),
             ("datenschutz.html", "#ds-41", "Wo und womit speichert der Verein die Mitgliederdaten? In der Datenschutzerklärung steht dafür noch ein Platzhalter.", True),
             ("datenschutz.html", "#ds-49", "Newsletter: Bitte so einrichten, dass neue Abonnenten eine Bestätigungs-E-Mail bekommen und der Newsletter immer in Bcc verschickt wird. Ist das so? (Gibt es keine Bestätigungs-E-Mail, muss nur dieser Satz geändert werden – Bcc ist Pflicht.)", False),
-            ("datenschutz.html", "#ds-52", "Anmeldung zu Veranstaltungen: über die Website, über Google Forms oder beides? Nach welcher Frist werden die Anmeldedaten gelöscht?", False),
             ("datenschutz.html", "#ds-33", "Sind Google und Meta weiterhin unter dem EU-US Data Privacy Framework zertifiziert?", False),
             ("mitglied-werden.html", "#main", "Einwilligungstext des Mitgliedsantrags lesen: Er nennt jetzt „Wach Auf e.V.“ (auf der heutigen Seite steht dort noch „GK“).", False),
             ("datenschutz.html", "#ds-inhalt", "Nach dem Ergänzen die Datenschutzerklärung und das Impressum rechtlich prüfen lassen. Beide sind sorgfältige Entwürfe, aber keine Rechtsberatung. Auf FR/EN ist nur die deutsche Fassung verbindlich.", False),
@@ -86,10 +103,10 @@ ROLES = [
     {
         "id": "uebersetzung",
         "title": "Übersetzung (Französisch und Englisch)",
-        "intro": "Am besten von Muttersprachlern gegenlesen lassen – alle vier Seiten je Sprache.",
+        "intro": "Am besten von Muttersprachlern gegenlesen lassen – alle acht Seiten je Sprache.",
         "items": [
-            ("fr/index.html", "#vision", "Alle vier französischen Seiten gegenlesen. Besonders wichtig: das Motto „Fortifier l’Église. Transformer le pays.“ und Begriffe wie „cellule de réveil“. Französisch nutzt „vous“, Bibelverse nach Louis Segond.", False),
-            ("en/index.html", "#vision", "Alle vier englischen Seiten gegenlesen. Besonders wichtig: das Motto „Strengthen the church. Change the nation.“ und Begriffe wie „revival cell“. Bibelverse nach der King James Version.", False),
+            ("fr/index.html", "#vision", "Alle acht französischen Seiten gegenlesen. Besonders wichtig: das Motto „Fortifier l’Église. Transformer le pays.“ und Begriffe wie „cellule de réveil“. Französisch nutzt „vous“, Bibelverse nach Louis Segond.", False),
+            ("en/index.html", "#vision", "Alle acht englischen Seiten gegenlesen. Besonders wichtig: das Motto „Strengthen the church. Change the nation.“ und Begriffe wie „revival cell“. Bibelverse nach der King James Version.", False),
         ],
     },
     {
@@ -107,12 +124,13 @@ ROLES = [
             ("index.html", "#kontakt", "Kontaktformular, Newsletter-Feld und Mitgliedsantrag nur mit Testangaben absenden: Es erscheint die Vorschau-Meldung, verschickt wird nichts. „Einladung schicken“ bei den Gemeinden füllt den Betreff „Einladung in unsere Gemeinde“ aus.", False, PAUL_PASST),
             ("index.html", "#gemeinden", "Links zu anderen Websites anklicken (Gemeinden, Lighthouse Essen, Instagram, YouTube, Facebook, Fußzeile): Jeder öffnet die richtige Seite. Die zwei Links auf czh.de sind in der Vorschau abgeschaltet (siehe Vorstand).", False),
             ("index.html", "", "Nur mit der Tastatur (Tab, Enter, Esc): „Zum Inhalt springen“ erscheint als Erstes, man sieht immer, wo man ist, und Menü, Video-Fenster und Knöpfe funktionieren ohne Maus.", False, PAUL_PASST),
+            ("veranstaltung-evangelisation-fulda-2027.html", "#tickets", "Tickets und Anmeldung (Beispiel Fulda 2027): Mit − und + die Anzahl ändern, die Summe passt sich an. „Weiter zur Anmeldung“ zeigt je Ticket Felder für Name und E-Mail; Absenden schickt nichts. „In den Kalender (.ics-Datei)“ übernimmt den Termin in den eigenen Kalender, „Route planen“ öffnet Google Maps erst nach dem Klick in einem neuen Tab.", False),
         ],
     },
 ]
 
 # Kurzfassung für Prüfer, die kein Deutsch lesen (Übersetzung)
 TRANSLATOR_NOTE = {
-    "fr": ("Pour les relecteurs", "Merci de relire les quatre pages en français (accueil, devenir membre, mentions légales, protection des données), surtout la devise « Fortifier l’Église. Transformer le pays. » et les termes comme « cellule de réveil ». Notez la page et la phrase, puis envoyez vos remarques à la personne qui vous a transmis le lien.", "fr/index.html", "Version française"),
-    "en": ("For proofreaders", "Please proofread the four English pages (home, become a member, legal notice, privacy policy), especially the motto “Strengthen the church. Change the nation.” and terms such as “revival cell”. Note the page and sentence, then send your comments to the person who gave you the link.", "en/index.html", "English version"),
+    "fr": ("Pour les relecteurs", "Merci de relire les huit pages en français (accueil, devenir membre, mentions légales, protection des données, événements, deux pages d’événement et inscription), surtout la devise « Fortifier l’Église. Transformer le pays. » et les termes comme « cellule de réveil ». L’événement « Fulda 2027 » est un exemple inventé. Notez la page et la phrase, puis envoyez vos remarques à la personne qui vous a transmis le lien.", "fr/index.html", "Version française"),
+    "en": ("For proofreaders", "Please proofread the eight English pages (home, become a member, legal notice, privacy policy, events, two event pages and registration), especially the motto “Strengthen the church. Change the nation.” and terms such as “revival cell”. The Fulda 2027 event is an invented example. Note the page and sentence, then send your comments to the person who gave you the link.", "en/index.html", "English version"),
 }

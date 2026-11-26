@@ -5,7 +5,7 @@ Run them from this folder with Python 3 (and Node for screenshots).
 
 | Script | What it does |
 |---|---|
-| `make_subpages.py` | Builds the German membership, legal-notice and privacy pages using the homepage's header and footer. |
+| `make_subpages.py` | Builds the German membership, legal-notice and privacy pages, the events overview `veranstaltungen.html`, the two event pages and the booking step, using the homepage's header and footer (plus the video consent dialog on pages with videos). |
 | `policy2.py` | The privacy policy text in German, French and English, side by side. Edit it here. |
 | `translations.py` | French and English text for everything else on the pages. |
 | `build_languages.py` | Writes the `fr/` and `en/` pages and reports any German text left untranslated. |
@@ -35,4 +35,10 @@ FULL=startseite-fr.jpg node shoot.mjs http://127.0.0.1:8080/fr/index.html <out-d
 FULL=startseite-en.jpg node shoot.mjs http://127.0.0.1:8080/en/index.html <out-dir> 1280 800
 FULL=mitgliedsantrag.jpg node shoot.mjs http://127.0.0.1:8080/mitglied-werden.html <out-dir> 1280 800
 FULL=datenschutz.jpg node shoot.mjs http://127.0.0.1:8080/datenschutz.html <out-dir> 1280 800
+FULL=veranstaltungen-computer.jpg node shoot.mjs http://127.0.0.1:8080/veranstaltungen.html <out-dir> 1280 800
+FULL=veranstaltungen-handy.jpg node shoot.mjs http://127.0.0.1:8080/veranstaltungen.html <out-dir> 390 844 mobile
+FULL=veranstaltung-fulda-2027-computer.jpg node shoot.mjs http://127.0.0.1:8080/veranstaltung-evangelisation-fulda-2027.html <out-dir> 1280 800
+FULL=veranstaltung-fulda-2027-handy.jpg node shoot.mjs http://127.0.0.1:8080/veranstaltung-evangelisation-fulda-2027.html <out-dir> 390 844 mobile
+FULL=veranstaltung-gelsenkirchen-2026-computer.jpg node shoot.mjs http://127.0.0.1:8080/veranstaltung-erweckungskonferenz-gelsenkirchen-2026.html <out-dir> 1280 800
+FULL=veranstaltung-gelsenkirchen-2026-handy.jpg node shoot.mjs http://127.0.0.1:8080/veranstaltung-erweckungskonferenz-gelsenkirchen-2026.html <out-dir> 390 844 mobile
 ```

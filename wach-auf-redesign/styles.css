@@ -265,6 +265,7 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
   background: none; border: 0; color: #fff; cursor: pointer;
   font-family: var(--font-display); font-weight: 700; font-size: 1rem;
   padding: 10px 4px;
+  min-width: 44px; min-height: 44px; justify-content: center;
 }
 .nav-toggle__bars,
 .nav-toggle__bars::before,
@@ -571,7 +572,7 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
   background: var(--sky);
 }
 .partner .partner__links { margin-top: auto; padding-top: 4px; }
-.partner .partner__kind, .home-churches .partner__kind, .newfire .partner__kind {
+.partner .partner__kind, .home-churches .partner__kind, .newfire .partner__kind, .event-about .partner__kind {
   font-family: var(--font-display);
   font-size: 0.82rem;
   font-weight: 700;
@@ -582,9 +583,11 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
 .partner h3 { margin: 6px 0 10px; font-size: clamp(1.2rem, 1.8vw, 1.4rem); }
 .partner p { font-size: 1.02rem; line-height: 1.6; }
 .partner__links { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+/* 44 px hohe Klickfläche: Text unten, die Fläche wächst nach oben; der kleinere Abstand gleicht das aus */
 .partner__links a {
-  display: inline-block;
-  margin-top: 10px;
+  display: inline-flex; align-items: flex-end;
+  min-height: 44px;
+  margin-top: -5px;
   padding-bottom: 2px;
   border-bottom: 2px solid var(--dawn);
   font-family: var(--font-display);
@@ -784,7 +787,8 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
   align-items: stretch;
 }
 
-.empty {
+/* .signup: derselbe Kasten für die Newsletter-Anmeldung auf den Veranstaltungsseiten */
+.empty, .signup {
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -793,13 +797,21 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
   background: rgba(255, 255, 255, 0.05);
   border: 1px dashed rgba(246, 168, 5, 0.55);
 }
-.empty__title {
+.empty__title, .signup__title {
   font-family: var(--font-display);
   font-size: 1.3rem; font-weight: 700; font-stretch: 108%;
+  line-height: 1.25;
   color: #fff;
   margin-bottom: 6px;
 }
-.empty p:not(.empty__title):not(.form-note) { color: var(--on-night-muted); }
+.empty p:not(.empty__title):not(.form-note),
+.signup p:not(.signup__title):not(.form-note) { color: var(--on-night-muted); }
+/* Hinweis „Der nächste Termin steht noch nicht fest“ auf hellem Grund (Übersichtsseite, nur bei leerer Liste) */
+.section--paper .empty, .section--sky .empty { background: var(--sky); border-color: var(--dawn); }
+.section--sky .empty { background: var(--paper); }
+.section--paper .empty__title, .section--sky .empty__title { color: var(--ink); }
+.section--paper .empty p:not(.empty__title):not(.form-note),
+.section--sky .empty p:not(.empty__title):not(.form-note) { color: var(--mist); }
 
 .latest {
   display: grid;
@@ -840,6 +852,7 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
 }
 .round-btn:hover { border-color: #fff; background: rgba(255, 255, 255, 0.08); }
 .round-btn:disabled { opacity: 0.3; cursor: default; }
+.timeline__nav .round-btn[hidden] { display: none; }
 .round-btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
 
 .timeline__list {
@@ -916,7 +929,7 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
 .inline-form .form-note { flex-basis: 100%; }
 
 /* ---------- Formfelder ---------- */
-input, textarea {
+input, textarea, select {
   width: 100%;
   min-height: 52px;
   padding: 12px 16px;
@@ -929,7 +942,7 @@ input, textarea {
   transition: border-color .2s, box-shadow .2s;
 }
 textarea { resize: vertical; min-height: 140px; }
-input:focus, textarea:focus { outline: none; border-color: var(--ink); box-shadow: 0 0 0 4px rgba(246, 168, 5, 0.45); }
+input:focus, textarea:focus, select:focus { outline: none; border-color: var(--ink); box-shadow: 0 0 0 4px rgba(246, 168, 5, 0.45); }
 .section--night input { border-color: transparent; }
 
 .form-note { font-family: var(--font-display); font-size: 0.95rem; margin-top: 12px; min-height: 1.4em; }
@@ -1211,9 +1224,11 @@ input:focus, textarea:focus { outline: none; border-color: var(--ink); box-shado
 .stories__text h2 { max-width: 14ch; margin-bottom: 20px; }
 .stories__text p { max-width: 40ch; color: var(--mist); font-size: 1.2rem; }
 
+/* 44 px hohe Klickfläche wie bei .partner__links a */
 .text-link {
-  display: inline-block;
-  margin-top: 24px;
+  display: inline-flex; align-items: flex-end;
+  min-height: 44px;
+  margin-top: 14px;
   padding-bottom: 2px;
   border-bottom: 2px solid var(--dawn);
   font-family: var(--font-display);
@@ -1583,7 +1598,307 @@ mark.todo {
 .member-form .form-actions { margin-top: 28px; }
 .required-hint { margin-top: 12px; font-size: 0.92rem; color: var(--mist); }
 
+/* ---------- Veranstaltungen: Übersicht, Veranstaltungsseiten, Anmeldung ---------- */
+.back-link {
+  display: inline-flex; align-items: center; gap: 6px;
+  min-height: 44px;
+  margin-bottom: 8px;
+  font-family: var(--font-display);
+  font-size: 0.95rem; font-weight: 700;
+  color: var(--on-night-muted);
+  text-decoration: none;
+}
+.back-link:hover { color: #fff; }
+.back-link svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.page-head__title { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+.page-head h1 { overflow-wrap: break-word; }
+/* Erstes Band direkt unter dem Kopf (Tickets, Anmeldung): weniger Abstand, damit die Aktion am Handy früh kommt */
+.section--snug { padding-top: clamp(28px, 5vw, 72px); }
+
+/* Kennzeichnung der erfundenen Beispiel-Veranstaltung – gehört nur in den Entwurf */
+.sample-tag {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #ffe58a;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 0.78rem; font-weight: 700;
+  font-style: normal;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.event-status {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 6px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+  font-family: var(--font-display);
+  font-size: 0.95rem; font-weight: 600;
+  color: #fff;
+}
+
+/* Eckdaten im Kopfband: direkt unter dem Titel, auch am Handy */
+.page-head .facts { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 32px; }
+.page-head .facts div { border-top-color: rgba(255, 255, 255, 0.16); }
+.page-head .facts dt { color: var(--on-night-muted); }
+.page-head .facts dd { color: #fff; font-size: 1.1rem; line-height: 1.35; }
+/* „Zu den Tickets“ im Kopfband nur am Handy und Tablet (siehe Responsive) */
+.event-tickets-link { display: none; }
+.event-actions { display: flex; flex-wrap: wrap; gap: 0 28px; margin-top: 8px; }
+.event-actions a {
+  display: inline-flex; align-items: center;
+  min-height: 44px;
+  font-family: var(--font-display);
+  font-size: 0.98rem; font-weight: 700;
+  color: #fff;
+  text-decoration: underline;
+  text-decoration-color: var(--dawn);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+
+/* Karte einer kommenden Veranstaltung (Startseite, Übersicht, Veranstaltungsseite) */
+.event-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(20px, 2.6vw, 28px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  background: var(--sky);
+}
+.event-card--media {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 20px clamp(24px, 3vw, 40px);
+  align-items: center;
+}
+.event-card__media img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius); }
+.event-card__when {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px;
+  font-family: var(--font-display);
+  font-size: 0.92rem; font-weight: 600;
+  color: var(--mist);
+}
+.event-card h3 { margin: 8px 0 6px; font-size: clamp(1.3rem, 2.2vw, 1.7rem); }
+.event-card--media h3 { font-size: clamp(1.4rem, 2.8vw, 2.1rem); }
+.event-card p + p { margin-top: 4px; }
+.event-card__theme { font-size: 1.1rem; }
+.event-card__place { color: var(--mist); font-size: 1rem; }
+.event-card__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; margin-top: 20px; }
+.event-card__actions .btn--small { min-height: 44px; }
+.event-card__actions a:not(.btn) {
+  display: inline-flex; align-items: center; min-height: 44px;
+  font-family: var(--font-display);
+  font-size: 0.95rem; font-weight: 700;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--dawn);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+.section--night .event-card { background: rgba(255, 255, 255, 0.06); border-color: transparent; }
+.section--night .event-card__when { color: var(--dawn); }
+.section--night .event-card__place { color: var(--on-night-muted); }
+.section--night .event-card__actions a:not(.btn) { color: #fff; }
+
+/* Startseite: „Alle Veranstaltungen“ neben der Überschrift, Newsletter unter dem nächsten und dem letzten Termin */
+.events__head {
+  display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: clamp(32px, 4vw, 48px);
+}
+.events__head .section-head { margin-bottom: 0; }
+.events__more { margin-top: clamp(32px, 4vw, 48px); }
+.events__more .inline-form { max-width: 640px; margin-top: 0; }
+.events__more .inline-form label {
+  flex-basis: 100%;
+  font-family: var(--font-display);
+  font-size: 1rem; font-weight: 600;
+  color: var(--on-night);
+}
+
+/* Veranstaltungsseite: Tickets (rechts) und Beschreibung (links); am Handy die Tickets zuerst */
+.event-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: clamp(32px, 5vw, 72px);
+  align-items: start;
+}
+.event-main .tickets { grid-column: 2; grid-row: 1; }
+.event-main .event-about { grid-column: 1; grid-row: 1; }
+.event-about h2 { margin: 6px 0 20px; font-size: clamp(1.7rem, 3vw, 2.4rem); }
+.event-about > p { max-width: 60ch; }
+.event-about figure { margin: 32px 0 0; }
+.event-about figure img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius-l); }
+.event-about figcaption { margin-top: 10px; font-size: 0.95rem; color: var(--mist); }
+
+/* Sprungziel „Zu den Tickets“: Überschrift nicht unter der festen Kopfzeile */
+.tickets { scroll-margin-top: calc(var(--header-h) + 16px); }
+.tickets h2 { margin-bottom: 8px; font-size: clamp(1.7rem, 3vw, 2.4rem); }
+.tickets form { width: 100%; }
+.tickets fieldset { margin: 20px 0 0; padding: 0; border: 0; }
+.ticket {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 16px 0;
+  border-top: 1px solid rgba(21, 24, 58, 0.18);
+}
+.ticket:last-of-type { border-bottom: 1px solid rgba(21, 24, 58, 0.18); }
+.ticket label { display: grid; font-family: var(--font-display); font-size: 1.1rem; font-weight: 750; line-height: 1.3; }
+.ticket__price { font-weight: 600; font-size: 1rem; white-space: nowrap; }
+.ticket__note { margin-top: 2px; font-size: 0.95rem; line-height: 1.4; }
+.stepper { display: flex; align-items: center; gap: 6px; flex: none; }
+.stepper input {
+  width: 64px; min-height: 44px;
+  padding: 6px 8px;
+  border-color: rgba(21, 24, 58, 0.4);
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+/* Der goldene Fokusschein ginge auf dem goldenen Kasten unter */
+.stepper input:focus { border-color: var(--ink); box-shadow: 0 0 0 3px var(--ink); }
+.stepper.is-ready input { appearance: textfield; -moz-appearance: textfield; }
+.stepper.is-ready input::-webkit-inner-spin-button,
+.stepper.is-ready input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+.stepper__btn {
+  width: 44px; height: 44px;
+  display: grid; place-items: center;
+  padding: 0;
+  border: 1.5px solid var(--ink);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+  transition: background-color .2s;
+}
+.stepper__btn:hover { background: rgba(21, 24, 58, 0.1); }
+.stepper__btn[hidden] { display: none; }
+.stepper__btn svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; }
+.tickets__total { margin-top: 18px; font-family: var(--font-display); font-size: 1.15rem; font-weight: 700; }
+.tickets .btn { margin-top: 18px; }
+.tickets .form-note { color: var(--ink); }
+
+/* Programmtage und „Gut zu wissen“: vier Karten nebeneinander */
+.info-grid {
+  list-style: none; margin: 0; padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(14px, 2vw, 20px);
+}
+.info-card {
+  padding: clamp(20px, 2.4vw, 26px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+.section--paper .info-card { background: var(--sky); }
+.info-card h3 { margin-bottom: 12px; font-size: 1.15rem; }
+.info-card p { font-size: 1rem; line-height: 1.55; }
+.info-card a { overflow-wrap: anywhere; }
+.programme { list-style: none; margin: 0; padding: 0; }
+.programme li {
+  display: grid;
+  grid-template-columns: 3.2em minmax(0, 1fr);
+  gap: 10px;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+  font-size: 1rem; line-height: 1.45;
+}
+:lang(fr) .programme li { grid-template-columns: 4.4em minmax(0, 1fr); }
+.programme time { font-family: var(--font-display); font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.programme__who { display: block; margin-top: 2px; font-size: 0.95rem; color: var(--mist); }
+
+/* Mitwirkende: Leitungsteam + Lobpreisteam (ohne Foto, mit Symbol) */
+.team--six { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 40px 20px; }
+.person__photo--icon { display: grid; place-items: center; background: var(--night); }
+.person__photo--icon svg {
+  width: 40%; height: auto;
+  fill: none; stroke: var(--dawn); stroke-width: 2.2;
+  stroke-linecap: round; stroke-linejoin: round;
+}
+
+/* Vergangene Veranstaltung: Text und Plakat */
+.event-past {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr);
+  gap: clamp(32px, 5vw, 72px);
+  align-items: start;
+}
+.event-past .partner { margin-top: 36px; }
+.event-poster { margin: 0; }
+.event-poster img { width: 100%; max-width: 420px; border-radius: var(--radius); box-shadow: 0 0 0 1px var(--line); }
+.stories__list--pair { grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; max-width: 500px; justify-self: end; }
+
+/* Anmeldung: Auswahl (links) und Formular (rechts) */
+.summary {
+  padding: clamp(22px, 3vw, 32px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  background: var(--paper);
+}
+.form-page__aside .summary h2 { margin-bottom: 14px; }
+.summary__event { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; }
+.summary__when { margin-top: 4px; color: var(--mist); font-size: 1rem; }
+.summary__list { margin: 20px 0 0; }
+.summary__list div {
+  display: flex; justify-content: space-between; gap: 16px;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+.summary__list div[hidden] { display: none; }
+.summary__list dt { font-family: var(--font-display); font-weight: 600; }
+.summary__list dd { margin: 0; font-family: var(--font-display); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.summary__total {
+  display: flex; justify-content: space-between; gap: 16px;
+  margin-bottom: 4px;
+  padding-top: 12px;
+  border-top: 2px solid var(--ink);
+  font-family: var(--font-display); font-size: 1.15rem; font-weight: 700;
+}
+.summary .text-link { margin-top: 6px; }
+.field__hint { margin-top: 6px; font-size: 0.92rem; line-height: 1.45; color: var(--mist); }
+.member-form input[type="number"] { max-width: 9rem; }
+.member-form select { max-width: 24rem; }
+.pay-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.pay-option {
+  display: flex; gap: 12px; align-items: flex-start;
+  min-height: 52px;
+  padding: 14px 16px;
+  border: 1.5px solid var(--line);
+  border-radius: 12px;
+  font-family: var(--font-display);
+  font-size: 1rem; font-weight: 600; line-height: 1.35;
+  overflow-wrap: break-word;
+  hyphens: auto;
+  cursor: pointer;
+}
+.pay-option:has(input:checked) { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+/* Tastaturfokus deutlich zeigen (der goldene Schein des Formularfelds ist auf Weiß kaum zu sehen) */
+.pay-option:has(input:focus-visible), .member-form .check input:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.pay-option input {
+  width: 22px; height: 22px; min-height: 0; flex: none;
+  margin: 0; padding: 0;
+  accent-color: var(--ink);
+}
+.member-form .pay-options + .field__hint { margin-top: 12px; }
+.booking-total { margin-bottom: 14px; font-family: var(--font-display); font-size: 1.15rem; font-weight: 700; }
+
+/* Newsletter am Ende einer Veranstaltungsseite */
+.signup .inline-form { margin-top: 18px; }
+
 /* ---------- Responsive ---------- */
+/* Programmtage und „Gut zu wissen“: unter 1240 px wären vier Karten zu schmal für lange Wörter */
+@media (max-width: 1240px) {
+  .info-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 @media (max-width: 960px) {
   .about, .cells, .events, .join, .contact, .stories, .history__grid, .form-page, .churches { grid-template-columns: 1fr; }
   .partners { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -1601,6 +1916,12 @@ mark.todo {
   .pillars, .aims { grid-template-columns: 1fr; }
   .site-footer__grid { grid-template-columns: 1fr 1fr; }
   .site-footer__brand { grid-column: 1 / -1; }
+  .event-main, .event-card--media { grid-template-columns: 1fr; }
+  .event-main .tickets, .event-main .event-about { grid-column: auto; grid-row: auto; }
+  .page-head .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .team--six { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .stories__list--pair { justify-self: start; }
+  .event-tickets-link { display: inline-flex; margin-top: 24px; }
 }
 
 @media (max-width: 560px) {
@@ -1652,6 +1973,16 @@ mark.todo {
   .bank { grid-template-columns: 1fr; }
   .bank dt { padding-bottom: 0; }
   .bank dd { border-top: 0; padding-top: 2px; }
+  .page-head .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 20px; margin-top: 24px; }
+  .page-head .facts dd { font-size: 1rem; }
+  .info-grid { grid-template-columns: 1fr; }
+  .events__head .btn, .events__more .btn, .event-card__actions .btn, .event-tickets-link { width: 100%; }
+  .stories__list--pair { max-width: none; }
+  .event-past { grid-template-columns: 1fr; }
+  .event-poster img { max-width: none; }
+  /* Nebeneinander auch am Handy: Stripe hat den längeren Text, der Knopf steht über dem Text */
+  .pay-options { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 8px; }
+  .pay-option { flex-direction: column; gap: 8px; padding: 12px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

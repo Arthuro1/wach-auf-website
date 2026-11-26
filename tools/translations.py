@@ -37,6 +37,13 @@ FRAGMENTS = [
      '<span>Ouvrir sur <span data-player-host>YouTube</span></span>',
      '<span>Open on <span data-player-host>YouTube</span></span>'),
     ('>Tanz &amp; Pantomime<', '>Danse &amp; mime<', '>Dance &amp; mime<'),
+    # Französische Konferenztitel in der Zeitleiste: auf Deutsch und Englisch mit lang="fr"
+    ('<p>„<span lang="fr">Que ta lumière brille et soit vue de tous</span>“</p>',
+     '<p>« Que ta lumière brille et soit vue de tous »</p>',
+     '<p>“<span lang="fr">Que ta lumière brille et soit vue de tous</span>” – let your light shine</p>'),
+    ('<p>„<span lang="fr">L’équilibre dans le service</span>“</p>',
+     '<p>« L’équilibre dans le service »</p>',
+     '<p>“<span lang="fr">L’équilibre dans le service</span>” – balance in service</p>'),
 ]
 
 T = {
@@ -246,7 +253,6 @@ T = {
     "„Gebet als Vorbereitung für die Mission“": ("« La prière comme préparation à la mission »", "“Prayer as preparation for mission”"),
     "Plenum 1 ansehen": ("Voir la plénière 1", "Watch plenary 1"),
     "Regionale Retraite NRW, Bonn": ("Retraite régionale NRW, Bonn", "Regional retreat NRW, Bonn"),
-    "„Que ta lumière brille et soit vue de tous“": ("« Que ta lumière brille et soit vue de tous »", "“Que ta lumière brille et soit vue de tous” – let your light shine"),
     "Beitrag auf Instagram": ("Publication sur Instagram", "Post on Instagram"),
     "April 2026": ("Avril 2026", "April 2026"),
     "Erweckungskonferenz, Gelsenkirchen": ("Conférence de réveil, Gelsenkirchen", "Revival conference, Gelsenkirchen"),
@@ -254,7 +260,6 @@ T = {
     "Stimmen danach": ("Les témoignages", "The testimonies"),
     "Juni 2025": ("Juin 2025", "June 2025"),
     "Regionale Retraite NRW, Gelsenkirchen": ("Retraite régionale NRW, Gelsenkirchen", "Regional retreat NRW, Gelsenkirchen"),
-    "„L’équilibre dans le service“": ("« L’équilibre dans le service »", "“L’équilibre dans le service” – balance in service"),
     "Regionalkonferenz NRW 2025 – Highlights": ("Conférence régionale NRW 2025 – temps forts", "Regional conference NRW 2025 – highlights"),
     "Highlights ansehen": ("Voir les temps forts", "Watch the highlights"),
     "Erweckungskonferenz, Fulda": ("Conférence de réveil, Fulda", "Revival conference, Fulda"),
@@ -605,3 +610,211 @@ T.update({
     "Zwei Gitarristen im roten Bühnenlicht": ("Deux guitaristes dans la lumière rouge de la scène", "Two guitarists in red stage light"),
 })
 SAME |= {"NEW FIRE, Essen"}
+
+# ---------- Veranstaltungen: Startseite #events, Übersicht, Veranstaltungsseiten, Anmeldung ----------
+# Formate: FR „8–11 juillet 2027“, „17 h 30“, „45,00 €“; EN „8–11 July 2027“, „€45.00“. „Beispiel“ → Exemple / Example.
+FRAGMENTS += [
+    # Preise im sichtbaren Text (nicht in Kommentaren): im Französischen unverändert, im Englischen „€45.00“
+    ("45,00 €<", "45,00 €<", "€45.00<"),
+    ("35,00 €<", "35,00 €<", "€35.00<"),
+    # Kalenderdatei und kirche62.de gibt es nur auf Deutsch
+    ('<a href="media/evangelisation-fulda-2027.ics" download>',
+     '<a href="media/evangelisation-fulda-2027.ics" download hreflang="de">',
+     '<a href="media/evangelisation-fulda-2027.ics" download hreflang="de">'),
+    ('<a href="https://kirche62.de/" target="_blank" rel="noopener">kirche62.de</a>\n              <a href="index.html#gemeinden">',
+     '<a href="https://kirche62.de/" target="_blank" rel="noopener" hreflang="de">kirche62.de</a>\n              <a href="index.html#gemeinden">',
+     '<a href="https://kirche62.de/" target="_blank" rel="noopener" hreflang="de">kirche62.de</a>\n              <a href="index.html#gemeinden">'),
+    ('<p>Die Übernachtung ist nicht im Ticket enthalten. Suchst du einen Schlafplatz bei Geschwistern aus der Region? Schreib uns an <a href="mailto:info@wach-auf.com">info@wach-auf.com</a>.</p>',
+     '<p>L’hébergement n’est pas compris dans le billet. Vous cherchez un endroit où dormir chez des frères et sœurs de la région ? Écrivez-nous à <a href="mailto:info@wach-auf.com">info@wach-auf.com</a>.</p>',
+     '<p>Accommodation is not included in the ticket. Looking for a place to stay with brothers and sisters from the region? Write to us at <a href="mailto:info@wach-auf.com">info@wach-auf.com</a>.</p>'),
+]
+
+T.update({
+    # Startseite #events und Karten für die nächste Veranstaltung
+    "Alle Veranstaltungen": ("Tous les événements", "All events"),
+    "Als Nächstes: 8.–11. Juli 2027": ("À venir : du 8 au 11 juillet 2027", "Coming up: 8–11 July 2027"),
+    "Beispiel": ("Exemple", "Example"),
+    "Evangelisation, Fulda": ("Évangélisation, Fulda", "Evangelism outreach, Fulda"),
+    "„Hier bin ich – sende mich!“": ("« Me voici, envoie-moi ! »", "“Here am I – send me!”"),
+    "Zu den Tickets": ("Voir les billets", "Get tickets"),
+    "Programm und Infos": ("Programme et infos", "Programme and info"),
+    "Keine Veranstaltung verpassen: Trag dich in den Newsletter ein.": (
+        "Ne manquez aucun événement : inscrivez-vous à la newsletter.",
+        "Never miss an event: sign up for the newsletter."),
+
+    # Übersicht veranstaltungen.html
+    "Veranstaltungen – Wach Auf e.V.": ("Événements – Wach Auf e.V.", "Events – Wach Auf e.V."),
+    "Konferenzen, Retraiten und Gebetsabende von Wach Auf e.V.: die nächsten Termine und ein Rückblick auf unsere Konferenzen.": (
+        "Conférences, retraites et soirées de prière de Wach Auf e.V. : les prochaines dates et un retour sur nos conférences.",
+        "Conferences, retreats and prayer evenings of Wach Auf e.V.: upcoming dates and a look back at our conferences."),
+    "Nächste Termine": ("Prochaines dates", "Upcoming events"),
+    "8.–11. Juli 2027": ("8–11 juillet 2027", "8–11 July 2027"),
+    "Vergangene Veranstaltungen": ("Événements passés", "Past events"),
+    "Die letzte Konferenz zum Nachschauen und ein Rückblick bis 2019.": (
+        "La dernière conférence à revoir et une rétrospective jusqu’en 2019.",
+        "Watch the latest conference again and look back as far as 2019."),
+    "Mehr zur Konferenz": ("En savoir plus sur la conférence", "More about the conference"),
+
+    # Beispiel: Evangelisation Fulda 2027
+    "Evangelisation Fulda 2027 (Beispiel) – Wach Auf e.V.": (
+        "Évangélisation Fulda 2027 (exemple) – Wach Auf e.V.",
+        "Evangelism outreach Fulda 2027 (example) – Wach Auf e.V."),
+    "Beispielseite: Evangelisation Fulda 2027 vom 8. bis 11. Juli 2027 – Programm, Mitwirkende, Tickets und Anmeldung.": (
+        "Page d’exemple : Évangélisation Fulda 2027 du 8 au 11 juillet 2027 – programme, intervenants, billets et inscription.",
+        "Example page: Evangelism outreach Fulda 2027 from 8 to 11 July 2027 – programme, speakers, tickets and registration."),
+    "Evangelisation Fulda 2027": ("Évangélisation Fulda 2027", "Evangelism outreach Fulda 2027"),
+    "8.–11.&nbsp;Juli&nbsp;2027 · Gloria International Ministries, Fulda": (
+        "8–11&nbsp;juillet&nbsp;2027 · Gloria International Ministries, Fulda",
+        "8–11&nbsp;July&nbsp;2027 · Gloria International Ministries, Fulda"),
+    "Beginn": ("Début", "Starts"),
+    "Ende": ("Fin", "Ends"),
+    "Donnerstag, 17:30&nbsp;Uhr": ("Jeudi, 17&nbsp;h&nbsp;30", "Thursday, 17:30"),
+    "Sonntag, gegen 13:30&nbsp;Uhr": ("Dimanche, vers 13&nbsp;h&nbsp;30", "Sunday, around 13:30"),
+    "Adresse": ("Adresse", "Address"),
+    "Sprachen": ("Langues", "Languages"),
+    "Deutsch und Französisch, mit Übersetzung": ("Allemand et français, avec traduction", "German and French, with translation"),
+    "In den Kalender (.ics-Datei)": ("Ajouter au calendrier (fichier .ics)", "Add to calendar (.ics file)"),
+    "Route planen (Google Maps)": ("Calculer l’itinéraire (Google Maps)", "Get directions (Google Maps)"),
+    "Tickets": ("Billets", "Tickets"),
+    "Der Preis gilt pro Person für alle vier Tage.": (
+        "Le prix s’entend par personne, pour les quatre jours.",
+        "The price is per person for all four days."),
+    "Anzahl der Tickets": ("Nombre de billets", "Number of tickets"),
+    "Normalpreis": ("Plein tarif", "Standard"),
+    "Normalpreis: ein Ticket weniger": ("Plein tarif : retirer un billet", "Standard: remove one ticket"),
+    "Normalpreis: ein Ticket mehr": ("Plein tarif : ajouter un billet", "Standard: add one ticket"),
+    "Ermäßigt": ("Tarif réduit", "Reduced"),
+    "für Schüler, Studierende und Azubis": (
+        "pour les élèves, les étudiants et les apprentis",
+        "for school pupils, students and apprentices"),
+    "Ermäßigt: ein Ticket weniger": ("Tarif réduit : retirer un billet", "Reduced: remove one ticket"),
+    "Ermäßigt: ein Ticket mehr": ("Tarif réduit : ajouter un billet", "Reduced: add one ticket"),
+    "Weiter zur Anmeldung": ("Continuer vers l’inscription", "Continue to registration"),
+    "Thema": ("Thème", "Theme"),
+    "Vier Tage lang tragen wir das Evangelium gemeinsam auf die Straßen von Fulda. Vormittags rüsten uns Bibelarbeiten und Workshops für Gespräche über den Glauben aus, nachmittags sind wir in kleinen Teams in der Innenstadt unterwegs, und abends feiern wir Gottesdienst mit Lobpreis und Predigt.": (
+        "Pendant quatre jours, nous portons ensemble l’Évangile dans les rues de Fulda. Le matin, des études bibliques et des ateliers nous préparent à parler de la foi ; l’après-midi, nous allons en petites équipes dans le centre-ville ; le soir, nous célébrons un culte avec louange et prédication.",
+        "For four days we take the gospel to the streets of Fulda together. In the mornings, Bible studies and workshops equip us for conversations about faith; in the afternoons we go out in small teams in the city centre; and in the evenings we hold services with worship and preaching."),
+    "Du brauchst keine Erfahrung im Evangelisieren. Komm, wie du bist – allein, mit Freunden oder mit deiner ganzen Gemeinde. Christen aus vielen Nationen und Gemeinden sind dabei.": (
+        "Pas besoin d’expérience en évangélisation. Venez comme vous êtes – seul, avec des amis ou avec toute votre Église. Des chrétiens de nombreuses nations et Églises seront là.",
+        "You don’t need any experience in evangelism. Come as you are – on your own, with friends or with your whole church. Christians from many nations and churches will be there."),
+    "Programm": ("Programme", "Programme"),
+    "Donnerstag, 8. Juli": ("Jeudi 8 juillet", "Thursday, 8 July"),
+    "Freitag, 9. Juli": ("Vendredi 9 juillet", "Friday, 9 July"),
+    "Samstag, 10. Juli": ("Samedi 10 juillet", "Saturday, 10 July"),
+    "Sonntag, 11. Juli": ("Dimanche 11 juillet", "Sunday, 11 July"),
+    "9:30": ("9 h 30", "9:30"),
+    "10:00": ("10 h", "10:00"),
+    "11:00": ("11 h", "11:00"),
+    "12:30": ("12 h 30", "12:30"),
+    "14:30": ("14 h 30", "14:30"),
+    "17:30": ("17 h 30", "17:30"),
+    "19:00": ("19 h", "19:00"),
+    "19:30": ("19 h 30", "19:30"),
+    "Ankommen und Abendessen": ("Arrivée et dîner", "Arrival and dinner"),
+    "Eröffnungsabend mit Lobpreis und Predigt": ("Soirée d’ouverture avec louange et prédication", "Opening evening with worship and preaching"),
+    "Gebet und Bibelarbeit": ("Prière et étude biblique", "Prayer and Bible study"),
+    "Workshop: Vom Glauben erzählen": ("Atelier : parler de sa foi", "Workshop: Talking about your faith"),
+    "In Teams unterwegs in der Innenstadt": ("En équipes dans le centre-ville", "Out in teams in the city centre"),
+    "Leitung: Cedric Poutong": ("Responsable : Cedric Poutong", "Led by Cedric Poutong"),
+    "Abendgottesdienst": ("Culte du soir", "Evening service"),
+    "Workshop: Für die eigene Stadt beten": ("Atelier : prier pour sa ville", "Workshop: Praying for your own city"),
+    "Einsatz in der Innenstadt mit Liedern, Pantomime und Gesprächen": (
+        "Action dans le centre-ville avec chants, mime et conversations",
+        "Outreach in the city centre with songs, mime and conversations"),
+    "Lobpreisabend mit Zeugnissen": ("Soirée de louange avec témoignages", "Worship evening with testimonies"),
+    "Lobpreisteam von Wach Auf": ("Équipe de louange de Wach Auf", "Wach Auf worship team"),
+    "Abschluss&shy;gottesdienst mit Sendung": ("Culte de clôture et d’envoi", "Closing service and sending out"),
+    "Mittagessen und Abschied": ("Déjeuner et au revoir", "Lunch and farewell"),
+    "Mit dabei": ("Les intervenants", "Who’s taking part"),
+    "Predigten, Bibelarbeiten und Workshops gestaltet das Leitungsteam von Wach Auf, die Musik unser Lobpreisteam.": (
+        "Les prédications, les études bibliques et les ateliers sont assurés par l’équipe dirigeante de Wach Auf, la musique par notre équipe de louange.",
+        "Sermons, Bible studies and workshops are led by the Wach Auf leadership team, the music by our worship team."),
+    "Lobpreis an allen Abenden": ("Louange tous les soirs", "Worship every evening"),
+    "Gut zu wissen": ("Bon à savoir", "Good to know"),
+    "Anreise": ("Accès", "Getting there"),
+    "Mit der Bahn bis Fulda, vom Bahnhof weiter mit Bus oder Taxi. Mit dem Auto: Parkplätze gibt es am Gebäude.": (
+        "En train jusqu’à Fulda, puis en bus ou en taxi depuis la gare. En voiture : vous pouvez vous garer devant le bâtiment.",
+        "By train to Fulda, then by bus or taxi from the station. By car: there is parking at the building."),
+    "Übernachtung": ("Hébergement", "Accommodation"),
+    "Verpflegung": ("Repas", "Meals"),
+    "Mittag- und Abendessen von Donnerstagabend bis Sonntagmittag sind im Ticket enthalten.": (
+        "Les déjeuners et les dîners, du jeudi soir au dimanche midi, sont compris dans le billet.",
+        "Lunch and dinner from Thursday evening to Sunday lunchtime are included in the ticket."),
+    "Kinder von 8 bis 14 Jahren": ("Enfants de 8 à 14 ans", "Children aged 8 to 14"),
+    "Während der Bibelarbeiten und Gottesdienste gibt es ein eigenes Kinderprogramm. Kinder sind kostenlos dabei; gib bei der Anmeldung an, wie viele mitkommen. Jüngere Kinder bleiben bei ihren Eltern.": (
+        "Pendant les études bibliques et les cultes, un programme est prévu pour les enfants. Ils participent gratuitement ; indiquez lors de l’inscription combien d’enfants vous accompagnent. Les plus jeunes restent avec leurs parents.",
+        "There is a separate children’s programme during the Bible studies and services. Children come free of charge; when you register, tell us how many are coming. Younger children stay with their parents."),
+
+    # Beispiel: Anmeldung
+    "Anmeldung: Evangelisation Fulda 2027 (Beispiel) – Wach Auf e.V.": (
+        "Inscription : Évangélisation Fulda 2027 (exemple) – Wach Auf e.V.",
+        "Registration: Evangelism outreach Fulda 2027 (example) – Wach Auf e.V."),
+    "Beispielseite: Anmeldung zur Evangelisation Fulda 2027.": (
+        "Page d’exemple : inscription à l’Évangélisation Fulda 2027.",
+        "Example page: registration for Evangelism outreach Fulda 2027."),
+    "Zurück zur Veranstaltung": ("Retour à l’événement", "Back to the event"),
+    "Anmeldung": ("Inscription", "Registration"),
+    "Evangelisation Fulda 2027 · 8.–11.&nbsp;Juli&nbsp;2027": (
+        "Évangélisation Fulda 2027 · 8–11&nbsp;juillet&nbsp;2027",
+        "Evangelism outreach Fulda 2027 · 8–11&nbsp;July&nbsp;2027"),
+    "Deine Auswahl": ("Votre sélection", "Your selection"),
+    "8.–11. Juli 2027 · Gloria International Ministries": (
+        "8–11 juillet 2027 · Gloria International Ministries",
+        "8–11 July 2027 · Gloria International Ministries"),
+    "Summe": ("Total", "Total"),
+    "Anzahl ändern": ("Modifier le nombre", "Change quantity"),
+    "Ticket 1 · Normalpreis": ("Billet 1 · Plein tarif", "Ticket 1 · Standard"),
+    "Kinder und Anreise": ("Enfants et arrivée", "Children and arrival"),
+    "Wie viele Kinder (8–14 Jahre) kommen mit?": (
+        "Combien d’enfants (8–14 ans) vous accompagnent ?",
+        "How many children (aged 8–14) are coming with you?"),
+    "Kinder sind kostenlos dabei.": ("Les enfants participent gratuitement.", "Children come free of charge."),
+    "Ab wann bist du dabei?": ("À partir de quel jour êtes-vous là ?", "From which day will you be there?"),
+    "Donnerstag, 8. Juli 2027": ("Jeudi 8 juillet 2027", "Thursday, 8 July 2027"),
+    "Freitag, 9. Juli 2027": ("Vendredi 9 juillet 2027", "Friday, 9 July 2027"),
+    "Samstag, 10. Juli 2027": ("Samedi 10 juillet 2027", "Saturday, 10 July 2027"),
+    "Bezahlung *": ("Paiement *", "Payment *"),
+    "Karte oder SEPA-Lastschrift (über Stripe)": ("Carte ou prélèvement SEPA (via Stripe)", "Card or SEPA direct debit (via Stripe)"),
+    "Deine Zahlungsdaten gibst du im nächsten Schritt bei Stripe oder PayPal ein.": (
+        "Vous saisirez vos données de paiement à l’étape suivante, chez Stripe ou PayPal.",
+        "You will enter your payment details with Stripe or PayPal in the next step."),
+    "Zu zahlen:": ("À payer :", "To pay:"),
+    # Knopftext nach § 312j BGB; die Richtlinie 2011/83/EU nennt „commande avec obligation de paiement“ / „order with obligation to pay“
+    "Zahlungspflichtig buchen": ("Réserver avec obligation de paiement", "Book with obligation to pay"),
+
+    # Erweckungskonferenz Gelsenkirchen 2026 (echte Veranstaltung)
+    "Erweckungskonferenz Gelsenkirchen 2026 – Wach Auf e.V.": (
+        "Conférence de réveil Gelsenkirchen 2026 – Wach Auf e.V.",
+        "Revival conference Gelsenkirchen 2026 – Wach Auf e.V."),
+    "Rückblick auf die Erweckungskonferenz von Wach Auf vom 16. bis 19. April 2026 in der Kirche 62 in Gelsenkirchen.": (
+        "Retour sur la conférence de réveil de Wach Auf du 16 au 19 avril 2026 à la Kirche 62 de Gelsenkirchen.",
+        "A look back at Wach Auf’s revival conference from 16 to 19 April 2026 at Kirche 62 in Gelsenkirchen."),
+    "Erweckungs&shy;konferenz Gelsenkirchen 2026": ("Conférence de réveil Gelsenkirchen 2026", "Revival conference Gelsenkirchen 2026"),
+    "16.–19.&nbsp;April&nbsp;2026 · Kirche 62, Gelsenkirchen": ("16–19&nbsp;avril&nbsp;2026 · Kirche 62, Gelsenkirchen", "16–19&nbsp;April&nbsp;2026 · Kirche 62, Gelsenkirchen"),
+    "Diese Veranstaltung hat stattgefunden.": ("Cet événement a eu lieu.", "This event has taken place."),
+    "Veranstalter": ("Organisateur", "Organiser"),
+    "Worum es ging": ("De quoi il s’agissait", "What it was about"),
+    "Der Herr Jesus hat uns die Frohe Botschaft anvertraut. Es ist uns ein Vorrecht, sie an die Menschen um uns herum weiterzugeben. Wir sind dazu berufen, unseren Angehörigen, Kollegen, Freunden, Nachbarn und allen Menschen die Frohe Botschaft des Lebens näherzubringen.": (
+        "Le Seigneur Jésus nous a confié la Bonne Nouvelle. C’est un privilège pour nous de la transmettre aux personnes qui nous entourent. Nous sommes appelés à faire connaître la Bonne Nouvelle de la vie à nos proches, à nos collègues, à nos amis, à nos voisins et à tous les hommes.",
+        "The Lord Jesus has entrusted the good news to us. It is a privilege to pass it on to the people around us. We are called to bring the good news of life to our relatives, colleagues, friends, neighbours and everyone."),
+    "Vom 16. bis zum 19. April 2026 haben wir uns mit der Frage auseinandergesetzt, wie wir im Alltag das Evangelium erfolgreich weitergeben können.": (
+        "Du 16 au 19 avril 2026, nous avons réfléchi ensemble à la manière de transmettre l’Évangile avec succès dans la vie de tous les jours.",
+        "From 16 to 19 April 2026 we explored how we can successfully share the gospel in everyday life."),
+    "Gastgeberin": ("Église hôte", "Host church"),
+    "Die evangelische Freikirche im Mülheimer Verband hat uns für diese Konferenz ihre Türen geöffnet – und im Oktober 2026 noch einmal für die Gebetskonferenz.": (
+        "Cette Église évangélique libre, membre du Mülheimer Verband, nous a ouvert ses portes pour cette conférence – puis de nouveau en octobre 2026 pour la conférence de prière.",
+        "This evangelical free church in the Mülheimer Verband opened its doors to us for this conference – and again in October 2026 for the prayer conference."),
+    "Plakat „Unsere nächste Konferenz“: Erweckungskonferenz, Save the Date, 16.–19. April 2026, Wanner Str. 153, 45888 Gelsenkirchen, mehr Infos unter info@wach-auf.com. Im Bild gehen zwei Menschen mit Rucksäcken auf ein leuchtendes Kreuz zu; davor liegen eine Bibel, ein Handy mit Stadtplan und ein Megafon.": (
+        "Affiche en allemand « Unsere nächste Konferenz » (notre prochaine conférence) : conférence de réveil, Save the Date, 16–19 avril 2026, Wanner Str. 153, 45888 Gelsenkirchen, plus d’informations à info@wach-auf.com. Sur l’image, deux personnes avec des sacs à dos marchent vers une croix lumineuse ; devant elles, une Bible, un téléphone affichant un plan de ville et un mégaphone.",
+        "German poster “Unsere nächste Konferenz” (our next conference): revival conference, save the date, 16–19 April 2026, Wanner Str. 153, 45888 Gelsenkirchen, more information at info@wach-auf.com. In the picture, two people with backpacks walk towards a glowing cross; in front of them lie a Bible, a phone showing a city map and a megaphone."),
+    "Nach der Konferenz haben Geschwister erzählt, was Gott in ihrem Leben bewegt hat.": (
+        "Après la conférence, des frères et sœurs ont raconté ce que Dieu a fait dans leur vie (en allemand).",
+        "After the conference, brothers and sisters shared what God has done in their lives (in German)."),
+    "Sei beim nächsten Mal dabei": ("Soyez des nôtres la prochaine fois", "Join us next time"),
+    "Keine Veranstaltung verpassen": ("Ne manquez aucun événement", "Never miss an event"),
+    "Trag dich in den Newsletter ein, dann erfährst du als Erstes von neuen Terminen.": (
+        "Inscrivez-vous à la newsletter pour connaître en premier les nouvelles dates.",
+        "Sign up for the newsletter to be the first to hear about new dates."),
+})
+SAME |= {"Gloria International Ministries, Fulda", "Dieselstraße 12 A, 36041 Fulda", "Wanner Str. 153, 45888 Gelsenkirchen",
+         "PayPal", "Stripe"}

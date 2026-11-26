@@ -16,6 +16,9 @@
       ibanCopied: 'IBAN kopiert',
       ibanSelected: 'IBAN markiert – jetzt kopieren',
       formPreview: 'Vorschau: Beim Einbau wird hier euer WordPress-Formular angebunden.',
+      ticketTotal: (n, sum) => `Summe für ${n} ${n === 1 ? 'Ticket' : 'Tickets'}: ${sum}`,
+      ticketNone: 'Wähle mindestens ein Ticket.',
+      ticketLegend: (n, type) => `Ticket ${n} · ${type}`,
     },
     fr: {
       videoPlay: 'Lire la vidéo de fond',
@@ -30,6 +33,9 @@
       ibanCopied: 'IBAN copié',
       ibanSelected: 'IBAN sélectionné – copiez-le maintenant',
       formPreview: 'Aperçu : lors de l’intégration, ce formulaire sera relié à WordPress.',
+      ticketTotal: (n, sum) => `Total pour ${n} billet${n > 1 ? 's' : ''} : ${sum}`,
+      ticketNone: 'Choisissez au moins un billet.',
+      ticketLegend: (n, type) => `Billet ${n} · ${type}`,
     },
     en: {
       videoPlay: 'Play background video',
@@ -44,9 +50,13 @@
       ibanCopied: 'IBAN copied',
       ibanSelected: 'IBAN selected – copy it now',
       formPreview: 'Preview: when the site is built, this form will be connected to WordPress.',
+      ticketTotal: (n, sum) => `Total for ${n} ticket${n === 1 ? '' : 's'}: ${sum}`,
+      ticketNone: 'Choose at least one ticket.',
+      ticketLegend: (n, type) => `Ticket ${n} · ${type}`,
     },
   };
   const t = T[document.documentElement.lang] || T.de;
+  const money = new Intl.NumberFormat({ fr: 'fr-FR', en: 'en-GB' }[document.documentElement.lang] || 'de-DE', { style: 'currency', currency: 'EUR' });
   const storage = {
     get(key) { try { return window.localStorage.getItem(key); } catch { return null; } },
     set(key, value) { try { window.localStorage.setItem(key, value); } catch { /* privater Modus */ } },
@@ -287,12 +297,20 @@
   const next = document.querySelector('[data-tl-next]');
   if (list && prev && next) {
     const step = () => (list.querySelector('.tl')?.offsetWidth || 260) + 24;
+    const behavior = () => (window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth');
     const update = () => {
-      prev.disabled = list.scrollLeft <= 4;
-      next.disabled = list.scrollLeft + list.clientWidth >= list.scrollWidth - 4;
+      const atStart = list.scrollLeft <= 4;
+      const atEnd = list.scrollLeft + list.clientWidth >= list.scrollWidth - 4;
+      // Ein Knopf, der gerade den Fokus hat, wird gleich gesperrt: Fokus auf den anderen Pfeil, statt ihn zu verlieren
+      if (atStart && !atEnd && document.activeElement === prev) next.focus();
+      if (atEnd && !atStart && document.activeElement === next) prev.focus();
+      prev.disabled = atStart;
+      next.disabled = atEnd;
     };
-    prev.addEventListener('click', () => list.scrollBy({ left: -step(), behavior: 'smooth' }));
-    next.addEventListener('click', () => list.scrollBy({ left: step(), behavior: 'smooth' }));
+    prev.hidden = false;
+    next.hidden = false;
+    prev.addEventListener('click', () => list.scrollBy({ left: -step(), behavior: behavior() }));
+    next.addEventListener('click', () => list.scrollBy({ left: step(), behavior: behavior() }));
     list.addEventListener('scroll', update, { passive: true });
     window.addEventListener('resize', update);
     update();
@@ -316,6 +334,87 @@
     }
     setTimeout(() => { copyBtn.textContent = t.ibanCopy; }, 2500);
   });
+
+  // Tickets auf der Veranstaltungsseite: Plus/Minus und Summe. Ohne JavaScript bleiben die Zahlenfelder,
+  // und „Weiter zur Anmeldung“ schickt die Anzahl trotzdem in der Adresse mit (?normal=1&ermaessigt=0).
+  document.querySelectorAll('[data-tickets]').forEach((form) => {
+    const inputs = [...form.querySelectorAll('input[data-price]')];
+    const total = form.querySelector('[data-ticket-total]');
+    const status = form.querySelector('[data-ticket-status]');
+    const count = (input) => Math.min(Number(input.max), Math.max(0, Math.trunc(Number(input.value)) || 0));
+    // Zurück von der Anmeldung („Anzahl ändern“): die Anzahl aus der Adresse übernehmen (ganze Zahlen 0–10)
+    const params = new URLSearchParams(window.location.search);
+    if (inputs.some((input) => params.has(input.name))) {
+      inputs.forEach((input) => {
+        const v = params.get(input.name) || '';
+        input.value = /^\d{1,3}$/.test(v) ? Math.min(Number(input.max), Number(v)) : 0;
+      });
+    }
+    const update = () => {
+      const n = inputs.reduce((s, input) => s + count(input), 0);
+      const sum = inputs.reduce((s, input) => s + count(input) * Number(input.dataset.price), 0);
+      total.textContent = t.ticketTotal(n, money.format(sum));
+      if (n > 0) status.textContent = '';
+    };
+    form.querySelectorAll('.stepper').forEach((stepper) => {
+      const input = stepper.querySelector('input');
+      stepper.classList.add('is-ready');
+      stepper.querySelectorAll('[data-step]').forEach((btn) => {
+        btn.hidden = false;
+        btn.addEventListener('click', () => {
+          input.value = Math.min(Number(input.max), Math.max(0, count(input) + Number(btn.dataset.step)));
+          update();
+        });
+      });
+    });
+    inputs.forEach((input) => {
+      input.addEventListener('input', update);
+      input.addEventListener('change', () => { input.value = count(input); update(); });
+    });
+    form.addEventListener('submit', (e) => {
+      if (inputs.some((input) => count(input) > 0)) return;
+      e.preventDefault();
+      status.textContent = t.ticketNone;
+    });
+    total.hidden = false;
+    update();
+  });
+
+  // Anmeldung: Anzahl aus der Adresse lesen (ganze Zahlen 0–10; fehlt alles, gilt 1 Ticket zum ersten Preis),
+  // Auswahl und Summe zeigen und je Ticket einen Block für Name und E-Mail anlegen.
+  const summaryRows = [...document.querySelectorAll('[data-summary-row]')];
+  const attendees = document.querySelector('[data-attendees]');
+  if (summaryRows.length && attendees) {
+    const params = new URLSearchParams(window.location.search);
+    const read = (key) => (/^\d{1,3}$/.test(params.get(key) || '') ? Math.min(10, Number(params.get(key))) : 0);
+    const counts = summaryRows.map((row) => read(row.dataset.summaryRow));
+    if (counts.every((n) => n === 0)) counts[0] = 1;
+    const types = [];
+    let sum = 0;
+    summaryRows.forEach((row, i) => {
+      const key = row.dataset.summaryRow;
+      row.hidden = counts[i] === 0;
+      row.querySelector('[data-summary-qty]').textContent = counts[i];
+      document.querySelectorAll(`[data-booking-qty="${key}"]`).forEach((input) => { input.value = counts[i]; });
+      sum += counts[i] * Number(row.dataset.price);
+      for (let k = 0; k < counts[i]; k++) types.push(row.querySelector('dt').textContent.trim());
+    });
+    document.querySelectorAll('[data-summary-total], [data-booking-total]').forEach((el) => { el.textContent = money.format(sum); });
+    // Sprachwahl und „Anzahl ändern“ behalten die Auswahl
+    const query = '?' + summaryRows.map((row, i) => `${row.dataset.summaryRow}=${counts[i]}`).join('&');
+    document.querySelectorAll('.lang-switch a[data-lang]').forEach((a) => { a.href = a.getAttribute('href').split('?')[0] + query; });
+    document.querySelectorAll('[data-change-qty]').forEach((a) => { a.href = a.getAttribute('href').replace('#', `${query}#`); });
+    // Block 1 steht im HTML; weitere Blöcke sind Kopien mit eigener Nummer in id, for und name (…-1-… → …-2-…)
+    const template = attendees.querySelector('[data-attendee]');
+    attendees.replaceChildren(...types.map((type, i) => {
+      const block = i === 0 ? template : template.cloneNode(true);
+      block.querySelector('legend').textContent = t.ticketLegend(i + 1, type);
+      block.querySelectorAll('[id], [for], [name]').forEach((el) => ['id', 'for', 'name'].forEach((attr) => {
+        if (el.hasAttribute(attr)) el.setAttribute(attr, el.getAttribute(attr).replace('-1-', `-${i + 1}-`));
+      }));
+      return block;
+    }));
+  }
 
   // Formulare: in dieser Vorschau wird nichts verschickt
   document.querySelectorAll('[data-preview-form]').forEach((form) => {

@@ -11,7 +11,9 @@ def load(name):
 tr, policy = load("translations"), load("policy2")
 
 site = pathlib.Path(sys.argv[1])
-PAGES = ["index.html", "mitglied-werden.html", "impressum.html", "datenschutz.html"]
+PAGES = ["index.html", "mitglied-werden.html", "impressum.html", "datenschutz.html", "veranstaltungen.html",
+         "veranstaltung-evangelisation-fulda-2027.html", "anmeldung-evangelisation-fulda-2027.html",
+         "veranstaltung-erweckungskonferenz-gelsenkirchen-2026.html"]
 ATTR = r'(\b(?:alt|aria-label|title|placeholder|data-title|content|data-region)=")'
 LANGS = ["fr", "en"]
 NAMES = {"fr": "Français", "en": "English"}
