@@ -22,6 +22,9 @@ renders/
 # 4K-Originale für den Kopfbereich-Film (je ~150 MB, zu groß für git; siehe tools/quellen/README.md)
 tools/quellen/fulda-2024/*.mp4
 
+# WordPress-Theme: erzeugt von tools/build_wordpress.py
+wordpress/build/
+
 # Vorschau (staging): erzeugt von tools/build_staging.py
 staging/public/
 staging/public.staging-build

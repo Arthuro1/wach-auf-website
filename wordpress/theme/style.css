@@ -1,0 +1,38 @@
+/*
+Theme Name: Wach Auf (neues Design)
+Description: Child-Theme von Flatsome mit der neuen Startseite von Wach Auf e.V. Alle anderen Seiten sehen vorerst aus wie bisher. Erzeugt von tools/build_wordpress.py.
+Author: Wach Auf e.V.
+Template: flatsome
+Version: 1.0
+Requires PHP: 7.4
+Text Domain: wach-auf
+*/
+
+/* Diese Datei lädt Flatsome auf allen Seiten außer der neuen Startseite (die hat assets/styles.css).
+   Die Regeln unten stammen unverändert aus dem bisherigen Child-Theme „Flatsome Child“ (flatsome-child/style.css). */
+
+/* Container for the attendee fields */
+.tribe-tickets-attendee-info-fields {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Force First and Last name fields to sit side-by-side */
+.tribe-tickets-attendee-info-fields .tribe-tickets-attendee-info-field {
+    flex: 1 1 calc(50% - 10px);
+    min-width: 200px; /* Ensures they stack on mobile */
+}
+
+/* Labels and Inputs styling */
+.tribe-tickets-attendee-info-field label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.tribe-tickets-attendee-info-field input {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+}

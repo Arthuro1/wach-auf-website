@@ -55,8 +55,10 @@
       ticketLegend: (n, type) => `Ticket ${n} · ${type}`,
     },
   };
-  const t = T[document.documentElement.lang] || T.de;
-  const money = new Intl.NumberFormat({ fr: 'fr-FR', en: 'en-GB' }[document.documentElement.lang] || 'de-DE', { style: 'currency', currency: 'EUR' });
+  // WordPress schreibt lang="de-DE", der Entwurf lang="de"
+  const lang = document.documentElement.lang.slice(0, 2);
+  const t = T[lang] || T.de;
+  const money = new Intl.NumberFormat({ fr: 'fr-FR', en: 'en-GB' }[lang] || 'de-DE', { style: 'currency', currency: 'EUR' });
   const storage = {
     get(key) { try { return window.localStorage.getItem(key); } catch { return null; } },
     set(key, value) { try { window.localStorage.setItem(key, value); } catch { /* privater Modus */ } },
@@ -118,7 +120,8 @@
   const title = document.querySelector('[data-cell-title]');
   const cta = document.querySelector('[data-cell-cta]');
   const cellVideo = document.querySelector('[data-cell-video-link]');
-  const subject = document.querySelector('[data-subject]');
+  // #c-subject: Betreff im Formular aus Contact Form 7, das kein data-Attribut setzen kann
+  const subject = document.querySelector('[data-subject], #c-subject');
 
   const selectCity = (key) => {
     const chip = cityChips.find((c) => c.dataset.city === key);

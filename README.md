@@ -33,6 +33,7 @@ until the board approves the design.
 |---|---|
 | [`wach-auf-redesign/`](wach-auf-redesign/) | The draft itself: `index.html`, `mitglied-werden.html`, `impressum.html`, `datenschutz.html`, the four events pages (`veranstaltungen.html` and three `veranstaltung-…`/`anmeldung-…` pages), the same eight pages in [`fr/`](wach-auf-redesign/fr/) and [`en/`](wach-auf-redesign/en/), one `styles.css`, one `script.js` and all media |
 | [`tools/`](tools/) | Python scripts that build the subpages, translations, photos, hero film, review copy and handover ZIP |
+| [`wordpress/`](wordpress/) | The WordPress child theme of Flatsome with the new German homepage, the Contact Form 7 forms and install steps |
 | [`staging/`](staging/) | Config for the review copy: All-Inkl subdomain or Cloudflare Workers + Access |
 | [`teaser/`](teaser/) | „Dieselbe Mission. Neues Design.“, a 29.4 s [HyperFrames](https://www.npmjs.com/package/hyperframes) video for the board |
 

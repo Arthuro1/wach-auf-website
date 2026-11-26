@@ -1,0 +1,8 @@
+<div class="contact__form">
+<div class="field"><label for="c-name">Name</label>[text* your-name id:c-name autocomplete:name]</div>
+<div class="field"><label for="c-email">E-Mail-Adresse</label>[email* your-email id:c-email autocomplete:email]</div>
+<div class="field field--wide"><label for="c-subject">Betreff</label>[text your-subject id:c-subject]</div>
+<div class="field field--wide"><label for="c-message">Nachricht</label>[textarea your-message id:c-message x5]</div>
+<div class="field--wide"><label class="check">[acceptance consent] <span>Ich habe die <a href="/datenschutzerklaerung/">Datenschutzerklärung</a> gelesen und bin einverstanden, dass Wach Auf e.V. mich per E-Mail kontaktiert.</span></label></div>
+<div class="field--wide">[submit class:btn class:btn--ink "Nachricht senden"]</div>
+</div>

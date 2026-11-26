@@ -1,0 +1,1 @@
+<div class="inline-form"><label for="nl-email">Keine Veranstaltung verpassen: Trag dich in den Newsletter ein.</label>[email* your-email id:nl-email autocomplete:email placeholder "deine@email.de"][submit class:btn class:btn--ghost "Newsletter abonnieren"]</div>

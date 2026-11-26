@@ -257,7 +257,7 @@ Dabei:
     „45,00 €“).
   - **Plugins ersetzen:** „Event Single Page Builder Pro“ (englische Beschriftungen, Bootstrap, viele Skripte) und
     „Events Shortcodes & Templates“ (lädt Google Fonts) durch diese Vorlagen ersetzen, dann deaktivieren.
-  - **Startseite:** den nächsten Termin im Child-Theme mit `tribe_get_events()` holen (z. B. `'start_date' => 'now'`,
+  - **Startseite:** den nächsten Termin im Child-Theme mit `tribe_get_events()` holen (z. B. `'ends_after' => 'now'`,
     `'posts_per_page' => 1`). Ist die Liste leer, statt der Karte nur den Satz „Der nächste Termin steht noch nicht fest.“
     zeigen, sonst nie; das Newsletter-Feld darunter bleibt. Den Kasten mit eigenem Newsletter-Formular gibt es nur auf
     `veranstaltungen.html` (Kommentar dort).
